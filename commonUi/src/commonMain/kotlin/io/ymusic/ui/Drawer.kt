@@ -73,7 +73,7 @@ internal fun listedSections(showCatalogue: Boolean, guest: Boolean, showCoffee: 
         .filter { it != AppSection.Ymix || showYmix }
         .filter { it != AppSection.PlayAgain || !guest }
         .filter { it != AppSection.Coffee || showCoffee }
-        .filter { it != AppSection.Telegram && it != AppSection.Feedback && it != AppSection.Coffee }
+        .filter { it != AppSection.Telegram && it != AppSection.Feedback && it != AppSection.Coffee && it != AppSection.Discover && it != AppSection.Ymix }
 
 /** The navigation drawer (design/final/drawer.html): brand header + three nav sections. */
 @Composable

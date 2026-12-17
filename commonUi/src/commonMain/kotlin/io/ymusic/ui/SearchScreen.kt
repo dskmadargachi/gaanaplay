@@ -26,6 +26,11 @@ import androidx.compose.material.icons.filled.NorthWest
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.Schedule
+import androidx.compose.material.icons.outlined.NewReleases
+import androidx.compose.material.icons.automirrored.outlined.TrendingUp
+import androidx.compose.material.icons.outlined.EmojiEmotions
+import androidx.compose.material.icons.outlined.Podcasts
+import androidx.compose.foundation.layout.height
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -260,12 +265,25 @@ fun SearchScreen(
                 ),
             )
             when {
-                s.field.text.isBlank() && history.isEmpty() -> CenteredBox {
-                    Text(stringResource(Res.string.search_type_to_search), color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
                 s.field.text.isBlank() -> LazyColumn(Modifier.fillMaxSize().itemList(), contentPadding = PaddingValues(bottom = LocalMiniPlayerInset.current)) {
-                    historyRows(history) { entry -> AnnotatedString(entry) }
-                    item { ClearHistoryRow { saveHistory(emptyList()) } }
+                    if (history.isNotEmpty()) {
+                        item { SearchSectionTitle("Recent searches") }
+                        historyRows(history) { entry -> AnnotatedString(entry) }
+                        item { ClearHistoryRow { saveHistory(emptyList()) } }
+                    }
+                    item { SearchExploreCards { q -> submit(q) } }
+                    item { SearchSectionTitle("New music") }
+                    item {
+                        Row(
+                            Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)
+                                .clip(RoundedCornerShape(12.dp)).background(DesignColors.SurfaceElevated)
+                                .clickable { submit("new music videos") }.padding(16.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Icon(Icons.Outlined.NewReleases, null, Modifier.size(28.dp), tint = DesignColors.Ink)
+                            Text("  New music videos", color = DesignColors.Ink, fontSize = 16.sp, fontWeight = FontWeight.Medium)
+                        }
+                    }
                 }
                 else -> {
                     val typed = s.field.text.trim()
@@ -461,5 +479,44 @@ private fun FilterPill(option: YtFilterOption, onClick: () -> Unit) {
                 .then(indication)
                 .chipPadding(),
         )
+    }
+}
+
+
+@Composable
+private fun SearchSectionTitle(text: String) {
+    Text(
+        text,
+        color = DesignColors.InkStrong,
+        fontSize = 20.sp,
+        fontWeight = FontWeight.Bold,
+        modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 20.dp, bottom = 8.dp).semantics { heading() },
+    )
+}
+
+@Composable
+private fun SearchExploreCards(onPick: (String) -> Unit) {
+    val cards = listOf(
+        Triple(Icons.Outlined.NewReleases, "New releases", "new releases songs"),
+        Triple(Icons.AutoMirrored.Outlined.TrendingUp, "Charts", "top charts songs"),
+        Triple(Icons.Outlined.EmojiEmotions, "Moods and genres", "moods and genres songs"),
+        Triple(Icons.Outlined.Podcasts, "Podcasts", "podcasts"),
+    )
+    Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        cards.chunked(2).forEach { rowCards ->
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                rowCards.forEach { (icon, label, query) ->
+                    Column(
+                        Modifier.weight(1f).height(104.dp).clip(RoundedCornerShape(12.dp))
+                            .background(DesignColors.SurfaceElevated).clickable { onPick(query) }
+                            .padding(16.dp),
+                        verticalArrangement = Arrangement.SpaceBetween,
+                    ) {
+                        Icon(icon, label, Modifier.size(26.dp), tint = DesignColors.Ink)
+                        Text(label, color = DesignColors.Ink, fontSize = 17.sp, fontWeight = FontWeight.Medium)
+                    }
+                }
+            }
+        }
     }
 }

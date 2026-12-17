@@ -109,6 +109,10 @@ fun YtMusicScreen(
         mutableStateOf(tabs.firstOrNull { it.key == saved } ?: YtMusicTab.Home)
     }
     LaunchedEffect(tab) { graph.settings.put(AppSettings.lastYtMusicTab, tab.key) }
+    val savedTab by remember(graph) { graph.settings.flow(AppSettings.lastYtMusicTab) }.collectAsStateWithLifecycle()
+    LaunchedEffect(savedTab) {
+        tabs.firstOrNull { it.key == savedTab }?.let { if (it != tab) tab = it }
+    }
     DisposableEffect(tabs) {
         val remove = GlobalShortcutActions.pushTabHandler { i ->
             tabs.getOrNull(i - 1)?.let { tab = it; true } ?: false

@@ -54,6 +54,10 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.outlined.History
+import androidx.compose.material.icons.outlined.Person
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.outlined.FilterAlt
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -420,21 +424,44 @@ internal fun DesignAppBar(
     onSearch: (() -> Unit)?,
     titleReserveWidthOf: List<String> = emptyList(),
     inlineContent: (@Composable () -> Unit)? = null,
+    brand: Boolean = false,
+    onHistory: (() -> Unit)? = null,
+    onProfile: (() -> Unit)? = null,
 ) {
     AppBarRow {
-        if (onMenu != null) {
+        if (brand) {
+            Spacer(Modifier.width(DesignSpacing.Space8))
+            Box(
+                Modifier.size(32.dp).clip(CircleShape).background(Color(0xFFFF0000)),
+                contentAlignment = Alignment.Center,
+            ) { Icon(Icons.Default.PlayArrow, null, Modifier.size(20.dp), tint = Color.White) }
+            Spacer(Modifier.width(8.dp))
+            Text("GaanaPlay", style = TextStyle(fontSize = 22.sp, fontWeight = FontWeight.Bold, color = DesignColors.InkStrong))
+        } else if (onMenu != null) {
             ActionIcon(Icons.Default.Menu, stringResource(Res.string.cd_menu), onClick = onMenu)
+            AppBarTitle(title, fill = false, reserveWidthOf = titleReserveWidthOf)
         } else {
             Spacer(Modifier.width(DesignSpacing.Space8))
+            AppBarTitle(title, fill = false, reserveWidthOf = titleReserveWidthOf)
         }
-        AppBarTitle(title, fill = false, reserveWidthOf = titleReserveWidthOf)
         if (inlineContent != null) {
             Box(Modifier.weight(1f).padding(start = 16.dp)) { inlineContent() }
         } else {
             Box(Modifier.weight(1f))
         }
+        if (onHistory != null) {
+            ActionIcon(Icons.Outlined.History, "History", onClick = onHistory)
+        }
         if (onSearch != null) {
             ActionIcon(Icons.Default.Search, stringResource(Res.string.cd_search), onClick = onSearch)
+        }
+        if (onProfile != null) {
+            Box(
+                Modifier.size(36.dp).clip(CircleShape).background(DesignColors.SurfaceElevated)
+                    .clickable(onClick = onProfile),
+                contentAlignment = Alignment.Center,
+            ) { Icon(Icons.Outlined.Person, "Profile", Modifier.size(22.dp), tint = DesignColors.Ink) }
+            Spacer(Modifier.width(8.dp))
         }
     }
 }

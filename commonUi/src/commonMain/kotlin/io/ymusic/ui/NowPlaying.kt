@@ -2321,6 +2321,7 @@ private fun TransportButtons(
     val hitSize = (40.dp * scale).evenPx()
     val circle = playSize.evenPx()
     val liveLocked = LocalLiveLocked.current
+    val queueState by player.queue.collectAsStateWithLifecycle()
     Row(
         // SpaceEvenly inside a capped width: the gaps grow with the window (≈ the mockup's 26dp
         // at phone width) up to the cap, instead of a fixed cluster.
@@ -2331,19 +2332,18 @@ private fun TransportButtons(
         horizontalArrangement = Arrangement.SpaceEvenly,
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        ActionIcon(
-            Icons.Default.FastRewind,
-            stringResource(Res.string.cd_rewind10),
-            iconSize = iconSize,
-            hitSize = hitSize,
-            tint = iconTint.lockedAlpha(liveLocked),
+        ToggleActionIcon(
+            Icons.Default.Shuffle,
+            stringResource(Res.string.cd_shuffle),
+            checked = queueState.shuffle,
+            tint = (if (queueState.shuffle) DesignColors.Accent else iconTint).lockedAlpha(liveLocked),
             enabled = !liveLocked,
-            onClick = { player.seekTo((player.progress.value.positionMs - 10_000).coerceAtLeast(0)) },
+            onCheckedChange = { player.setShuffle(it) },
         )
         ActionIcon(
             Icons.Default.SkipPrevious,
             stringResource(Res.string.cd_previous),
-            iconSize = iconSize,
+            iconSize = (36.dp * scale).evenPx(),
             hitSize = hitSize,
             tint = iconTint.lockedAlpha(liveLocked),
             enabled = !liveLocked,
@@ -2366,20 +2366,20 @@ private fun TransportButtons(
         ActionIcon(
             Icons.Default.SkipNext,
             stringResource(Res.string.cd_next),
-            iconSize = iconSize,
+            iconSize = (36.dp * scale).evenPx(),
             hitSize = hitSize,
             tint = iconTint.lockedAlpha(liveLocked),
             enabled = !liveLocked,
             onClick = { player.skipNext() },
         )
         ActionIcon(
-            Icons.Default.FastForward,
-            stringResource(Res.string.cd_forward10),
+            if (queueState.loopMode == LoopMode.One) Icons.Default.RepeatOne else Icons.Default.Repeat,
+            stringResource(queueState.loopMode.label()),
             iconSize = iconSize,
             hitSize = hitSize,
-            tint = iconTint.lockedAlpha(liveLocked),
+            tint = (if (queueState.loopMode != LoopMode.None) DesignColors.Accent else iconTint).lockedAlpha(liveLocked),
             enabled = !liveLocked,
-            onClick = { player.seekTo(player.progress.value.positionMs + 10_000) },
+            onClick = { player.setLoopMode(queueState.loopMode.cycled()) },
         )
     }
 }

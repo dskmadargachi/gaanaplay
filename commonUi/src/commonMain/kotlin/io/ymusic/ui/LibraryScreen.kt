@@ -198,8 +198,8 @@ private enum class LibraryTab(val key: String, val label: StringResource) {
     Folders("folders", Res.string.library_tab_folders),
     Playlists("playlists", Res.string.library_tab_playlists),
     Songs("songs", Res.string.library_tab_songs),
-    Artists("artists", Res.string.library_tab_artists),
     Albums("albums", Res.string.library_tab_albums),
+    Artists("artists", Res.string.library_tab_artists),
     Genres("genres", Res.string.library_tab_genres),
 }
 

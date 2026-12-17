@@ -109,6 +109,7 @@ import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.lerp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.ymusic.download.DownloadFormat
@@ -224,7 +225,7 @@ private val ResumableSections = setOf(AppSection.Discover, AppSection.Library, A
 @Composable
 fun rememberStartSection(graph: AppGraph): androidx.compose.runtime.MutableState<AppSection> = rememberSaveable {
     val saved = graph.settings.flow(AppSettings.lastSection).value
-    mutableStateOf(ResumableSections.firstOrNull { it.key == saved } ?: AppSection.Discover)
+    mutableStateOf(ResumableSections.firstOrNull { it.key == saved && it != AppSection.Discover } ?: AppSection.YtMusic)
 }
 
 /** [sectionState] hoisted for tests and for shells that deep-link from platform surfaces (a
@@ -935,7 +936,7 @@ private fun AppRoot(
         // root is back left to the OS to exit the app.
         val nestedBack = remember { NestedBackStack() }
         val backEnabled = drawer.isOpen || nowPlayingOpen || layers.isNotEmpty() || nestedBack.active ||
-            section != AppSection.Discover
+            section != AppSection.YtMusic
         val onBack: () -> Unit = {
             val top = layers.lastOrNull()
             when {
@@ -949,7 +950,7 @@ private fun AppRoot(
                 top is AppLayer.Verify && top.state.canGoBack -> top.state.goBack()
                 layers.isNotEmpty() -> popLayer()
                 nestedBack.active -> nestedBack.back()
-                else -> onSection(AppSection.Discover)
+                else -> onSection(AppSection.YtMusic)
             }
         }
         PlatformBackHandler(enabled = backEnabled, onBack = onBack)
@@ -1188,6 +1189,11 @@ private fun AppRoot(
                                                     } else {
                                                         emptyList()
                                                     },
+                                                    brand = section == AppSection.YtMusic,
+                                                    onHistory = if (section == AppSection.Library || section == AppSection.YtMusic) {
+                                                        { openSection(AppSection.PlayAgain) }
+                                                    } else null,
+                                                    onProfile = if (railWindow) null else { { scope.launch { drawer.open() } } },
                                                     inlineContent = if (section == AppSection.Discover && wide) {
                                                         { DiscoverTabRow(discoverTab, inline = true, dragProgress = discoverDrag, tabs = discoverTabs) { discoverTab = it } }
                                                     } else {
@@ -1368,25 +1374,32 @@ private fun AppRoot(
                                     }
                                 } else {
                                     val miniVisible = !railWindow && coordinator.player.queue.collectAsStateWithLifecycle().value.currentItem != null
-                                    val miniInset = if (miniVisible) with(LocalDensity.current) { miniHeightPx.toDp() } else 0.dp
-                                    // A screen reader takes a row painted over by the bar as visible, focusing it without
-                                    // scrolling and skipping its ⋮; with one on, the content ends above the bar instead.
-                                    val contentEndsAboveMini = rememberTouchExplorationEnabled()
-                                    Box(Modifier.fillMaxSize()) {
-                                        Column(
-                                            Modifier.fillMaxSize().padding(padding)
-                                                .padding(bottom = if (contentEndsAboveMini) miniInset else 0.dp),
-                                        ) {
+                                    // GaanaPlay bottom nav (Home / Search / Library): mini player sits
+                                    // directly above it, content ends above both.
+                                    Column(Modifier.fillMaxSize().padding(padding)) {
+                                        Box(Modifier.weight(1f).fillMaxWidth()) {
                                             CompositionLocalProvider(
-                                                LocalMiniPlayerInset provides if (contentEndsAboveMini) 0.dp else miniInset,
+                                                LocalMiniPlayerInset provides 0.dp,
                                                 LocalNestedBack provides nestedBack,
                                             ) { screens() }
                                         }
-                                        if (!railWindow) mini(
-                                            Modifier.align(Alignment.BottomCenter)
-                                                .fillMaxWidth()
-                                                .navigationBarsPadding(),
-                                        )
+                                        if (miniVisible) mini(Modifier.fillMaxWidth())
+                                        if (!railWindow) {
+                                            GaanaBottomNav(
+                                                section = section,
+                                                libraryTab = remember(graph) { graph.settings.flow(AppSettings.lastYtMusicTab) }.collectAsStateWithLifecycle().value == "library",
+                                                searchOpen = layers.lastOrNull() is AppLayer.Search,
+                                                onHome = {
+                                                    scope.launch { graph.settings.put(AppSettings.lastYtMusicTab, "home") }
+                                                    openSection(AppSection.YtMusic)
+                                                },
+                                                onSearch = openMusicSearch,
+                                                onLibrary = {
+                                                    scope.launch { graph.settings.put(AppSettings.lastYtMusicTab, "library") }
+                                                    openSection(AppSection.YtMusic)
+                                                },
+                                            )
+                                        }
                                     }
                                 }
                             }
@@ -1767,4 +1780,37 @@ private fun keyboardOverlap(): Dp {
     val withKeyboard = WindowInsets.safeDrawing.getBottom(density)
     val withoutKeyboard = WindowInsets.systemBars.union(WindowInsets.displayCutout).getBottom(density)
     return with(density) { (withKeyboard - withoutKeyboard).coerceAtLeast(0).toDp() }
+}
+
+
+@Composable
+private fun GaanaBottomNav(
+    section: AppSection,
+    libraryTab: Boolean,
+    searchOpen: Boolean,
+    onHome: () -> Unit,
+    onSearch: () -> Unit,
+    onLibrary: () -> Unit,
+) {
+    Column(Modifier.fillMaxWidth().background(Color(0xFF0F0F0F)).navigationBarsPadding()) {
+        HorizontalDivider(color = DesignColors.Divider)
+        Row(Modifier.fillMaxWidth().height(64.dp)) {
+            GaanaNavItem(Icons.Outlined.Home, "Home", section == AppSection.YtMusic && !libraryTab && !searchOpen, onHome, Modifier.weight(1f))
+            GaanaNavItem(Icons.Default.Search, "Search", searchOpen, onSearch, Modifier.weight(1f))
+            GaanaNavItem(Icons.Outlined.LibraryMusic, "Library", (section == AppSection.Library || (section == AppSection.YtMusic && libraryTab)) && !searchOpen, onLibrary, Modifier.weight(1f))
+        }
+    }
+}
+
+@Composable
+private fun GaanaNavItem(icon: ImageVector, label: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Column(
+        modifier.fillMaxSize().clickable(onClick = onClick)
+            .semantics { this.selected = selected; role = Role.Tab },
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
+    ) {
+        Icon(icon, label, Modifier.size(26.dp), tint = if (selected) Color.White else DesignColors.InkSecondary)
+        Text(label, color = if (selected) Color.White else DesignColors.InkSecondary, fontSize = 12.sp)
+    }
 }
