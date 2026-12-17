@@ -302,11 +302,11 @@ internal fun <T : Any> UnderlineTabRow(
                 .fillMaxWidth()
                 .horizontalWheelScroll(scrollState)
                 .horizontalScroll(scrollState)
-                .padding(horizontal = 12.dp),
+                .padding(horizontal = 16.dp),
         ) {
             Row(
                 Modifier.listKeyboardNavigation(ListOrientation.Horizontal),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
             ) {
                 entries.forEach { t ->
                     val active = t == selected
@@ -361,7 +361,7 @@ private fun <T : Any> UnderlineTabIndicator(selected: T?, entries: List<T>, boun
 @Composable
 internal fun TabLabel(text: String, active: Boolean) {
     // Both weights are always laid out, one hidden, so selecting a tab never changes its width.
-    Box(Modifier.padding(horizontal = 8.dp, vertical = 7.dp), contentAlignment = Alignment.Center) {
+    Box(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), contentAlignment = Alignment.Center) {
         TabLabelText(text, FontWeight.Medium, DesignColors.InkFaint, shown = !active)
         TabLabelText(text, FontWeight.SemiBold, DesignColors.Accent, shown = active)
     }
@@ -371,7 +371,7 @@ internal fun TabLabel(text: String, active: Boolean) {
 private fun TabLabelText(text: String, weight: FontWeight, color: Color, shown: Boolean) {
     Text(
         text,
-        style = TextStyle(fontSize = 13.sp, fontWeight = weight, color = color),
+        style = TextStyle(fontSize = 16.sp, fontWeight = weight, color = color),
         maxLines = 1,
         modifier = if (shown) Modifier else Modifier.alpha(0f).clearAndSetSemantics {},
     )

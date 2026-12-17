@@ -15,6 +15,7 @@ import androidx.compose.material3.DrawerDefaults
 import androidx.compose.material3.DrawerState
 import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -40,7 +41,20 @@ internal fun AppNavigationDrawer(
     content: @Composable () -> Unit,
 ) {
     if (platformUsesTouch) {
-        ModalNavigationDrawer(drawerContent = drawerContent, modifier = modifier, drawerState = drawerState, content = content)
+        // Profile sits top-right, so the drawer slides in from the RIGHT: RTL anchors the
+        // Material sheet to the right edge, while drawer + content stay LTR inside.
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+            ModalNavigationDrawer(
+                drawerContent = {
+                    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) { drawerContent() }
+                },
+                modifier = modifier,
+                drawerState = drawerState,
+                content = {
+                    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) { content() }
+                },
+            )
+        }
     } else {
         AccessibleModalNavigationDrawer(drawerContent = drawerContent, drawerState = drawerState, modifier = modifier, content = content)
     }
@@ -86,7 +100,7 @@ internal fun AccessibleModalNavigationDrawer(
     }
     // Slide offsets are absolute, not mirrored: the start-anchored sheet sits on the right in RTL.
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
-    val offscreen: (Int) -> Int = { width -> if (rtl) width else -width }
+    val offscreen: (Int) -> Int = { width -> width }
     // isTraversalGroup = true on the parent Box so the sheet's traversalIndex = -1f actually
     // sorts it before content/scrim siblings. Without this, Compose uses composition order and
     // the content underneath wins hit-test first.
@@ -112,7 +126,7 @@ internal fun AccessibleModalNavigationDrawer(
             visible = open,
             enter = slideInHorizontally(tween(250), offscreen),
             exit = slideOutHorizontally(tween(250), offscreen),
-            modifier = Modifier.semantics {
+            modifier = Modifier.align(androidx.compose.ui.Alignment.CenterEnd).semantics {
                 isTraversalGroup = true
                 traversalIndex = -1f
             },

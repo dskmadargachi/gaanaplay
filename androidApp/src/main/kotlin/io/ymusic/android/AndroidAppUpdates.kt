@@ -69,6 +69,7 @@ class AndroidAppUpdates(
     private val context: Context,
     private val client: KmpHttpClient,
     private val currentVersionCode: Int,
+    private val currentVersionName: String = "",
     private val scope: CoroutineScope,
     private val logger: Logger?,
     /** Download as soon as an update is offered, without asking. Mirrors the user's setting. */
@@ -384,8 +385,51 @@ class AndroidAppUpdates(
     }
 
     override suspend fun checkNow(): UpdateCheck {
+        // GaanaPlay updates live on GitHub Releases (dskmadargachi/gaanaplay).
+        val github = runCatching { githubUpdate() }.getOrNull()
+        if (github != null) {
+            accept(github)
+            return if (offer.value == null) UpdateCheck.UpToDate else UpdateCheck.Found
+        }
         accept((freshConfig() ?: return UpdateCheck.Failed).appUpdate)
         return if (offer.value == null) UpdateCheck.UpToDate else UpdateCheck.Found
+    }
+
+    /** Latest GaanaPlay on GitHub: version from the repo, APK + sha256 from the release asset. */
+    private suspend fun githubUpdate(): AppUpdate? = withContext(Dispatchers.IO) {
+        fun fetch(url: String): String {
+            val conn = java.net.URL(url).openConnection() as java.net.HttpURLConnection
+            conn.connectTimeout = 8000; conn.readTimeout = 8000
+            conn.setRequestProperty("User-Agent", "GaanaPlay")
+            conn.setRequestProperty("Accept", "application/vnd.github+json")
+            return conn.inputStream.bufferedReader().use { it.readText() }
+        }
+        val props = fetch("https://raw.githubusercontent.com/dskmadargachi/gaanaplay/main/gradle.properties")
+        val latest = Regex("""ymusic\.versionName=([0-9.]+)""").find(props)?.groupValues?.get(1) ?: return@withContext null
+        val latestCode = Regex("""ymusic\.versionCode=(\d+)""").find(props)?.groupValues?.get(1)?.toIntOrNull() ?: return@withContext null
+        fun parts(v: String) = v.split(".").map { it.toIntOrNull() ?: 0 }
+        val cur = parts(currentVersionName); val lat = parts(latest)
+        val newer = (0 until maxOf(cur.size, lat.size)).any { i ->
+            val a = lat.getOrElse(i) { 0 }; val b = cur.getOrElse(i) { 0 }
+            a > b && (0 until i).all { lat.getOrElse(it) { 0 } == cur.getOrElse(it) { 0 } }
+        }
+        if (!newer) return@withContext AppUpdate(
+            versionCode = currentVersionCode, versionName = currentVersionName, notes = "",
+            url = "", size = 0, sha256 = "", signature = "",
+        )
+        val rel = fetch("https://api.github.com/repos/dskmadargachi/gaanaplay/releases/latest")
+        val url = Regex(""""browser_download_url"\s*:\s*"([^"]+\.apk)"""").find(rel)?.groupValues?.get(1)
+            ?: "https://github.com/dskmadargachi/gaanaplay/releases/download/v1.0/gaanaplay.apk"
+        val size = Regex(""""size"\s*:\s*(\d+)""").findAll(rel).lastOrNull()?.groupValues?.get(1)?.toLongOrNull() ?: 0L
+        val sha = Regex(""""digest"\s*:\s*"sha256:([0-9a-fA-F]+)"""").find(rel)?.groupValues?.get(1)?.lowercase() ?: ""
+        AppUpdate(
+            versionCode = latestCode, versionName = latest,
+            notes = "GaanaPlay $latest is available on GitHub.",
+            url = url, size = size, sha256 = sha, signature = "",
+            changelogUrl = "https://github.com/dskmadargachi/gaanaplay/releases",
+            downloadPage = "https://github.com/dskmadargachi/gaanaplay/releases/latest",
+            installInApp = sha.isNotEmpty() && size > 0,
+        )
     }
 
     /** Named after the version AND hash: a re-published release must not continue the old bytes. */

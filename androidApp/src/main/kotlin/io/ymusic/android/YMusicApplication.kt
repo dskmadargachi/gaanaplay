@@ -510,6 +510,7 @@ class YMusicApplication : Application() {
             context = this,
             client = http.engine,
             currentVersionCode = BuildConfig.BASE_VERSION_CODE,
+            currentVersionName = BuildConfig.VERSION_NAME,
             scope = scope,
             logger = rootLogger,
             autoDownload = { settings.flow(AppSettings.autoDownloadUpdates).value },

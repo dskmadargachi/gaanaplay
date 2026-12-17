@@ -116,7 +116,7 @@ fun AppDrawer(
             LaunchedEffect(open) {
                 if (open && section in listed) activeItemFocus.requestFocus()
             }
-            Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).listKeyboardNavigation().padding(vertical = 8.dp)) {
+            Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()).listKeyboardNavigation().padding(vertical = 8.dp)) {
                 listed
                     .groupBy { it.group }
                     .entries
@@ -130,6 +130,11 @@ fun AppDrawer(
                         }
                     }
             }
+            Text(
+                "Created by Rajesh Das",
+                style = TextStyle(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.InkFaint),
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp),
+            )
         }
     }
 }
