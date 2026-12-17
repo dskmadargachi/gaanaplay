@@ -718,8 +718,13 @@ class YMusicApplication : Application() {
                 // The user's chosen download location (SAF content:// or file://). The flow picks one before
                 // enqueue, yet queued tasks have run with none set (YMUSIC-KMP-7R).
                 downloadFolder = {
-                    shared.settings.downloadLocationFolder()
-                        ?: throw DownloadFolderAccessException("(none)", IllegalStateException("no download folder is set"))
+                    // GaanaPlay private folder: app-specific storage + .nomedia, so downloaded
+                    // songs are visible/playable only inside GaanaPlay (no MediaStore scan,
+                    // other apps cannot see them). Manual and auto downloads both land here.
+                    val base = getExternalFilesDir(null) ?: filesDir
+                    val dir = java.io.File(base, "GaanaPlay").apply { mkdirs() }
+                    runCatching { java.io.File(dir, ".nomedia").createNewFile() }
+                    android.net.Uri.fromFile(dir).toString()
                 },
                 onCompleted = { task, result ->
                     registerCompletedDownload(shared.mediaStore, shared.settings, downloadScanner, task, result)

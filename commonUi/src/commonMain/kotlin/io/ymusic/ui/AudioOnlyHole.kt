@@ -42,6 +42,8 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.ColorMatrix
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.RectangleShape
@@ -163,10 +165,24 @@ internal fun AudioOnlyArtWave(
             initialValue = 1.05f, targetValue = 1.22f,
             animationSpec = infiniteRepeatable(tween(7000, easing = FastOutSlowInEasing), repeatMode = androidx.compose.animation.core.RepeatMode.Reverse),
         )
-        Box(Modifier.matchParentSize().graphicsLayer { scaleX = glow; scaleY = glow }.blur(48.dp)) {
+        // Strong visible glow: saturated artwork backdrop + palette radial glows.
+        // (Modifier.blur alone is a no-op below API 31 and the old 0.42 black dim
+        // washed it out to flat grey on device, so colour is painted explicitly.)
+        Box(Modifier.matchParentSize().graphicsLayer { scaleX = glow; scaleY = glow }.blur(64.dp)) {
             ArtBackdrop(art)
         }
-        Box(Modifier.matchParentSize().background(Color.Black.copy(alpha = 0.42f)))
+        val palette = remember(art.current) { art.current?.let { thumbnailPalette(it) } ?: listOf(Color(0xFFFF2A3C)) }
+        Canvas(Modifier.matchParentSize()) {
+            val drift = (glow - 1.05f) / 0.17f
+            palette.forEachIndexed { i, c ->
+                drawRect(brush = Brush.radialGradient(
+                    colors = listOf(c.copy(alpha = 0.85f), c.copy(alpha = 0.35f), Color.Transparent),
+                    center = Offset(size.width * (0.22f + 0.28f * i + 0.10f * drift), size.height * (0.30f + 0.16f * i)),
+                    radius = size.width * 0.85f))
+            }
+        }
+        Box(Modifier.matchParentSize().background(Brush.verticalGradient(
+            listOf(Color.Black.copy(alpha = 0.05f), Color.Transparent, Color.Black.copy(alpha = 0.55f)))))
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Box(
                 Modifier.size(side).shadow(18.dp, RoundedCornerShape(14.dp)).clip(RoundedCornerShape(14.dp)),
@@ -289,6 +305,7 @@ private fun BoxScope.ArtImageLayer(bitmap: ImageBitmap?, alpha: () -> Float) {
         contentDescription = null,
         modifier = Modifier.matchParentSize().graphicsLayer { this.alpha = alpha() },
         contentScale = ContentScale.Crop,
+        colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(2.2f) }),
     )
 }
 

@@ -52,8 +52,8 @@ data class QuickDownloadPreset(
         title = video.title,
         artist = null,
         thumbnailUrl = video.thumbs.largestThumbUrl(),
-        format = format,
-        requestedHeight = if (format.kind == DownloadKind.VIDEO) height else null,
+        format = if (format.kind == DownloadKind.AUDIO) format else DownloadFormat.AUDIO_WEBM, // GaanaPlay: audio files only
+        requestedHeight = null,
         fileName = DownloadFileNames.fromTitle(fileNamePrefix + video.title).ifEmpty { null },
         captions = if (captionLanguage == null) CaptionChoice(emptyList()) else null,
         audioLanguage = audioLanguage,
@@ -63,7 +63,7 @@ data class QuickDownloadPreset(
 
     /** This preset saving as [format] instead (null: unchanged); the height belongs to the old format, so a switch drops it. */
     fun withFormat(format: DownloadFormat?): QuickDownloadPreset =
-        if (format != null && format != this.format) copy(format = format, height = null) else this
+        if (format != null && format != this.format) copy(format = if (format.kind == DownloadKind.AUDIO) format else DownloadFormat.AUDIO_WEBM, // GaanaPlay: audio files only height = null) else this
 
     fun encode(): String = buildJsonObject {
         put(KEY_FORMAT, format.name)
@@ -97,7 +97,7 @@ data class QuickDownloadPreset(
             val json = Json.parseToJsonElement(raw).jsonObject
             val format = DownloadFormat.entries.firstOrNull { it.name == json.string(KEY_FORMAT) } ?: return default(ffmpegAvailable)
             return QuickDownloadPreset(
-                format = format,
+                format = if (format.kind == DownloadKind.AUDIO) format else DownloadFormat.AUDIO_WEBM, // GaanaPlay: audio files only
                 height = json.intOrNull(KEY_HEIGHT),
                 audioLanguage = json.stringOrNull(KEY_AUDIO),
                 captionLanguage = json.stringOrNull(KEY_CAPTION),

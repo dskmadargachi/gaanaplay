@@ -432,13 +432,13 @@ internal fun HomeBlurGlow(modifier: Modifier = Modifier) {
     Canvas(modifier) {
         val w = size.width; val h = size.height * 3.2f
         drawRect(brush = Brush.radialGradient(
-            colors = listOf(Color(0xFF7A1020).copy(alpha = 0.55f), Color.Transparent),
-            center = Offset(w * (0.18f + 0.14f * t), -h * 0.25f), radius = w * 0.75f))
+            colors = listOf(Color(0xFFFF2A3C).copy(alpha = 0.85f), Color.Transparent),
+            center = Offset(w * (0.18f + 0.14f * t), h * 0.05f), radius = w * 0.75f))
         drawRect(brush = Brush.radialGradient(
-            colors = listOf(Color(0xFF0E3A4A).copy(alpha = 0.50f), Color.Transparent),
-            center = Offset(w * (0.85f - 0.16f * t), -h * 0.15f), radius = w * 0.70f))
+            colors = listOf(Color(0xFF1E90FF).copy(alpha = 0.75f), Color.Transparent),
+            center = Offset(w * (0.85f - 0.16f * t), h * 0.02f), radius = w * 0.70f))
         drawRect(brush = Brush.radialGradient(
-            colors = listOf(Color(0xFF3A1450).copy(alpha = 0.40f), Color.Transparent),
+            colors = listOf(Color(0xFF9B30FF).copy(alpha = 0.70f), Color.Transparent),
             center = Offset(w * (0.52f + 0.10f * (1f - t)), h * 0.10f), radius = w * 0.65f))
     }
 }

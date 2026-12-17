@@ -452,6 +452,7 @@ private fun AppRoot(
             }
         }
         val availableOffline = rememberAvailableOffline(graph)
+        Top30AutoDownload(graph)
         // Add-to-playlist / save-queue entry points (video menus, Now Playing) set this; the host below
         // shows the dialog. Hoisted to the root for the same reason as the download launcher.
         var ytPlaylistRequest by remember { mutableStateOf<YtPlaylistRequest?>(null) }
@@ -1391,11 +1392,18 @@ private fun AppRoot(
                                                 libraryTab = libraryTabSelected,
                                                 searchOpen = layers.lastOrNull() is AppLayer.Search,
                                                 onHome = {
+                                                    // Close the Search layer first: it sits on top of the
+                                                    // YtMusic section, so switching section alone left
+                                                    // Search open and Home appeared dead.
+                                                    layers.filterIsInstance<AppLayer.Search>().forEach { it.session.close() }
+                                                    layers.removeAll { it is AppLayer.Search }
                                                     scope.launch { graph.settings.put(AppSettings.lastYtMusicTab, "home") }
                                                     openSection(AppSection.YtMusic)
                                                 },
                                                 onSearch = openMusicSearch,
                                                 onLibrary = {
+                                                    layers.filterIsInstance<AppLayer.Search>().forEach { it.session.close() }
+                                                    layers.removeAll { it is AppLayer.Search }
                                                     scope.launch { graph.settings.put(AppSettings.lastYtMusicTab, "library") }
                                                     openSection(AppSection.YtMusic)
                                                 },
