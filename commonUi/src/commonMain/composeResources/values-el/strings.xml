@@ -261,7 +261,7 @@
     <string name="settings_show_fps_hint">Εμφανίζει τα καρέ ανά δευτερόλεπτο πάνω στο βίντεο της Αναπαραγωγής τώρα. Η μέτρηση σταματά σε παύση ή όταν φύγετε από την οθόνη.</string>
     <string name="settings_licenses">Άδειες ανοιχτού κώδικα</string>
     <string name="settings_terms">Όροι &amp; απόρρητο</string>
-    <string name="settings_licenses_intro">Το YMusic είναι ανοιχτού κώδικα με άδεια GNU GPL v3.0. Περιλαμβάνει τα εξής στοιχεία:</string>
+    <string name="settings_licenses_intro">Το GaanaPlay είναι ανοιχτού κώδικα με άδεια GNU GPL v3.0. Περιλαμβάνει τα εξής στοιχεία:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Πείτε μας τι πήγε στραβά ή τι θα θέλατε να δείτε, στο GitHub ή με email. Συμπεριλάβετε τις ανώνυμες πληροφορίες σας παρακάτω για να βρούμε τα αρχεία καταγραφής σας και να απαντήσουμε.</string>
@@ -277,10 +277,10 @@
     <string name="feedback_github_hint">Δημόσιο. Ιδανικό για σφάλματα και ιδέες — άλλοι μπορούν να το παρακολουθούν και να προσθέτουν.</string>
     <string name="feedback_email_title">Email στο %1$s</string>
     <string name="feedback_email_hint">Ιδιωτικό. Ιδανικό για ερωτήσεις λογαριασμού ή προσωπικές.</string>
-    <string name="feedback_email_subject">Σχόλια για το YMusic</string>
+    <string name="feedback_email_subject">Σχόλια για το GaanaPlay</string>
     <string name="feedback_prefilled_note">Και τα δύο ανοίγουν με τις πληροφορίες ήδη συμπληρωμένες. Αν λείπουν, επικολλήστε τις — χωρίς αυτές δεν μπορούμε να βοηθήσουμε.</string>
     <string name="feedback_reports_off_title">Οι ανώνυμες αναφορές είναι απενεργοποιημένες</string>
-    <string name="feedback_reports_off_message">Για να εξετάσουμε το πρόβλημά σας χρειαζόμαστε τα αρχεία καταγραφής της εφαρμογής. Πατήστε Συνέχεια και το YMusic θα ενεργοποιήσει ξανά τις ανώνυμες αναφορές και θα στείλει τα αρχεία.</string>
+    <string name="feedback_reports_off_message">Για να εξετάσουμε το πρόβλημά σας χρειαζόμαστε τα αρχεία καταγραφής της εφαρμογής. Πατήστε Συνέχεια και το GaanaPlay θα ενεργοποιήσει ξανά τις ανώνυμες αναφορές και θα στείλει τα αρχεία.</string>
     <string name="feedback_reports_off_note">Δεν αποστέλλεται όνομα, email ή λογαριασμός. Μπορείτε να απενεργοποιήσετε ξανά τις αναφορές στις Ρυθμίσεις.</string>
     <string name="feedback_continue">Συνέχεια</string>
     <string name="feedback_sentry_link">ή μέσω Sentry</string>
@@ -338,7 +338,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Σύνδεση με το YouTube</string>
-    <string name="signin_preface_subtitle">και αποκτήστε όλες τις λειτουργίες του YouTube μέσα στο YMusic</string>
+    <string name="signin_preface_subtitle">και αποκτήστε όλες τις λειτουργίες του YouTube μέσα στο GaanaPlay</string>
     <string name="signin_enables">Η σύνδεση ενεργοποιεί:</string>
     <string name="signin_feature_home">Εξατομικευμένη αρχική ροή YouTube</string>
     <string name="signin_feature_subscriptions">Ροή εγγραφών</string>
@@ -351,8 +351,8 @@
     <string name="signin_screen_title">Σύνδεση</string>
     <string name="signin_loading">Φόρτωση σύνδεσης…</string>
     <string name="signin_unavailable">Η σύνδεση δεν είναι ακόμη διαθέσιμη σε αυτήν τη συσκευή</string>
-    <string name="signin_qr_title">Σάρωση με την εφαρμογή YMusic</string>
-    <string name="signin_qr_hint">Στο τηλέφωνό σας, ανοίξτε YMusic → Ρυθμίσεις → Σύνδεση συσκευών → Άνοιγμα κάμερας και σαρώστε αυτόν τον κωδικό.</string>
+    <string name="signin_qr_title">Σάρωση με την εφαρμογή GaanaPlay</string>
+    <string name="signin_qr_hint">Στο τηλέφωνό σας, ανοίξτε GaanaPlay → Ρυθμίσεις → Σύνδεση συσκευών → Άνοιγμα κάμερας και σαρώστε αυτόν τον κωδικό.</string>
     <string name="signin_qr_waiting">Αναμονή για το τηλέφωνο…</string>
     <string name="signin_qr_sas_hint">Το τηλέφωνό σας θα δείξει τον ίδιο κωδικό. Στείλτε μόνο αν ταιριάζουν.</string>
     <string name="signin_or_paste">Ή επικολλήστε cookies από ένα πρόγραμμα περιήγησης</string>
@@ -378,11 +378,11 @@
     <string name="signin_paste_no_cookie_title">Αυτό το αίτημα δεν έχει cookies</string>
     <string name="signin_paste_no_cookie_body">Αντιγράψτε ως cURL από άλλο αίτημα, κατά προτίμηση Fetch/XHR, για παράδειγμα:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Κατάλαβα</string>
-    <string name="cd_device_link_qr">Κωδικός QR για σάρωση με την εφαρμογή YMusic</string>
+    <string name="cd_device_link_qr">Κωδικός QR για σάρωση με την εφαρμογή GaanaPlay</string>
     <string name="settings_link_devices">Σύνδεση συσκευών</string>
     <string name="settings_link_devices_hint">Συνδεθείτε σε υπολογιστή σαρώνοντας τον κωδικό QR του</string>
     <string name="device_link_title">Σύνδεση συσκευών</string>
-    <string name="device_link_intro">Σαρώστε τον κωδικό QR που εμφανίζεται στο YMusic στον υπολογιστή σας. Αυτό το τηλέφωνο πρέπει να είναι ήδη συνδεδεμένο.</string>
+    <string name="device_link_intro">Σαρώστε τον κωδικό QR που εμφανίζεται στο GaanaPlay στον υπολογιστή σας. Αυτό το τηλέφωνο πρέπει να είναι ήδη συνδεδεμένο.</string>
     <string name="device_link_open_camera">Άνοιγμα κάμερας</string>
     <string name="device_link_scan_hint">Στρέψτε την κάμερα στον κωδικό QR του υπολογιστή</string>
     <string name="device_link_sas_hint">Αυτός ο κωδικός πρέπει να ταιριάζει με τον υπολογιστή. Αν όχι, πατήστε Ακύρωση.</string>
@@ -548,8 +548,8 @@
     <string name="folder_picker_use_folder">Χρήση αυτού του φακέλου</string>
     <string name="folder_picker_empty">Δεν υπάρχουν φάκελοι εδώ</string>
     <string name="folder_picker_storage_denied">Επιτρέψτε την πρόσβαση στα αρχεία μουσικής από τις ρυθμίσεις για να επιλέξετε φάκελο.</string>
-    <string name="folder_picker_companion_message">Αυτή η συσκευή δεν έχει επιλογέα φακέλων. Για να επιλέγετε φακέλους, κατεβάστε και εγκαταστήστε από αυτόν τον σύνδεσμο το YMusic Files, μια μικρή βοηθητική εφαρμογή του YMusic, και δοκιμάστε ξανά.</string>
-    <string name="folder_picker_companion_update">Το YMusic Files χρειάζεται ενημέρωση για να λειτουργεί με αυτήν την έκδοση του YMusic. Κατεβάστε και εγκαταστήστε την πιο πρόσφατη έκδοση από αυτόν τον σύνδεσμο και δοκιμάστε ξανά.</string>
+    <string name="folder_picker_companion_message">Αυτή η συσκευή δεν έχει επιλογέα φακέλων. Για να επιλέγετε φακέλους, κατεβάστε και εγκαταστήστε από αυτόν τον σύνδεσμο το GaanaPlay Files, μια μικρή βοηθητική εφαρμογή του GaanaPlay, και δοκιμάστε ξανά.</string>
+    <string name="folder_picker_companion_update">Το GaanaPlay Files χρειάζεται ενημέρωση για να λειτουργεί με αυτήν την έκδοση του GaanaPlay. Κατεβάστε και εγκαταστήστε την πιο πρόσφατη έκδοση από αυτόν τον σύνδεσμο και δοκιμάστε ξανά.</string>
     <string name="folder_picker_companion_open">Άνοιγμα συνδέσμου</string>
     <string name="folder_picker_missing">Αυτή η συσκευή δεν διαθέτει επιλογέα φακέλων, οπότε δεν μπορεί να επιλεγεί φάκελος.</string>
     <string name="error_supervised_account">Αυτός ο λογαριασμός Google είναι υπό επίβλεψη, επομένως το YouTube δεν μπορεί να χρησιμοποιηθεί εδώ. Αποσυνδεθείτε ή μεταβείτε σε άλλον λογαριασμό.</string>
@@ -598,7 +598,7 @@
     <string name="video_details_delete_message">Να διαγραφεί οριστικά το σχόλιό σας και όλες οι απαντήσεις του;</string>
     <string name="video_details_deleted">Το σχόλιο διαγράφηκε</string>
     <string name="cookie_protect_title">Να προστατευτεί η σύνδεσή σας με κωδικό πρόσβασης;</string>
-    <string name="cookie_protect_body">Η σύνδεσή σας είναι αποθηκευμένη σε αυτόν τον υπολογιστή, όπου μπορούν να τη διαβάσουν άλλες εφαρμογές που εκτελείτε. Ορίστε κωδικό πρόσβασης για να την κλειδώσετε. Το YMusic θα τον ζητά σε κάθε εκκίνηση.</string>
+    <string name="cookie_protect_body">Η σύνδεσή σας είναι αποθηκευμένη σε αυτόν τον υπολογιστή, όπου μπορούν να τη διαβάσουν άλλες εφαρμογές που εκτελείτε. Ορίστε κωδικό πρόσβασης για να την κλειδώσετε. Το GaanaPlay θα τον ζητά σε κάθε εκκίνηση.</string>
     <string name="cookie_password">Κωδικός πρόσβασης</string>
     <string name="cookie_protect_confirm">Επιβεβαίωση κωδικού πρόσβασης</string>
     <string name="cookie_protect_mismatch">Οι κωδικοί πρόσβασης δεν ταιριάζουν.</string>
@@ -614,7 +614,7 @@
     <string name="cookie_unlock_sign_out">Αποσύνδεση</string>
     <string name="cookie_unlock_sign_out_hint">Αφαιρεί αυτή την αποθηκευμένη σύνδεση.</string>
     <string name="cookie_unlock_sign_out_title">Αποσύνδεση;</string>
-    <string name="cookie_unlock_sign_out_body">Η αποθηκευμένη σύνδεση θα αφαιρεθεί από αυτόν τον υπολογιστή. Για να συνδεθείτε ξανά, σαρώστε τον κωδικό QR με την εφαρμογή YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Η αποθηκευμένη σύνδεση θα αφαιρεθεί από αυτόν τον υπολογιστή. Για να συνδεθείτε ξανά, σαρώστε τον κωδικό QR με την εφαρμογή GaanaPlay.</string>
     <string name="menu_details_comments">Λεπτομέρειες και σχόλια</string>
     <string name="menu_search_lyrics">Αναζήτηση στίχων</string>
     <string name="menu_speed_pitch">Ταχύτητα και τονικότητα</string>
@@ -626,7 +626,7 @@
     <string name="cd_move_to_top">Μετακίνηση στην κορυφή</string>
     <string name="dialog_undo">Αναίρεση</string>
     <string name="dialog_save">Αποθήκευση</string>
-    <string name="upgraded_message">Το YMusic ενημερώθηκε στην έκδοση %1$s</string>
+    <string name="upgraded_message">Το GaanaPlay ενημερώθηκε στην έκδοση %1$s</string>
     <string name="upgraded_view_changelog">Προβολή αλλαγών</string>
     <string name="menu_go_to_artist">Πήγαινε στον καλλιτέχνη</string>
     <string name="menu_go_to_album">Πήγαινε στο άλμπουμ</string>
@@ -665,9 +665,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Τα Windows απέκλεισαν ένα μέρος του YMusic.</string>
+    <string name="native_blocked">Τα Windows απέκλεισαν ένα μέρος του GaanaPlay.</string>
     <string name="media_engine_unavailable">Η μουσική και τα βίντεο δεν μπορούν να αναπαραχθούν εδώ, αλλά μπορείτε ακόμη να περιηγείστε και να κάνετε αναζήτηση.</string>
-    <string name="native_blocked_help">Σε υπολογιστή εργασίας ή σχολείου, ζητήστε από τον διαχειριστή να επιτρέψει το YMusic. Στον δικό σας υπολογιστή, ελέγξτε το Smart App Control στην Ασφάλεια των Windows.</string>
+    <string name="native_blocked_help">Σε υπολογιστή εργασίας ή σχολείου, ζητήστε από τον διαχειριστή να επιτρέψει το GaanaPlay. Στον δικό σας υπολογιστή, ελέγξτε το Smart App Control στην Ασφάλεια των Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Ανανέωση</string>
     <string name="a11y_loading">Φόρτωση</string>
@@ -695,7 +695,7 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Ό,τι έχει ληφθεί μέχρι τώρα θα διαγραφεί.</string>
     <string name="downloads_cancel_selected_keep">Διατήρηση</string>
-    <string name="data_dir_unusable">Το YMusic δεν μπορεί να ανοίξει τον φάκελο δεδομένων του, %1$s. Βεβαιωθείτε ότι είναι φάκελος στον οποίο μπορείτε να γράψετε και ανοίξτε ξανά το YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Το GaanaPlay δεν μπορεί να ανοίξει τον φάκελο δεδομένων του, %1$s. Βεβαιωθείτε ότι είναι φάκελος στον οποίο μπορείτε να γράψετε και ανοίξτε ξανά το GaanaPlay. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
     <string name="ymusic_account_title">λογαριασμός ymusic</string>
     <string name="ymusic_account_row_signed_out">Συνδέσου για να ψηφίζεις στο ymix</string>
@@ -933,7 +933,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">Αποκτήστε %1$s με οποιαδήποτε εισιτήρια ή έναν καφέ και μπείτε στη συνομιλία.</string>
     <string name="ymix_chat_join_title">Μπείτε στη συνομιλία</string>
-    <string name="ymix_chat_join_body">Οποιαδήποτε εισιτήρια ή ένας καφές ξεκλειδώνουν τη συνομιλία και βοηθούν το YMusic να συνεχίσει.</string>
+    <string name="ymix_chat_join_body">Οποιαδήποτε εισιτήρια ή ένας καφές ξεκλειδώνουν τη συνομιλία και βοηθούν το GaanaPlay να συνεχίσει.</string>
     <string name="ymix_badge_gold_donor">Χρυσός δωρητής</string>
     <string name="ymix_badge_platinum_donor">Πλατινένιος δωρητής</string>
     <string name="ymix_badge_diamond_donor">Διαμαντένιος δωρητής</string>
@@ -946,7 +946,7 @@
         <item quantity="one">%1$d καφές τον μήνα</item>
         <item quantity="other">%1$d καφέδες τον μήνα</item>
     </plurals>
-    <string name="ymix_buy_on_android">Παρακαλώ αγοράστε το στην εφαρμογή YMusic για Android</string>
+    <string name="ymix_buy_on_android">Παρακαλώ αγοράστε το στην εφαρμογή GaanaPlay για Android</string>
     <string name="ymix_store_move_coffee_body">Το Google Play σε αυτό το τηλέφωνο έχει έναν μηνιαίο καφέ που ανήκει σε άλλον λογαριασμό ymusic.</string>
     <string name="ymix_store_move_coffee">Μεταφορά σε αυτόν τον λογαριασμό</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -987,7 +987,7 @@
     </plurals>
     <string name="ymix_shop_buy">Αγορά</string>
     <string name="section_coffee">Κέρασέ με έναν καφέ</string>
-    <string name="ymix_coffee_title">Σας αρέσει το YMusic;</string>
+    <string name="ymix_coffee_title">Σας αρέσει το GaanaPlay;</string>
     <string name="ymix_coffee_one_time">Εφάπαξ</string>
     <string name="ymix_coffee_monthly">Μηνιαία</string>
     <plurals name="ymix_coffee_tickets">
@@ -1014,23 +1014,23 @@
     <string name="ymix_thanks_badge">Νέο σήμα: %1$s</string>
     <string name="ymix_thanks_badge_first">Εμφανίζεται δίπλα στο όνομά σας στη συνομιλία.</string>
     <string name="ymix_thanks_badge_next">Παίρνει τη θέση του σήματος «%1$s» δίπλα στο όνομά σας.</string>
-    <string name="ymix_thanks_tickets_body">Η υποστήριξή σας κρατά το YMusic ζωντανό. Διασκεδάστε με τα εισιτήριά σας στο ymix.</string>
-    <string name="ymix_shop_support_title">Υποστηρίξτε το YMusic</string>
-    <string name="ymix_shop_intro">Κάθε αγορά υποστηρίζει την ανάπτυξη του YMusic. Διασκεδάστε με τα εισιτήριά σας στο ymix.</string>
-    <string name="ymix_shop_small_print">Μέσω Google Play. Οι αγορές υποστηρίζουν την ανάπτυξη του YMusic και τα εισιτήρια δεν λήγουν ποτέ.</string>
-    <string name="ymix_coffee_support_body">Ένας καφές υποστηρίζει την ανάπτυξη του YMusic. Παίρνετε επίσης εισιτήρια ymix για να διασκεδάσετε.</string>
+    <string name="ymix_thanks_tickets_body">Η υποστήριξή σας κρατά το GaanaPlay ζωντανό. Διασκεδάστε με τα εισιτήριά σας στο ymix.</string>
+    <string name="ymix_shop_support_title">Υποστηρίξτε το GaanaPlay</string>
+    <string name="ymix_shop_intro">Κάθε αγορά υποστηρίζει την ανάπτυξη του GaanaPlay. Διασκεδάστε με τα εισιτήριά σας στο ymix.</string>
+    <string name="ymix_shop_small_print">Μέσω Google Play. Οι αγορές υποστηρίζουν την ανάπτυξη του GaanaPlay και τα εισιτήρια δεν λήγουν ποτέ.</string>
+    <string name="ymix_coffee_support_body">Ένας καφές υποστηρίζει την ανάπτυξη του GaanaPlay. Παίρνετε επίσης εισιτήρια ymix για να διασκεδάσετε.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">Ο %1$d καφές σας υποστηρίζει την ανάπτυξη του YMusic. Διασκεδάστε με τα εισιτήριά σας στο ymix.</item>
-        <item quantity="other">Οι %1$d καφέδες σας υποστηρίζουν την ανάπτυξη του YMusic. Διασκεδάστε με τα εισιτήριά σας στο ymix.</item>
+        <item quantity="one">Ο %1$d καφές σας υποστηρίζει την ανάπτυξη του GaanaPlay. Διασκεδάστε με τα εισιτήριά σας στο ymix.</item>
+        <item quantity="other">Οι %1$d καφέδες σας υποστηρίζουν την ανάπτυξη του GaanaPlay. Διασκεδάστε με τα εισιτήριά σας στο ymix.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Ευχαριστούμε που υποστηρίζετε το YMusic! Προστέθηκε %1$d εισιτήριο.</item>
-        <item quantity="other">Ευχαριστούμε που υποστηρίζετε το YMusic! Προστέθηκαν %1$d εισιτήρια.</item>
+        <item quantity="one">Ευχαριστούμε που υποστηρίζετε το GaanaPlay! Προστέθηκε %1$d εισιτήριο.</item>
+        <item quantity="other">Ευχαριστούμε που υποστηρίζετε το GaanaPlay! Προστέθηκαν %1$d εισιτήρια.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Με τα εισιτήρια υποστηρίζετε την ανάπτυξη του YMusic. Διασκεδάστε με αυτά στο ymix.</string>
+    <string name="ymix_no_ticket_support">Με τα εισιτήρια υποστηρίζετε την ανάπτυξη του GaanaPlay. Διασκεδάστε με αυτά στο ymix.</string>
     <string name="ymix_store_purchase_blocked">Οι αγορές έχουν τεθεί σε παύση για αυτόν τον λογαριασμό.</string>
     <string name="ymix_error_refund_blocked">Η ψηφοφορία έχει τεθεί σε παύση για αυτόν τον λογαριασμό μετά από επιστροφή χρημάτων για μια αγορά.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Απόκτηση Premium</string>
     <string name="ymix_claim_body">Ευχαριστούμε που αγοράσατε το Support Development! Ο λογαριασμός σας παίρνει Premium και εισιτήρια ymix. Ισχύει μία φορά, για έναν λογαριασμό.</string>
     <string name="ymix_claim_update_body">Ευχαριστούμε που αγοράσατε το Support Development! Ενημερώστε το στο Google Play για να πάρει ο λογαριασμός σας Premium και εισιτήρια ymix.</string>
@@ -1038,7 +1038,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Το Premium έχει ήδη αποκτηθεί με αυτόν τον λογαριασμό Google.</string>
     <string name="ymix_claim_not_bought">Αυτός ο λογαριασμός Google δεν έχει αγοράσει το Support Development.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Οι αγορές γίνονται μέσω της εφαρμογής μας Support Development στο Google Play. Είναι επί πληρωμή: αγοράζοντάς την, ο λογαριασμός σας παίρνει και Premium και εισιτήρια ymix. Αν την έχετε ήδη, ενημερώστε την.</string>
     <string name="ymix_store_app_open">Άνοιγμα Google Play</string>

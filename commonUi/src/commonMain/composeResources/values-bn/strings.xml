@@ -261,7 +261,7 @@
     <string name="settings_show_fps_hint">Now Playing ভিডিওর উপর প্রতি সেকেন্ডে ফ্রেম দেখান। বিরতি দিলে বা স্ক্রিন ছেড়ে গেলে মাপা বন্ধ হয়।</string>
     <string name="settings_licenses">ওপেন সোর্স লাইসেন্স</string>
     <string name="settings_terms">শর্তাবলী ও গোপনীয়তা</string>
-    <string name="settings_licenses_intro">YMusic GNU GPL v3.0-এর অধীনে ওপেন সোর্স। এতে এই উপাদানগুলো রয়েছে:</string>
+    <string name="settings_licenses_intro">GaanaPlay GNU GPL v3.0-এর অধীনে ওপেন সোর্স। এতে এই উপাদানগুলো রয়েছে:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">কী সমস্যা হয়েছে বা আপনি কী দেখতে চান, তা GitHub-এ বা ইমেলে আমাদের জানান। নিচের বেনামী তথ্য যোগ করুন, যাতে আমরা আপনার লগ খুঁজে উত্তর দিতে পারি।</string>
@@ -277,10 +277,10 @@
     <string name="feedback_github_hint">সর্বজনীন। বাগ ও আইডিয়ার জন্য সেরা — অন্যরা অনুসরণ করতে ও যোগ করতে পারেন।</string>
     <string name="feedback_email_title">%1$s-এ ইমেল করুন</string>
     <string name="feedback_email_hint">ব্যক্তিগত। অ্যাকাউন্ট বা ব্যক্তিগত প্রশ্নের জন্য সেরা।</string>
-    <string name="feedback_email_subject">YMusic মতামত</string>
+    <string name="feedback_email_subject">GaanaPlay মতামত</string>
     <string name="feedback_prefilled_note">দুটোই তথ্য আগে থেকে পূরণ করা অবস্থায় খোলে। না থাকলে পেস্ট করুন — এটি ছাড়া আমরা সাহায্য করতে পারি না।</string>
     <string name="feedback_reports_off_title">বেনামী রিপোর্ট বন্ধ আছে</string>
-    <string name="feedback_reports_off_message">আপনার সমস্যা দেখতে আমাদের এই অ্যাপের লগ দরকার। চালিয়ে যান-এ ট্যাপ করুন, YMusic বেনামী রিপোর্ট আবার চালু করে লগ পাঠাবে।</string>
+    <string name="feedback_reports_off_message">আপনার সমস্যা দেখতে আমাদের এই অ্যাপের লগ দরকার। চালিয়ে যান-এ ট্যাপ করুন, GaanaPlay বেনামী রিপোর্ট আবার চালু করে লগ পাঠাবে।</string>
     <string name="feedback_reports_off_note">কোনো নাম, ইমেল বা অ্যাকাউন্ট পাঠানো হয় না। সেটিংসে আবার রিপোর্ট বন্ধ করতে পারেন।</string>
     <string name="feedback_continue">চালিয়ে যান</string>
     <string name="feedback_sentry_link">অথবা Sentry-এর মাধ্যমে</string>
@@ -338,7 +338,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube দিয়ে সাইন ইন করুন</string>
-    <string name="signin_preface_subtitle">এবং YMusic-এর ভেতরেই YouTube-এর সব ফিচার পান</string>
+    <string name="signin_preface_subtitle">এবং GaanaPlay-এর ভেতরেই YouTube-এর সব ফিচার পান</string>
     <string name="signin_enables">সাইন ইন করলে পাবেন:</string>
     <string name="signin_feature_home">ব্যক্তিগতকৃত YouTube হোম ফিড</string>
     <string name="signin_feature_subscriptions">সাবস্ক্রিপশন ফিড</string>
@@ -351,8 +351,8 @@
     <string name="signin_screen_title">সাইন ইন</string>
     <string name="signin_loading">সাইন ইন লোড হচ্ছে…</string>
     <string name="signin_unavailable">এই ডিভাইসে এখনও সাইন ইন উপলব্ধ নয়</string>
-    <string name="signin_qr_title">YMusic অ্যাপ দিয়ে স্ক্যান করুন</string>
-    <string name="signin_qr_hint">আপনার ফোনে YMusic খুলুন → সেটিংস → ডিভাইস লিঙ্ক করুন → ক্যামেরা খুলুন, তারপর এই কোডটি স্ক্যান করুন।</string>
+    <string name="signin_qr_title">GaanaPlay অ্যাপ দিয়ে স্ক্যান করুন</string>
+    <string name="signin_qr_hint">আপনার ফোনে GaanaPlay খুলুন → সেটিংস → ডিভাইস লিঙ্ক করুন → ক্যামেরা খুলুন, তারপর এই কোডটি স্ক্যান করুন।</string>
     <string name="signin_qr_waiting">ফোনের জন্য অপেক্ষা করা হচ্ছে…</string>
     <string name="signin_qr_sas_hint">আপনার ফোনে এই একই কোড দেখাবে। মিললে তবেই পাঠান।</string>
     <string name="signin_or_paste">অথবা ব্রাউজার থেকে কুকি পেস্ট করুন</string>
@@ -378,11 +378,11 @@
     <string name="signin_paste_no_cookie_title">ওই রিকোয়েস্টে কোনো কুকি নেই</string>
     <string name="signin_paste_no_cookie_body">অন্য একটি রিকোয়েস্ট থেকে Copy as cURL করুন, বিশেষত Fetch/XHR, যেমন:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">বুঝেছি</string>
-    <string name="cd_device_link_qr">YMusic অ্যাপ দিয়ে স্ক্যান করার QR কোড</string>
+    <string name="cd_device_link_qr">GaanaPlay অ্যাপ দিয়ে স্ক্যান করার QR কোড</string>
     <string name="settings_link_devices">ডিভাইস লিঙ্ক করুন</string>
     <string name="settings_link_devices_hint">কম্পিউটারের QR কোড স্ক্যান করে সেখানে সাইন ইন করুন</string>
     <string name="device_link_title">ডিভাইস লিঙ্ক করুন</string>
-    <string name="device_link_intro">আপনার কম্পিউটারে YMusic-এ দেখানো QR কোডটি স্ক্যান করুন। এই ফোনে আগে থেকেই সাইন ইন থাকতে হবে।</string>
+    <string name="device_link_intro">আপনার কম্পিউটারে GaanaPlay-এ দেখানো QR কোডটি স্ক্যান করুন। এই ফোনে আগে থেকেই সাইন ইন থাকতে হবে।</string>
     <string name="device_link_open_camera">ক্যামেরা খুলুন</string>
     <string name="device_link_scan_hint">ক্যামেরাটি কম্পিউটারের QR কোডের দিকে ধরুন</string>
     <string name="device_link_sas_hint">এই কোডটি কম্পিউটারের সাথে মিলতে হবে। না মিললে বাতিল-এ ট্যাপ করুন।</string>
@@ -548,8 +548,8 @@
     <string name="folder_picker_use_folder">এই ফোল্ডার ব্যবহার করুন</string>
     <string name="folder_picker_empty">এখানে কোনো ফোল্ডার নেই</string>
     <string name="folder_picker_storage_denied">ফোল্ডার বেছে নিতে সেটিংসে আপনার মিউজিক ফাইলের অ্যাক্সেস দিন।</string>
-    <string name="folder_picker_companion_message">এই ডিভাইসে কোনো ফোল্ডার বাছাইকারী নেই। ফোল্ডার বেছে নিতে এই লিঙ্ক থেকে YMusic-এর ছোট সহায়ক অ্যাপ YMusic Files ডাউনলোড ও ইনস্টল করুন, তারপর আবার চেষ্টা করুন।</string>
-    <string name="folder_picker_companion_update">YMusic-এর এই সংস্করণের সঙ্গে কাজ করতে YMusic Files আপডেট করা দরকার। এই লিঙ্ক থেকে সর্বশেষ সংস্করণ ডাউনলোড ও ইনস্টল করুন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="folder_picker_companion_message">এই ডিভাইসে কোনো ফোল্ডার বাছাইকারী নেই। ফোল্ডার বেছে নিতে এই লিঙ্ক থেকে GaanaPlay-এর ছোট সহায়ক অ্যাপ GaanaPlay Files ডাউনলোড ও ইনস্টল করুন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="folder_picker_companion_update">GaanaPlay-এর এই সংস্করণের সঙ্গে কাজ করতে GaanaPlay Files আপডেট করা দরকার। এই লিঙ্ক থেকে সর্বশেষ সংস্করণ ডাউনলোড ও ইনস্টল করুন, তারপর আবার চেষ্টা করুন।</string>
     <string name="folder_picker_companion_open">লিঙ্ক খুলুন</string>
     <string name="folder_picker_missing">এই ডিভাইসে কোনো ফোল্ডার পিকার নেই, তাই ফোল্ডার বেছে নেওয়া যাবে না।</string>
     <string name="error_supervised_account">এই Google অ্যাকাউন্টটি তত্ত্বাবধানে আছে, তাই এখানে YouTube ব্যবহার করা যাবে না। সাইন আউট করুন বা অন্য অ্যাকাউন্টে যান।</string>
@@ -598,7 +598,7 @@
     <string name="video_details_delete_message">আপনার মন্তব্য এবং এর সব উত্তর স্থায়ীভাবে মুছবেন?</string>
     <string name="video_details_deleted">মন্তব্য মুছে ফেলা হয়েছে</string>
     <string name="cookie_protect_title">পাসওয়ার্ড দিয়ে আপনার সাইন ইন সুরক্ষিত করবেন?</string>
-    <string name="cookie_protect_body">আপনার সাইন ইন এই কম্পিউটারে সেভ করা আছে, যেখানে আপনার চালানো অন্য অ্যাপ এটি পড়তে পারে। এটি লক করতে একটি পাসওয়ার্ড সেট করুন; YMusic প্রতিবার চালু হওয়ার সময় এটি চাইবে।</string>
+    <string name="cookie_protect_body">আপনার সাইন ইন এই কম্পিউটারে সেভ করা আছে, যেখানে আপনার চালানো অন্য অ্যাপ এটি পড়তে পারে। এটি লক করতে একটি পাসওয়ার্ড সেট করুন; GaanaPlay প্রতিবার চালু হওয়ার সময় এটি চাইবে।</string>
     <string name="cookie_password">পাসওয়ার্ড</string>
     <string name="cookie_protect_confirm">পাসওয়ার্ড নিশ্চিত করুন</string>
     <string name="cookie_protect_mismatch">পাসওয়ার্ড দুটি মিলছে না।</string>
@@ -614,7 +614,7 @@
     <string name="cookie_unlock_sign_out">সাইন আউট</string>
     <string name="cookie_unlock_sign_out_hint">সেভ করা এই সাইন ইন সরিয়ে দেয়।</string>
     <string name="cookie_unlock_sign_out_title">সাইন আউট করবেন?</string>
-    <string name="cookie_unlock_sign_out_body">এটি এই কম্পিউটার থেকে সেভ করা সাইন ইন সরিয়ে দেবে। আবার সাইন ইন করতে YMusic অ্যাপ দিয়ে QR কোড স্ক্যান করুন।</string>
+    <string name="cookie_unlock_sign_out_body">এটি এই কম্পিউটার থেকে সেভ করা সাইন ইন সরিয়ে দেবে। আবার সাইন ইন করতে GaanaPlay অ্যাপ দিয়ে QR কোড স্ক্যান করুন।</string>
     <string name="menu_details_comments">বিবরণ ও মন্তব্য</string>
     <string name="menu_search_lyrics">গানের কথা খুঁজুন</string>
     <string name="menu_speed_pitch">গতি ও পিচ</string>
@@ -626,7 +626,7 @@
     <string name="cd_move_to_top">শীর্ষে সরান</string>
     <string name="dialog_undo">পূর্বাবস্থায় ফেরান</string>
     <string name="dialog_save">সংরক্ষণ করুন</string>
-    <string name="upgraded_message">YMusic %1$s সংস্করণে আপডেট হয়েছে</string>
+    <string name="upgraded_message">GaanaPlay %1$s সংস্করণে আপডেট হয়েছে</string>
     <string name="upgraded_view_changelog">পরিবর্তনের তালিকা দেখুন</string>
     <string name="menu_go_to_artist">শিল্পীতে যান</string>
     <string name="menu_go_to_album">অ্যালবামে যান</string>
@@ -665,9 +665,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows YMusic-এর একটি অংশ ব্লক করেছে।</string>
+    <string name="native_blocked">Windows GaanaPlay-এর একটি অংশ ব্লক করেছে।</string>
     <string name="media_engine_unavailable">এখানে গান ও ভিডিও চালানো যাচ্ছে না, তবে আপনি এখনও ব্রাউজ ও সার্চ করতে পারবেন।</string>
-    <string name="native_blocked_help">অফিস বা স্কুলের পিসিতে আপনার অ্যাডমিনিস্ট্রেটরকে YMusic অনুমতি দিতে বলুন। নিজের পিসিতে Windows Security-তে Smart App Control দেখুন।</string>
+    <string name="native_blocked_help">অফিস বা স্কুলের পিসিতে আপনার অ্যাডমিনিস্ট্রেটরকে GaanaPlay অনুমতি দিতে বলুন। নিজের পিসিতে Windows Security-তে Smart App Control দেখুন।</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">রিফ্রেশ হচ্ছে</string>
     <string name="a11y_loading">লোড হচ্ছে</string>
@@ -695,9 +695,9 @@
     </plurals>
     <string name="downloads_cancel_selected_message">এখন পর্যন্ত যা ডাউনলোড হয়েছে তা মুছে ফেলা হবে।</string>
     <string name="downloads_cancel_selected_keep">রাখুন</string>
-    <string name="data_dir_unusable">YMusic তার ডেটা ফোল্ডার, %1$s, খুলতে পারছে না। নিশ্চিত করুন যে এটি এমন একটি ফোল্ডার যেখানে আপনি লিখতে পারেন, তারপর আবার YMusic খুলুন। (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay তার ডেটা ফোল্ডার, %1$s, খুলতে পারছে না। নিশ্চিত করুন যে এটি এমন একটি ফোল্ডার যেখানে আপনি লিখতে পারেন, তারপর আবার GaanaPlay খুলুন। (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
-    <string name="ymusic_account_title">ymusic অ্যাকাউন্ট</string>
+    <string name="ymusic_account_title">GaanaPlay অ্যাকাউন্ট</string>
     <string name="ymusic_account_row_signed_out">ymix-এ ভোট দিতে সাইন ইন করুন</string>
     <string name="ymusic_account_row_signed_in">%1$s হিসেবে সাইন ইন করা আছে</string>
     <string name="ymusic_account_nickname">ডাকনাম</string>
@@ -933,7 +933,7 @@
     <string name="ymix_premium">প্রিমিয়াম</string>
     <string name="ymix_premium_pitch">যেকোনো টিকিট বা একটি কফি কিনে %1$s পান এবং চ্যাটে যোগ দিন।</string>
     <string name="ymix_chat_join_title">চ্যাটে যোগ দিন</string>
-    <string name="ymix_chat_join_body">যেকোনো টিকিট বা একটি কফি চ্যাট খুলে দেয় এবং YMusic চালু রাখতে সাহায্য করে।</string>
+    <string name="ymix_chat_join_body">যেকোনো টিকিট বা একটি কফি চ্যাট খুলে দেয় এবং GaanaPlay চালু রাখতে সাহায্য করে।</string>
     <string name="ymix_badge_gold_donor">গোল্ড দাতা</string>
     <string name="ymix_badge_platinum_donor">প্ল্যাটিনাম দাতা</string>
     <string name="ymix_badge_diamond_donor">ডায়মন্ড দাতা</string>
@@ -946,7 +946,7 @@
         <item quantity="one">প্রতি মাসে %1$dটি কফি</item>
         <item quantity="other">প্রতি মাসে %1$dটি কফি</item>
     </plurals>
-    <string name="ymix_buy_on_android">অনুগ্রহ করে YMusic Android অ্যাপে কিনুন</string>
+    <string name="ymix_buy_on_android">অনুগ্রহ করে GaanaPlay Android অ্যাপে কিনুন</string>
     <string name="ymix_store_move_coffee_body">এই ফোনের Google Play-তে একটি মাসিক কফি আছে যা অন্য ymusic অ্যাকাউন্টের।</string>
     <string name="ymix_store_move_coffee">এটি এই অ্যাকাউন্টে সরান</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -987,7 +987,7 @@
     </plurals>
     <string name="ymix_shop_buy">কিনুন</string>
     <string name="section_coffee">আমাকে একটি কফি কিনে দিন</string>
-    <string name="ymix_coffee_title">YMusic ভালো লাগছে?</string>
+    <string name="ymix_coffee_title">GaanaPlay ভালো লাগছে?</string>
     <string name="ymix_coffee_one_time">একবার</string>
     <string name="ymix_coffee_monthly">মাসিক</string>
     <plurals name="ymix_coffee_tickets">
@@ -1014,23 +1014,23 @@
     <string name="ymix_thanks_badge">আপনি %1$s ব্যাজ পেয়েছেন</string>
     <string name="ymix_thanks_badge_first">এটি চ্যাটে আপনার নামের পাশে দেখা যায়।</string>
     <string name="ymix_thanks_badge_next">এটি আপনার নামের পাশে থাকা %1$s ব্যাজের জায়গা নেয়।</string>
-    <string name="ymix_thanks_tickets_body">আপনার সমর্থন YMusic-কে চালু রাখে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</string>
-    <string name="ymix_shop_support_title">YMusic-কে সমর্থন করুন</string>
-    <string name="ymix_shop_intro">প্রতিটি কেনাকাটা YMusic-এর উন্নয়নে সহায়তা করে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</string>
-    <string name="ymix_shop_small_print">Google Play-এর মাধ্যমে কেনা হয়। কেনাকাটা YMusic-এর উন্নয়নে সহায়তা করে, আর টিকিটের মেয়াদ কখনও শেষ হয় না।</string>
-    <string name="ymix_coffee_support_body">একটি কফি YMusic-এর উন্নয়নে সহায়তা করে। সাথে মজা করার জন্য ymix টিকিটও পাবেন।</string>
+    <string name="ymix_thanks_tickets_body">আপনার সমর্থন GaanaPlay-কে চালু রাখে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</string>
+    <string name="ymix_shop_support_title">GaanaPlay-কে সমর্থন করুন</string>
+    <string name="ymix_shop_intro">প্রতিটি কেনাকাটা GaanaPlay-এর উন্নয়নে সহায়তা করে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</string>
+    <string name="ymix_shop_small_print">Google Play-এর মাধ্যমে কেনা হয়। কেনাকাটা GaanaPlay-এর উন্নয়নে সহায়তা করে, আর টিকিটের মেয়াদ কখনও শেষ হয় না।</string>
+    <string name="ymix_coffee_support_body">একটি কফি GaanaPlay-এর উন্নয়নে সহায়তা করে। সাথে মজা করার জন্য ymix টিকিটও পাবেন।</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">আপনার %1$dটি কফি YMusic-এর উন্নয়নে সহায়তা করে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</item>
-        <item quantity="other">আপনার %1$dটি কফি YMusic-এর উন্নয়নে সহায়তা করে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</item>
+        <item quantity="one">আপনার %1$dটি কফি GaanaPlay-এর উন্নয়নে সহায়তা করে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</item>
+        <item quantity="other">আপনার %1$dটি কফি GaanaPlay-এর উন্নয়নে সহায়তা করে। ymix-এ আপনার টিকিটগুলো নিয়ে মজা করুন।</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">YMusic-কে সমর্থন করার জন্য ধন্যবাদ! %1$dটি টিকিট যোগ হয়েছে।</item>
-        <item quantity="other">YMusic-কে সমর্থন করার জন্য ধন্যবাদ! %1$dটি টিকিট যোগ হয়েছে।</item>
+        <item quantity="one">GaanaPlay-কে সমর্থন করার জন্য ধন্যবাদ! %1$dটি টিকিট যোগ হয়েছে।</item>
+        <item quantity="other">GaanaPlay-কে সমর্থন করার জন্য ধন্যবাদ! %1$dটি টিকিট যোগ হয়েছে।</item>
     </plurals>
-    <string name="ymix_no_ticket_support">টিকিট নিলে YMusic-এর উন্নয়নে সহায়তা হয়। ymix-এ এগুলো নিয়ে মজা করুন।</string>
+    <string name="ymix_no_ticket_support">টিকিট নিলে GaanaPlay-এর উন্নয়নে সহায়তা হয়। ymix-এ এগুলো নিয়ে মজা করুন।</string>
     <string name="ymix_store_purchase_blocked">এই অ্যাকাউন্টের জন্য কেনাকাটা স্থগিত আছে।</string>
     <string name="ymix_error_refund_blocked">একটি কেনাকাটার টাকা ফেরতের পর এই অ্যাকাউন্টের জন্য ভোট দেওয়া স্থগিত আছে।</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">প্রিমিয়াম নিন</string>
     <string name="ymix_claim_body">Support Development কেনার জন্য ধন্যবাদ! আপনার অ্যাকাউন্ট প্রিমিয়াম ও ymix টিকিট পাবে। এটি একবারই, একটি অ্যাকাউন্টে নেওয়া যায়।</string>
     <string name="ymix_claim_update_body">Support Development কেনার জন্য ধন্যবাদ! আপনার অ্যাকাউন্টে প্রিমিয়াম ও ymix টিকিট নিতে Google Play-তে এটি আপডেট করুন।</string>
@@ -1038,7 +1038,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">এই Google অ্যাকাউন্ট দিয়ে প্রিমিয়াম আগেই নেওয়া হয়েছে।</string>
     <string name="ymix_claim_not_bought">এই Google অ্যাকাউন্টে Support Development কেনা হয়নি।</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">কেনাকাটা Google Play-তে আমাদের Support Development অ্যাপের মাধ্যমে হয়। এটি পেইড অ্যাপ: কিনলে আপনার অ্যাকাউন্ট প্রিমিয়াম ও ymix টিকিটও পাবে। আগে থেকেই থাকলে আপডেট করুন।</string>
     <string name="ymix_store_app_open">Google Play খুলুন</string>

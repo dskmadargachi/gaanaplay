@@ -261,7 +261,7 @@
     <string name="settings_show_fps_hint">Kuva kaadrisagedus vaate Praegu mängib video peal. Mõõtmine peatub pausi ajal või kui sellelt ekraanilt lahkud.</string>
     <string name="settings_licenses">Avatud lähtekoodi litsentsid</string>
     <string name="settings_terms">Tingimused ja privaatsus</string>
-    <string name="settings_licenses_intro">YMusic on avatud lähtekoodiga litsentsi GNU GPL v3.0 alusel. See sisaldab järgmisi komponente:</string>
+    <string name="settings_licenses_intro">GaanaPlay on avatud lähtekoodiga litsentsi GNU GPL v3.0 alusel. See sisaldab järgmisi komponente:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Kirjuta meile, mis läks valesti või mida sooviksid näha, GitHubis või e-postiga. Lisa allolev anonüümne teave, et leiaksime sinu logid ja saaksime vastata.</string>
@@ -277,10 +277,10 @@
     <string name="feedback_github_hint">Avalik. Sobib kõige paremini vigade ja ideede jaoks — teised saavad seda jälgida ja täiendada.</string>
     <string name="feedback_email_title">Kirjuta aadressile %1$s</string>
     <string name="feedback_email_hint">Privaatne. Sobib kõige paremini konto- või isiklike küsimuste jaoks.</string>
-    <string name="feedback_email_subject">YMusicu tagasiside</string>
+    <string name="feedback_email_subject">GaanaPlayu tagasiside</string>
     <string name="feedback_prefilled_note">Mõlemad avanevad juba täidetud teabega. Kui see puudub, kleepige see — ilma selleta me aidata ei saa.</string>
     <string name="feedback_reports_off_title">Anonüümsed aruanded on välja lülitatud</string>
-    <string name="feedback_reports_off_message">Teie probleemi uurimiseks vajame selle rakenduse logisid. Puudutage Jätka ja YMusic lülitab anonüümsed aruanded uuesti sisse ning saadab logid.</string>
+    <string name="feedback_reports_off_message">Teie probleemi uurimiseks vajame selle rakenduse logisid. Puudutage Jätka ja GaanaPlay lülitab anonüümsed aruanded uuesti sisse ning saadab logid.</string>
     <string name="feedback_reports_off_note">Nime, e-posti ega kontot ei saadeta. Aruanded saate sätetes uuesti välja lülitada.</string>
     <string name="feedback_continue">Jätka</string>
     <string name="feedback_sentry_link">või Sentry kaudu</string>
@@ -338,7 +338,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Logi sisse YouTube'iga</string>
-    <string name="signin_preface_subtitle">ja saa kõik YouTube'i funktsioonid YMusicus</string>
+    <string name="signin_preface_subtitle">ja saa kõik YouTube'i funktsioonid GaanaPlayus</string>
     <string name="signin_enables">Sisselogimine võimaldab:</string>
     <string name="signin_feature_home">Isikupärastatud YouTube'i avalehe voog</string>
     <string name="signin_feature_subscriptions">Tellimuste voog</string>
@@ -351,8 +351,8 @@
     <string name="signin_screen_title">Sisselogimine</string>
     <string name="signin_loading">Sisselogimise laadimine…</string>
     <string name="signin_unavailable">Sisselogimine pole selles seadmes veel saadaval</string>
-    <string name="signin_qr_title">Skanni YMusicu rakendusega</string>
-    <string name="signin_qr_hint">Ava telefonis YMusic → Sätted → Seo seadmed → Ava kaamera ja skanni see kood.</string>
+    <string name="signin_qr_title">Skanni GaanaPlayu rakendusega</string>
+    <string name="signin_qr_hint">Ava telefonis GaanaPlay → Sätted → Seo seadmed → Ava kaamera ja skanni see kood.</string>
     <string name="signin_qr_waiting">Telefoni ootamine…</string>
     <string name="signin_qr_sas_hint">Telefon näitab sama koodi. Saada ainult siis, kui need ühtivad.</string>
     <string name="signin_or_paste">Või kleebi küpsised brauserist</string>
@@ -378,11 +378,11 @@
     <string name="signin_paste_no_cookie_title">Sellel päringul pole küpsiseid</string>
     <string name="signin_paste_no_cookie_body">Kasuta Copy as cURL mõnel teisel päringul, eelistatavalt Fetch/XHR, näiteks:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Selge</string>
-    <string name="cd_device_link_qr">QR-kood YMusicu rakendusega skannimiseks</string>
+    <string name="cd_device_link_qr">QR-kood GaanaPlayu rakendusega skannimiseks</string>
     <string name="settings_link_devices">Seo seadmed</string>
     <string name="settings_link_devices_hint">Logi arvutis sisse, skannides selle QR-koodi</string>
     <string name="device_link_title">Seo seadmed</string>
-    <string name="device_link_intro">Skanni QR-kood, mida YMusic arvutis näitab. See telefon peab olema juba sisse logitud.</string>
+    <string name="device_link_intro">Skanni QR-kood, mida GaanaPlay arvutis näitab. See telefon peab olema juba sisse logitud.</string>
     <string name="device_link_open_camera">Ava kaamera</string>
     <string name="device_link_scan_hint">Suuna kaamera arvuti QR-koodile</string>
     <string name="device_link_sas_hint">See kood peab ühtima arvutis olevaga. Kui ei ühti, puuduta Tühista.</string>
@@ -548,8 +548,8 @@
     <string name="folder_picker_use_folder">Kasuta seda kausta</string>
     <string name="folder_picker_empty">Siin pole kaustu</string>
     <string name="folder_picker_storage_denied">Kausta valimiseks luba seadetes juurdepääs oma muusikafailidele.</string>
-    <string name="folder_picker_companion_message">Sellel seadmel pole kaustavalijat. Kaustade valimiseks laadi sellelt lingilt alla ja installi YMusic Files – väike YMusicu abirakendus – ning proovi uuesti.</string>
-    <string name="folder_picker_companion_update">YMusic Files vajab selle YMusicu versiooniga töötamiseks värskendust. Laadi sellelt lingilt alla ja installi uusim versioon ning proovi uuesti.</string>
+    <string name="folder_picker_companion_message">Sellel seadmel pole kaustavalijat. Kaustade valimiseks laadi sellelt lingilt alla ja installi GaanaPlay Files – väike GaanaPlayu abirakendus – ning proovi uuesti.</string>
+    <string name="folder_picker_companion_update">GaanaPlay Files vajab selle GaanaPlayu versiooniga töötamiseks värskendust. Laadi sellelt lingilt alla ja installi uusim versioon ning proovi uuesti.</string>
     <string name="folder_picker_companion_open">Ava link</string>
     <string name="folder_picker_missing">Selles seadmes pole kaustavalijat, seega ei saa kausta valida.</string>
     <string name="error_supervised_account">See Google'i konto on järelevalve all, seega ei saa YouTube'i siin kasutada. Logi välja või vaheta teise konto vastu.</string>
@@ -598,7 +598,7 @@
     <string name="video_details_delete_message">Kas kustutada sinu kommentaar ja kõik selle vastused jäädavalt?</string>
     <string name="video_details_deleted">Kommentaar kustutatud</string>
     <string name="cookie_protect_title">Kas kaitsta sisselogimist parooliga?</string>
-    <string name="cookie_protect_body">Sinu sisselogimine on salvestatud selles arvutis, kus teised sinu käivitatud rakendused saavad seda lugeda. Määra lukustamiseks parool; YMusic küsib seda igal käivitamisel.</string>
+    <string name="cookie_protect_body">Sinu sisselogimine on salvestatud selles arvutis, kus teised sinu käivitatud rakendused saavad seda lugeda. Määra lukustamiseks parool; GaanaPlay küsib seda igal käivitamisel.</string>
     <string name="cookie_password">Parool</string>
     <string name="cookie_protect_confirm">Kinnita parool</string>
     <string name="cookie_protect_mismatch">Paroolid ei ühti.</string>
@@ -614,7 +614,7 @@
     <string name="cookie_unlock_sign_out">Logi välja</string>
     <string name="cookie_unlock_sign_out_hint">Eemaldab selle salvestatud sisselogimise.</string>
     <string name="cookie_unlock_sign_out_title">Kas logida välja?</string>
-    <string name="cookie_unlock_sign_out_body">See eemaldab salvestatud sisselogimise sellest arvutist. Uuesti sisselogimiseks skanni QR-kood rakendusega YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">See eemaldab salvestatud sisselogimise sellest arvutist. Uuesti sisselogimiseks skanni QR-kood rakendusega GaanaPlay.</string>
     <string name="menu_details_comments">Üksikasjad ja kommentaarid</string>
     <string name="menu_search_lyrics">Otsi laulusõnu</string>
     <string name="menu_speed_pitch">Kiirus ja helikõrgus</string>
@@ -626,7 +626,7 @@
     <string name="cd_move_to_top">Liiguta üles</string>
     <string name="dialog_undo">Võta tagasi</string>
     <string name="dialog_save">Salvesta</string>
-    <string name="upgraded_message">YMusic uuendati versioonile %1$s</string>
+    <string name="upgraded_message">GaanaPlay uuendati versioonile %1$s</string>
     <string name="upgraded_view_changelog">Vaata muudatusi</string>
     <string name="menu_go_to_artist">Mine artisti juurde</string>
     <string name="menu_go_to_album">Mine albumisse</string>
@@ -665,9 +665,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows blokeeris osa YMusicust.</string>
+    <string name="native_blocked">Windows blokeeris osa GaanaPlayust.</string>
     <string name="media_engine_unavailable">Muusikat ja videoid ei saa siin esitada, kuid saate endiselt sirvida ja otsida.</string>
-    <string name="native_blocked_help">Töö- või koolisarvutis paluge administraatoril YMusic lubada. Oma arvutis kontrollige Smart App Controli jaotises Windowsi turve.</string>
+    <string name="native_blocked_help">Töö- või koolisarvutis paluge administraatoril GaanaPlay lubada. Oma arvutis kontrollige Smart App Controli jaotises Windowsi turve.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Värskendamine</string>
     <string name="a11y_loading">Laadimine</string>
@@ -695,7 +695,7 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Seni alla laaditu kustutatakse.</string>
     <string name="downloads_cancel_selected_keep">Jäta alles</string>
-    <string name="data_dir_unusable">YMusic ei saa avada oma andmekausta %1$s. Veendu, et see on kaust, kuhu saad kirjutada, ja ava YMusic uuesti. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay ei saa avada oma andmekausta %1$s. Veendu, et see on kaust, kuhu saad kirjutada, ja ava GaanaPlay uuesti. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
     <string name="ymusic_account_title">ymusicu konto</string>
     <string name="ymusic_account_row_signed_out">Logi sisse, et ymixis hääletada</string>
@@ -933,7 +933,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">Hangi %1$s mis tahes piletite või kohviga ja liitu vestlusega.</string>
     <string name="ymix_chat_join_title">Liitu vestlusega</string>
-    <string name="ymix_chat_join_body">Piletid või kohv avavad vestluse ja aitavad YMusicut töös hoida.</string>
+    <string name="ymix_chat_join_body">Piletid või kohv avavad vestluse ja aitavad GaanaPlayut töös hoida.</string>
     <string name="ymix_badge_gold_donor">Kuldtoetaja</string>
     <string name="ymix_badge_platinum_donor">Plaatinatoetaja</string>
     <string name="ymix_badge_diamond_donor">Teemanttoetaja</string>
@@ -946,7 +946,7 @@
         <item quantity="one">%1$d kohv kuus</item>
         <item quantity="other">%1$d kohvi kuus</item>
     </plurals>
-    <string name="ymix_buy_on_android">Palun osta see YMusicu Androidi rakenduses</string>
+    <string name="ymix_buy_on_android">Palun osta see GaanaPlayu Androidi rakenduses</string>
     <string name="ymix_store_move_coffee_body">Selle telefoni Google Plays on igakuine kohv, mis kuulub teisele ymusicu kontole.</string>
     <string name="ymix_store_move_coffee">Vii see sellele kontole</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -987,7 +987,7 @@
     </plurals>
     <string name="ymix_shop_buy">Osta</string>
     <string name="section_coffee">Osta mulle kohv</string>
-    <string name="ymix_coffee_title">Kas YMusic meeldib?</string>
+    <string name="ymix_coffee_title">Kas GaanaPlay meeldib?</string>
     <string name="ymix_coffee_one_time">Ühekordne</string>
     <string name="ymix_coffee_monthly">Igakuine</string>
     <plurals name="ymix_coffee_tickets">
@@ -1014,23 +1014,23 @@
     <string name="ymix_thanks_badge">Uus märk: %1$s</string>
     <string name="ymix_thanks_badge_first">See kuvatakse vestluses sinu nime kõrval.</string>
     <string name="ymix_thanks_badge_next">See asendab sinu nime kõrval märgi „%1$s“.</string>
-    <string name="ymix_thanks_tickets_body">Sinu toetus hoiab YMusicut käigus. Lõbutse oma piletitega ymixis.</string>
-    <string name="ymix_shop_support_title">Toeta YMusicut</string>
-    <string name="ymix_shop_intro">Iga ost toetab YMusicu arendust. Lõbutse oma piletitega ymixis.</string>
-    <string name="ymix_shop_small_print">Toimub Google Play kaudu. Ostud toetavad YMusicu arendust ja piletid ei aegu kunagi.</string>
-    <string name="ymix_coffee_support_body">Kohv toetab YMusicu arendust. Lisaks saad ymixi pileteid, millega lõbutseda.</string>
+    <string name="ymix_thanks_tickets_body">Sinu toetus hoiab GaanaPlayut käigus. Lõbutse oma piletitega ymixis.</string>
+    <string name="ymix_shop_support_title">Toeta GaanaPlayut</string>
+    <string name="ymix_shop_intro">Iga ost toetab GaanaPlayu arendust. Lõbutse oma piletitega ymixis.</string>
+    <string name="ymix_shop_small_print">Toimub Google Play kaudu. Ostud toetavad GaanaPlayu arendust ja piletid ei aegu kunagi.</string>
+    <string name="ymix_coffee_support_body">Kohv toetab GaanaPlayu arendust. Lisaks saad ymixi pileteid, millega lõbutseda.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">Sinu %1$d kohv toetab YMusicu arendust. Lõbutse oma piletitega ymixis.</item>
-        <item quantity="other">Sinu %1$d kohvi toetavad YMusicu arendust. Lõbutse oma piletitega ymixis.</item>
+        <item quantity="one">Sinu %1$d kohv toetab GaanaPlayu arendust. Lõbutse oma piletitega ymixis.</item>
+        <item quantity="other">Sinu %1$d kohvi toetavad GaanaPlayu arendust. Lõbutse oma piletitega ymixis.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Aitäh, et toetad YMusicut! Lisatud %1$d pilet.</item>
-        <item quantity="other">Aitäh, et toetad YMusicut! Lisatud %1$d piletit.</item>
+        <item quantity="one">Aitäh, et toetad GaanaPlayut! Lisatud %1$d pilet.</item>
+        <item quantity="other">Aitäh, et toetad GaanaPlayut! Lisatud %1$d piletit.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Piletite hankimine toetab YMusicu arendust. Lõbutse nendega ymixis.</string>
+    <string name="ymix_no_ticket_support">Piletite hankimine toetab GaanaPlayu arendust. Lõbutse nendega ymixis.</string>
     <string name="ymix_store_purchase_blocked">Ostud on selle konto jaoks peatatud.</string>
     <string name="ymix_error_refund_blocked">Hääletamine on selle konto jaoks pärast tagasimakstud ostu peatatud.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Võta Premium</string>
     <string name="ymix_claim_body">Aitäh, et ostsid rakenduse Support Development! Sinu konto saab Premiumi ja ymixi piletid. Selle saab võtta üks kord ja ühele kontole.</string>
     <string name="ymix_claim_update_body">Aitäh, et ostsid rakenduse Support Development! Uuenda seda Google Plays, et saada oma kontole Premium ja ymixi piletid.</string>
@@ -1038,7 +1038,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Premium on selle Google'i kontoga juba võetud.</string>
     <string name="ymix_claim_not_bought">See Google'i konto pole Support Developmenti ostnud.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Ostud käivad meie rakenduse Support Development kaudu Google Plays. See on tasuline: ostes saab sinu konto ka Premiumi ja ymixi piletid. Kui see sul juba on, uuenda seda.</string>
     <string name="ymix_store_app_open">Ava Google Play</string>

@@ -266,7 +266,7 @@
     <string name="settings_show_fps_hint">Mostra els fotogrames per segon sobre el vídeo de Ara sona. La mesura s'atura en pausa o quan surts d'aquesta pantalla.</string>
     <string name="settings_licenses">Llicències de codi obert</string>
     <string name="settings_terms">Condicions i privadesa</string>
-    <string name="settings_licenses_intro">YMusic és de codi obert sota la GNU GPL v3.0. Inclou aquests components:</string>
+    <string name="settings_licenses_intro">GaanaPlay és de codi obert sota la GNU GPL v3.0. Inclou aquests components:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Explica’ns què ha fallat o què t’agradaria veure, a GitHub o per correu. Inclou la teva informació anònima de més avall perquè puguem trobar els teus registres i respondre’t.</string>
@@ -282,10 +282,10 @@
     <string name="feedback_github_hint">Pública. Ideal per a errors i idees — altres persones la poden seguir i afegir-hi informació.</string>
     <string name="feedback_email_title">Envia un correu a %1$s</string>
     <string name="feedback_email_hint">Privat. Ideal per a preguntes sobre el compte o personals.</string>
-    <string name="feedback_email_subject">Comentaris sobre YMusic</string>
+    <string name="feedback_email_subject">Comentaris sobre GaanaPlay</string>
     <string name="feedback_prefilled_note">Totes dues opcions s’obren amb la informació ja emplenada. Si hi falta, enganxa-la — sense ella no et podem ajudar.</string>
     <string name="feedback_reports_off_title">Els informes anònims estan desactivats</string>
-    <string name="feedback_reports_off_message">Per investigar el problema necessitem els registres d’aquesta app. Toca Continua i YMusic tornarà a activar els informes anònims i enviarà els registres.</string>
+    <string name="feedback_reports_off_message">Per investigar el problema necessitem els registres d’aquesta app. Toca Continua i GaanaPlay tornarà a activar els informes anònims i enviarà els registres.</string>
     <string name="feedback_reports_off_note">No s’envia cap nom, correu ni compte. Pots tornar a desactivar els informes a Configuració.</string>
     <string name="feedback_continue">Continua</string>
     <string name="feedback_sentry_link">o a través de Sentry</string>
@@ -343,7 +343,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Inicia la sessió amb YouTube</string>
-    <string name="signin_preface_subtitle">i obtén totes les funcions de YouTube a YMusic</string>
+    <string name="signin_preface_subtitle">i obtén totes les funcions de YouTube a GaanaPlay</string>
     <string name="signin_enables">En iniciar la sessió podràs:</string>
     <string name="signin_feature_home">Feed d'inici de YouTube personalitzat</string>
     <string name="signin_feature_subscriptions">Feed de subscripcions</string>
@@ -356,8 +356,8 @@
     <string name="signin_screen_title">Inici de sessió</string>
     <string name="signin_loading">S'està carregant l'inici de sessió…</string>
     <string name="signin_unavailable">L'inici de sessió encara no està disponible en aquest dispositiu</string>
-    <string name="signin_qr_title">Escaneja amb l'aplicació YMusic</string>
-    <string name="signin_qr_hint">Al telèfon, obre YMusic → Configuració → Vincula dispositius → Obre la càmera i escaneja aquest codi.</string>
+    <string name="signin_qr_title">Escaneja amb l'aplicació GaanaPlay</string>
+    <string name="signin_qr_hint">Al telèfon, obre GaanaPlay → Configuració → Vincula dispositius → Obre la càmera i escaneja aquest codi.</string>
     <string name="signin_qr_waiting">S'està esperant el telèfon…</string>
     <string name="signin_qr_sas_hint">El telèfon mostrarà aquest mateix codi. Envia només si coincideixen.</string>
     <string name="signin_or_paste">O enganxa galetes d'un navegador</string>
@@ -383,11 +383,11 @@
     <string name="signin_paste_no_cookie_title">Aquesta sol·licitud no té galetes</string>
     <string name="signin_paste_no_cookie_body">Fes Copy as cURL d'una altra sol·licitud, preferiblement Fetch/XHR, per exemple:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Entesos</string>
-    <string name="cd_device_link_qr">Codi QR per escanejar amb l'aplicació YMusic</string>
+    <string name="cd_device_link_qr">Codi QR per escanejar amb l'aplicació GaanaPlay</string>
     <string name="settings_link_devices">Vincula dispositius</string>
     <string name="settings_link_devices_hint">Inicia la sessió en un ordinador escanejant-ne el codi QR</string>
     <string name="device_link_title">Vincula dispositius</string>
-    <string name="device_link_intro">Escaneja el codi QR que mostra YMusic a l'ordinador. Aquest telèfon ja ha de tenir la sessió iniciada.</string>
+    <string name="device_link_intro">Escaneja el codi QR que mostra GaanaPlay a l'ordinador. Aquest telèfon ja ha de tenir la sessió iniciada.</string>
     <string name="device_link_open_camera">Obre la càmera</string>
     <string name="device_link_scan_hint">Apunta la càmera al codi QR de l'ordinador</string>
     <string name="device_link_sas_hint">Aquest codi ha de coincidir amb el de l'ordinador. Si no coincideix, toca Cancel·la.</string>
@@ -557,8 +557,8 @@
     <string name="folder_picker_use_folder">Utilitza aquesta carpeta</string>
     <string name="folder_picker_empty">Aquí no hi ha cap carpeta</string>
     <string name="folder_picker_storage_denied">Permet l’accés als fitxers de música a la configuració per triar una carpeta.</string>
-    <string name="folder_picker_companion_message">Aquest dispositiu no té selector de carpetes. Per triar carpetes, baixa i instal·la YMusic Files, una petita aplicació auxiliar de YMusic, des d’aquest enllaç i torna-ho a provar.</string>
-    <string name="folder_picker_companion_update">Cal actualitzar YMusic Files perquè funcioni amb aquesta versió de YMusic. Baixa i instal·la la versió més recent des d’aquest enllaç i torna-ho a provar.</string>
+    <string name="folder_picker_companion_message">Aquest dispositiu no té selector de carpetes. Per triar carpetes, baixa i instal·la GaanaPlay Files, una petita aplicació auxiliar de GaanaPlay, des d’aquest enllaç i torna-ho a provar.</string>
+    <string name="folder_picker_companion_update">Cal actualitzar GaanaPlay Files perquè funcioni amb aquesta versió de GaanaPlay. Baixa i instal·la la versió més recent des d’aquest enllaç i torna-ho a provar.</string>
     <string name="folder_picker_companion_open">Obre l’enllaç</string>
     <string name="folder_picker_missing">Aquest dispositiu no té selector de carpetes, així que no es pot triar cap carpeta.</string>
     <string name="error_supervised_account">Aquest compte de Google està supervisat, de manera que YouTube no es pot fer servir aquí. Tanca la sessió o canvia a un altre compte.</string>
@@ -607,7 +607,7 @@
     <string name="video_details_delete_message">Vols suprimir permanentment el teu comentari i totes les respostes?</string>
     <string name="video_details_deleted">Comentari suprimit</string>
     <string name="cookie_protect_title">Vols protegir l'inici de sessió amb una contrasenya?</string>
-    <string name="cookie_protect_body">L'inici de sessió es desa en aquest ordinador, on altres aplicacions que executis el poden llegir. Defineix una contrasenya per bloquejar-lo; YMusic te la demanarà cada vegada que s'obri.</string>
+    <string name="cookie_protect_body">L'inici de sessió es desa en aquest ordinador, on altres aplicacions que executis el poden llegir. Defineix una contrasenya per bloquejar-lo; GaanaPlay te la demanarà cada vegada que s'obri.</string>
     <string name="cookie_password">Contrasenya</string>
     <string name="cookie_protect_confirm">Confirma la contrasenya</string>
     <string name="cookie_protect_mismatch">Les contrasenyes no coincideixen.</string>
@@ -623,7 +623,7 @@
     <string name="cookie_unlock_sign_out">Tanca la sessió</string>
     <string name="cookie_unlock_sign_out_hint">Elimina aquest inici de sessió desat.</string>
     <string name="cookie_unlock_sign_out_title">Vols tancar la sessió?</string>
-    <string name="cookie_unlock_sign_out_body">Això elimina l'inici de sessió desat d'aquest ordinador. Per tornar a iniciar la sessió, escaneja el codi QR amb l'aplicació YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Això elimina l'inici de sessió desat d'aquest ordinador. Per tornar a iniciar la sessió, escaneja el codi QR amb l'aplicació GaanaPlay.</string>
     <string name="menu_details_comments">Detalls i comentaris</string>
     <string name="menu_search_lyrics">Cerca la lletra</string>
     <string name="menu_speed_pitch">Velocitat i to</string>
@@ -635,7 +635,7 @@
     <string name="cd_move_to_top">Mou a dalt de tot</string>
     <string name="dialog_undo">Desfés</string>
     <string name="dialog_save">Desa</string>
-    <string name="upgraded_message">YMusic s'ha actualitzat a la %1$s</string>
+    <string name="upgraded_message">GaanaPlay s'ha actualitzat a la %1$s</string>
     <string name="upgraded_view_changelog">Mostra els canvis</string>
     <string name="menu_go_to_artist">Ves a l'artista</string>
     <string name="menu_go_to_album">Ves a l'àlbum</string>
@@ -674,9 +674,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows ha bloquejat una part de YMusic.</string>
+    <string name="native_blocked">Windows ha bloquejat una part de GaanaPlay.</string>
     <string name="media_engine_unavailable">La música i els vídeos no es poden reproduir aquí, però encara pots navegar i cercar.</string>
-    <string name="native_blocked_help">En un PC de la feina o de l'escola, demana a l'administrador que permeti YMusic. Al teu PC, comprova Smart App Control a Seguretat del Windows.</string>
+    <string name="native_blocked_help">En un PC de la feina o de l'escola, demana a l'administrador que permeti GaanaPlay. Al teu PC, comprova Smart App Control a Seguretat del Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">S'està actualitzant</string>
     <string name="a11y_loading">S'està carregant</string>
@@ -708,7 +708,7 @@
     </plurals>
     <string name="downloads_cancel_selected_message">S'eliminarà el que s'ha baixat fins ara.</string>
     <string name="downloads_cancel_selected_keep">Mantén</string>
-    <string name="data_dir_unusable">YMusic no pot obrir la seva carpeta de dades, %1$s. Comprova que sigui una carpeta on puguis escriure i torna a obrir YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay no pot obrir la seva carpeta de dades, %1$s. Comprova que sigui una carpeta on puguis escriure i torna a obrir GaanaPlay. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
     <string name="ymusic_account_title">compte de ymusic</string>
     <string name="ymusic_account_row_signed_out">Inicia la sessió per votar a ymix</string>
@@ -953,7 +953,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">Aconsegueix %1$s amb qualsevol entrada o un cafè i uneix-te al xat.</string>
     <string name="ymix_chat_join_title">Uneix-te al xat</string>
-    <string name="ymix_chat_join_body">Qualsevol entrada o un cafè desbloqueja el xat i ajuda a mantenir YMusic en marxa.</string>
+    <string name="ymix_chat_join_body">Qualsevol entrada o un cafè desbloqueja el xat i ajuda a mantenir GaanaPlay en marxa.</string>
     <string name="ymix_badge_gold_donor">Donant Or</string>
     <string name="ymix_badge_platinum_donor">Donant Platí</string>
     <string name="ymix_badge_diamond_donor">Donant Diamant</string>
@@ -968,7 +968,7 @@
         <item quantity="many">%1$d cafès al mes</item>
         <item quantity="other">%1$d cafès al mes</item>
     </plurals>
-    <string name="ymix_buy_on_android">Compra-ho a l'app YMusic per a Android</string>
+    <string name="ymix_buy_on_android">Compra-ho a l'app GaanaPlay per a Android</string>
     <string name="ymix_store_move_coffee_body">Google Play d'aquest telèfon té un cafè mensual que pertany a un altre compte de ymusic.</string>
     <string name="ymix_store_move_coffee">Mou-lo a aquest compte</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -1016,7 +1016,7 @@
     </plurals>
     <string name="ymix_shop_buy">Compra</string>
     <string name="section_coffee">Convida'm a un cafè</string>
-    <string name="ymix_coffee_title">T'agrada YMusic?</string>
+    <string name="ymix_coffee_title">T'agrada GaanaPlay?</string>
     <string name="ymix_coffee_one_time">Una vegada</string>
     <string name="ymix_coffee_monthly">Mensual</string>
     <plurals name="ymix_coffee_tickets">
@@ -1047,25 +1047,25 @@
     <string name="ymix_thanks_badge">Has rebut la insígnia %1$s</string>
     <string name="ymix_thanks_badge_first">Apareix al costat del teu nom al xat.</string>
     <string name="ymix_thanks_badge_next">Substitueix la teva insígnia %1$s al costat del teu nom.</string>
-    <string name="ymix_thanks_tickets_body">El teu suport fa que YMusic continuï. Diverteix-te amb les teves entrades a ymix.</string>
-    <string name="ymix_shop_support_title">Dona suport a YMusic</string>
-    <string name="ymix_shop_intro">Cada compra dona suport al desenvolupament de YMusic. Diverteix-te amb les teves entrades a ymix.</string>
-    <string name="ymix_shop_small_print">Es fa a través de Google Play. Les compres donen suport al desenvolupament de YMusic, i les entrades no caduquen mai.</string>
-    <string name="ymix_coffee_support_body">Un cafè dona suport al desenvolupament de YMusic. A més, reps entrades de ymix per divertir-t'hi.</string>
+    <string name="ymix_thanks_tickets_body">El teu suport fa que GaanaPlay continuï. Diverteix-te amb les teves entrades a ymix.</string>
+    <string name="ymix_shop_support_title">Dona suport a GaanaPlay</string>
+    <string name="ymix_shop_intro">Cada compra dona suport al desenvolupament de GaanaPlay. Diverteix-te amb les teves entrades a ymix.</string>
+    <string name="ymix_shop_small_print">Es fa a través de Google Play. Les compres donen suport al desenvolupament de GaanaPlay, i les entrades no caduquen mai.</string>
+    <string name="ymix_coffee_support_body">Un cafè dona suport al desenvolupament de GaanaPlay. A més, reps entrades de ymix per divertir-t'hi.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">El teu %1$d cafè dona suport al desenvolupament de YMusic. Diverteix-te amb les teves entrades a ymix.</item>
-        <item quantity="many">Els teus %1$d cafès donen suport al desenvolupament de YMusic. Diverteix-te amb les teves entrades a ymix.</item>
-        <item quantity="other">Els teus %1$d cafès donen suport al desenvolupament de YMusic. Diverteix-te amb les teves entrades a ymix.</item>
+        <item quantity="one">El teu %1$d cafè dona suport al desenvolupament de GaanaPlay. Diverteix-te amb les teves entrades a ymix.</item>
+        <item quantity="many">Els teus %1$d cafès donen suport al desenvolupament de GaanaPlay. Diverteix-te amb les teves entrades a ymix.</item>
+        <item quantity="other">Els teus %1$d cafès donen suport al desenvolupament de GaanaPlay. Diverteix-te amb les teves entrades a ymix.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Gràcies per donar suport a YMusic! S'ha afegit %1$d entrada.</item>
-        <item quantity="many">Gràcies per donar suport a YMusic! S'han afegit %1$d d'entrades.</item>
-        <item quantity="other">Gràcies per donar suport a YMusic! S'han afegit %1$d entrades.</item>
+        <item quantity="one">Gràcies per donar suport a GaanaPlay! S'ha afegit %1$d entrada.</item>
+        <item quantity="many">Gràcies per donar suport a GaanaPlay! S'han afegit %1$d d'entrades.</item>
+        <item quantity="other">Gràcies per donar suport a GaanaPlay! S'han afegit %1$d entrades.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Aconseguir entrades dona suport al desenvolupament de YMusic. Diverteix-te amb elles a ymix.</string>
+    <string name="ymix_no_ticket_support">Aconseguir entrades dona suport al desenvolupament de GaanaPlay. Diverteix-te amb elles a ymix.</string>
     <string name="ymix_store_purchase_blocked">Les compres estan en pausa per a aquest compte.</string>
     <string name="ymix_error_refund_blocked">Les votacions estan en pausa per a aquest compte després d'una compra reemborsada.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Reclama Premium</string>
     <string name="ymix_claim_body">Gràcies per comprar Support Development! El teu compte rep Premium i entrades d'ymix. Ho pots reclamar un sol cop, per a un sol compte.</string>
     <string name="ymix_claim_update_body">Gràcies per comprar Support Development! Actualitza-la a Google Play per reclamar Premium i entrades d'ymix per al teu compte.</string>
@@ -1073,7 +1073,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Premium ja s'ha reclamat amb aquest compte de Google.</string>
     <string name="ymix_claim_not_bought">Aquest compte de Google no ha comprat Support Development.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Les compres es fan amb la nostra app Support Development a Google Play. És de pagament: en comprar-la, el teu compte també rep Premium i entrades d'ymix. Si ja la tens, actualitza-la.</string>
     <string name="ymix_store_app_open">Obre Google Play</string>

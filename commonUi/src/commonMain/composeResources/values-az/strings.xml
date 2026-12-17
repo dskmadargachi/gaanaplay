@@ -261,7 +261,7 @@
     <string name="settings_show_fps_hint">İndi oxudulur videosunun üzərində saniyədəki kadr sayını göstərir. Fasilədə və ya ekrandan çıxdıqda ölçmə dayanır.</string>
     <string name="settings_licenses">Açıq mənbə lisenziyaları</string>
     <string name="settings_terms">Şərtlər və məxfilik</string>
-    <string name="settings_licenses_intro">YMusic GNU GPL v3.0 lisenziyası ilə açıq mənbəlidir. Aşağıdakı komponentləri ehtiva edir:</string>
+    <string name="settings_licenses_intro">GaanaPlay GNU GPL v3.0 lisenziyası ilə açıq mənbəlidir. Aşağıdakı komponentləri ehtiva edir:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Nəyin səhv getdiyini və ya nə görmək istədiyinizi GitHub-da və ya e-poçtla bizə bildirin. Jurnallarınızı tapıb cavab verə bilməyimiz üçün aşağıdakı anonim məlumatınızı əlavə edin.</string>
@@ -277,10 +277,10 @@
     <string name="feedback_github_hint">İctimai. Xətalar və ideyalar üçün ən yaxşısı — başqaları izləyə və əlavə edə bilər.</string>
     <string name="feedback_email_title">%1$s ünvanına yazın</string>
     <string name="feedback_email_hint">Şəxsi. Hesab və ya şəxsi suallar üçün ən yaxşısı.</string>
-    <string name="feedback_email_subject">YMusic rəyi</string>
+    <string name="feedback_email_subject">GaanaPlay rəyi</string>
     <string name="feedback_prefilled_note">Hər ikisi məlumat artıq doldurulmuş halda açılır. Əgər yoxdursa, onu yapışdırın — onsuz kömək edə bilmərik.</string>
     <string name="feedback_reports_off_title">Anonim hesabatlar söndürülüb</string>
-    <string name="feedback_reports_off_message">Probleminizi araşdırmaq üçün bu tətbiqin loglarına ehtiyacımız var. Davam et düyməsinə toxunun, YMusic anonim hesabatları yenidən aktivləşdirib logları göndərəcək.</string>
+    <string name="feedback_reports_off_message">Probleminizi araşdırmaq üçün bu tətbiqin loglarına ehtiyacımız var. Davam et düyməsinə toxunun, GaanaPlay anonim hesabatları yenidən aktivləşdirib logları göndərəcək.</string>
     <string name="feedback_reports_off_note">Ad, e-poçt və ya hesab göndərilmir. Hesabatları Tənzimləmələrdə yenidən söndürə bilərsiniz.</string>
     <string name="feedback_continue">Davam et</string>
     <string name="feedback_sentry_link">və ya Sentry ilə</string>
@@ -338,7 +338,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube ilə daxil olun</string>
-    <string name="signin_preface_subtitle">və YMusic daxilində bütün YouTube funksiyalarını əldə edin</string>
+    <string name="signin_preface_subtitle">və GaanaPlay daxilində bütün YouTube funksiyalarını əldə edin</string>
     <string name="signin_enables">Giriş ilə aktivləşəcək:</string>
     <string name="signin_feature_home">Fərdiləşdirilmiş YouTube ana səhifə lenti</string>
     <string name="signin_feature_subscriptions">Abunəliklər lenti</string>
@@ -351,8 +351,8 @@
     <string name="signin_screen_title">Daxil ol</string>
     <string name="signin_loading">Giriş yüklənir…</string>
     <string name="signin_unavailable">Bu cihazda giriş hələ mövcud deyil</string>
-    <string name="signin_qr_title">YMusic tətbiqi ilə skan edin</string>
-    <string name="signin_qr_hint">Telefonunuzda YMusic → Tənzimləmələr → Cihazları əlaqələndir → Kameranı aç bölməsini açın, sonra bu kodu skan edin.</string>
+    <string name="signin_qr_title">GaanaPlay tətbiqi ilə skan edin</string>
+    <string name="signin_qr_hint">Telefonunuzda GaanaPlay → Tənzimləmələr → Cihazları əlaqələndir → Kameranı aç bölməsini açın, sonra bu kodu skan edin.</string>
     <string name="signin_qr_waiting">Telefon gözlənilir…</string>
     <string name="signin_qr_sas_hint">Telefonunuz eyni kodu göstərəcək. Yalnız uyğun gələrsə göndərin.</string>
     <string name="signin_or_paste">Və ya brauzerdən kukiləri yapışdırın</string>
@@ -378,11 +378,11 @@
     <string name="signin_paste_no_cookie_title">Bu sorğuda kuki yoxdur</string>
     <string name="signin_paste_no_cookie_body">Başqa sorğudan, üstünlüklə Fetch/XHR, Copy as cURL ilə kopyalayın, məsələn:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Aydındır</string>
-    <string name="cd_device_link_qr">YMusic tətbiqi ilə skan ediləcək QR kod</string>
+    <string name="cd_device_link_qr">GaanaPlay tətbiqi ilə skan ediləcək QR kod</string>
     <string name="settings_link_devices">Cihazları əlaqələndir</string>
     <string name="settings_link_devices_hint">Kompüterin QR kodunu skan edərək orada daxil olun</string>
     <string name="device_link_title">Cihazları əlaqələndir</string>
-    <string name="device_link_intro">Kompüterinizdəki YMusic-də göstərilən QR kodu skan edin. Bu telefonda artıq daxil olunmuş olmalıdır.</string>
+    <string name="device_link_intro">Kompüterinizdəki GaanaPlay-də göstərilən QR kodu skan edin. Bu telefonda artıq daxil olunmuş olmalıdır.</string>
     <string name="device_link_open_camera">Kameranı aç</string>
     <string name="device_link_scan_hint">Kameranı kompüterin QR koduna tutun</string>
     <string name="device_link_sas_hint">Bu kod kompüterdəki ilə eyni olmalıdır. Əks halda Ləğv et düyməsinə toxunun.</string>
@@ -548,8 +548,8 @@
     <string name="folder_picker_use_folder">Bu qovluqdan istifadə et</string>
     <string name="folder_picker_empty">Burada qovluq yoxdur</string>
     <string name="folder_picker_storage_denied">Qovluq seçmək üçün ayarlarda musiqi fayllarınıza giriş icazəsi verin.</string>
-    <string name="folder_picker_companion_message">Bu cihazda qovluq seçicisi yoxdur. Qovluq seçmək üçün YMusic üçün kiçik köməkçi olan YMusic Files-ı bu keçiddən endirib quraşdırın, sonra yenidən cəhd edin.</string>
-    <string name="folder_picker_companion_update">YMusic Files-ın YMusic-in bu versiyası ilə işləməsi üçün yenilənməsi lazımdır. Ən son versiyanı bu keçiddən endirib quraşdırın, sonra yenidən cəhd edin.</string>
+    <string name="folder_picker_companion_message">Bu cihazda qovluq seçicisi yoxdur. Qovluq seçmək üçün GaanaPlay üçün kiçik köməkçi olan GaanaPlay Files-ı bu keçiddən endirib quraşdırın, sonra yenidən cəhd edin.</string>
+    <string name="folder_picker_companion_update">GaanaPlay Files-ın GaanaPlay-in bu versiyası ilə işləməsi üçün yenilənməsi lazımdır. Ən son versiyanı bu keçiddən endirib quraşdırın, sonra yenidən cəhd edin.</string>
     <string name="folder_picker_companion_open">Keçidi aç</string>
     <string name="folder_picker_missing">Bu cihazda qovluq seçicisi yoxdur, ona görə qovluq seçmək mümkün deyil.</string>
     <string name="error_supervised_account">Bu Google hesabı nəzarət altındadır, ona görə də YouTube burada istifadə edilə bilməz. Hesabdan çıxın və ya başqa hesaba keçin.</string>
@@ -598,7 +598,7 @@
     <string name="video_details_delete_message">Şərhiniz və bütün cavabları həmişəlik silinsin?</string>
     <string name="video_details_deleted">Şərh silindi</string>
     <string name="cookie_protect_title">Girişiniz parol ilə qorunsun?</string>
-    <string name="cookie_protect_body">Girişiniz bu kompüterdə saxlanılıb və işlətdiyiniz digər tətbiqlər onu oxuya bilər. Onu kilidləmək üçün parol təyin edin; YMusic hər açılışda onu soruşacaq.</string>
+    <string name="cookie_protect_body">Girişiniz bu kompüterdə saxlanılıb və işlətdiyiniz digər tətbiqlər onu oxuya bilər. Onu kilidləmək üçün parol təyin edin; GaanaPlay hər açılışda onu soruşacaq.</string>
     <string name="cookie_password">Parol</string>
     <string name="cookie_protect_confirm">Parolu təsdiqləyin</string>
     <string name="cookie_protect_mismatch">Parollar uyğun gəlmir.</string>
@@ -614,7 +614,7 @@
     <string name="cookie_unlock_sign_out">Çıxış</string>
     <string name="cookie_unlock_sign_out_hint">Bu saxlanılmış girişi silir.</string>
     <string name="cookie_unlock_sign_out_title">Çıxış edilsin?</string>
-    <string name="cookie_unlock_sign_out_body">Bu, saxlanılmış girişi bu kompüterdən silir. Yenidən daxil olmaq üçün QR kodu YMusic tətbiqi ilə skan edin.</string>
+    <string name="cookie_unlock_sign_out_body">Bu, saxlanılmış girişi bu kompüterdən silir. Yenidən daxil olmaq üçün QR kodu GaanaPlay tətbiqi ilə skan edin.</string>
     <string name="menu_details_comments">Təfərrüatlar və şərhlər</string>
     <string name="menu_search_lyrics">Mahnı sözlərini axtar</string>
     <string name="menu_speed_pitch">Sürət və ton</string>
@@ -626,7 +626,7 @@
     <string name="cd_move_to_top">Yuxarı köçür</string>
     <string name="dialog_undo">Geri al</string>
     <string name="dialog_save">Saxla</string>
-    <string name="upgraded_message">YMusic %1$s versiyasına yeniləndi</string>
+    <string name="upgraded_message">GaanaPlay %1$s versiyasına yeniləndi</string>
     <string name="upgraded_view_changelog">Dəyişikliklərə bax</string>
     <string name="menu_go_to_artist">İfaçıya keç</string>
     <string name="menu_go_to_album">Albuma keç</string>
@@ -665,9 +665,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows YMusic-in bir hissəsini blokladı.</string>
+    <string name="native_blocked">Windows GaanaPlay-in bir hissəsini blokladı.</string>
     <string name="media_engine_unavailable">Musiqi və videolar burada oxudula bilmir, amma yenə də baxa və axtarış edə bilərsiniz.</string>
-    <string name="native_blocked_help">İş və ya məktəb kompüterində administratordan YMusic-ə icazə verməsini xahiş edin. Öz kompüterinizdə Windows Security bölməsində Smart App Control-u yoxlayın.</string>
+    <string name="native_blocked_help">İş və ya məktəb kompüterində administratordan GaanaPlay-ə icazə verməsini xahiş edin. Öz kompüterinizdə Windows Security bölməsində Smart App Control-u yoxlayın.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Yenilənir</string>
     <string name="a11y_loading">Yüklənir</string>
@@ -695,9 +695,9 @@
     </plurals>
     <string name="downloads_cancel_selected_message">İndiyədək yüklənənlər silinəcək.</string>
     <string name="downloads_cancel_selected_keep">Saxla</string>
-    <string name="data_dir_unusable">YMusic məlumat qovluğunu (%1$s) aça bilmir. Bunun yaza biləcəyiniz qovluq olduğuna əmin olun, sonra YMusic-i yenidən açın. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay məlumat qovluğunu (%1$s) aça bilmir. Bunun yaza biləcəyiniz qovluq olduğuna əmin olun, sonra GaanaPlay-i yenidən açın. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
-    <string name="ymusic_account_title">ymusic hesabı</string>
+    <string name="ymusic_account_title">GaanaPlay hesabı</string>
     <string name="ymusic_account_row_signed_out">ymix-də səs vermək üçün daxil ol</string>
     <string name="ymusic_account_row_signed_in">%1$s kimi daxil olunub</string>
     <string name="ymusic_account_nickname">Ləqəb</string>
@@ -933,7 +933,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">İstənilən bilet və ya qəhvə ilə %1$s əldə edin və çata qoşulun.</string>
     <string name="ymix_chat_join_title">Çata qoşulun</string>
-    <string name="ymix_chat_join_body">İstənilən bilet və ya qəhvə çatı açır və YMusic-in işləməsinə kömək edir.</string>
+    <string name="ymix_chat_join_body">İstənilən bilet və ya qəhvə çatı açır və GaanaPlay-in işləməsinə kömək edir.</string>
     <string name="ymix_badge_gold_donor">Qızıl ianəçi</string>
     <string name="ymix_badge_platinum_donor">Platin ianəçi</string>
     <string name="ymix_badge_diamond_donor">Almaz ianəçi</string>
@@ -946,7 +946,7 @@
         <item quantity="one">ayda %1$d qəhvə</item>
         <item quantity="other">ayda %1$d qəhvə</item>
     </plurals>
-    <string name="ymix_buy_on_android">Zəhmət olmasa YMusic Android tətbiqindən al</string>
+    <string name="ymix_buy_on_android">Zəhmət olmasa GaanaPlay Android tətbiqindən al</string>
     <string name="ymix_store_move_coffee_body">Bu telefondakı Google Play-də başqa ymusic hesabına aid aylıq qəhvə var.</string>
     <string name="ymix_store_move_coffee">Bu hesaba köçür</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -987,7 +987,7 @@
     </plurals>
     <string name="ymix_shop_buy">Al</string>
     <string name="section_coffee">Mənə qəhvə al</string>
-    <string name="ymix_coffee_title">YMusic xoşunuza gəlir?</string>
+    <string name="ymix_coffee_title">GaanaPlay xoşunuza gəlir?</string>
     <string name="ymix_coffee_one_time">Birdəfəlik</string>
     <string name="ymix_coffee_monthly">Aylıq</string>
     <plurals name="ymix_coffee_tickets">
@@ -1014,23 +1014,23 @@
     <string name="ymix_thanks_badge">Yeni nişan: %1$s</string>
     <string name="ymix_thanks_badge_first">O, çatda adınızın yanında görünür.</string>
     <string name="ymix_thanks_badge_next">O, adınızın yanındakı “%1$s” nişanınızın yerini tutur.</string>
-    <string name="ymix_thanks_tickets_body">Dəstəyiniz YMusic-in davam etməsinə kömək edir. Biletlərinizlə ymix-də əylənin.</string>
-    <string name="ymix_shop_support_title">YMusic-i dəstəkləyin</string>
-    <string name="ymix_shop_intro">Hər alış YMusic-in inkişafını dəstəkləyir. Biletlərinizlə ymix-də əylənin.</string>
-    <string name="ymix_shop_small_print">Google Play vasitəsilə. Alışlar YMusic-in inkişafını dəstəkləyir və biletlərin müddəti bitmir.</string>
-    <string name="ymix_coffee_support_body">Bir qəhvə YMusic-in inkişafını dəstəkləyir. Üstəlik, əylənmək üçün ymix biletləri də alırsınız.</string>
+    <string name="ymix_thanks_tickets_body">Dəstəyiniz GaanaPlay-in davam etməsinə kömək edir. Biletlərinizlə ymix-də əylənin.</string>
+    <string name="ymix_shop_support_title">GaanaPlay-i dəstəkləyin</string>
+    <string name="ymix_shop_intro">Hər alış GaanaPlay-in inkişafını dəstəkləyir. Biletlərinizlə ymix-də əylənin.</string>
+    <string name="ymix_shop_small_print">Google Play vasitəsilə. Alışlar GaanaPlay-in inkişafını dəstəkləyir və biletlərin müddəti bitmir.</string>
+    <string name="ymix_coffee_support_body">Bir qəhvə GaanaPlay-in inkişafını dəstəkləyir. Üstəlik, əylənmək üçün ymix biletləri də alırsınız.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">%1$d qəhvəniz YMusic-in inkişafını dəstəkləyir. Biletlərinizlə ymix-də əylənin.</item>
-        <item quantity="other">%1$d qəhvəniz YMusic-in inkişafını dəstəkləyir. Biletlərinizlə ymix-də əylənin.</item>
+        <item quantity="one">%1$d qəhvəniz GaanaPlay-in inkişafını dəstəkləyir. Biletlərinizlə ymix-də əylənin.</item>
+        <item quantity="other">%1$d qəhvəniz GaanaPlay-in inkişafını dəstəkləyir. Biletlərinizlə ymix-də əylənin.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">YMusic-i dəstəklədiyiniz üçün təşəkkürlər! %1$d bilet əlavə olundu.</item>
-        <item quantity="other">YMusic-i dəstəklədiyiniz üçün təşəkkürlər! %1$d bilet əlavə olundu.</item>
+        <item quantity="one">GaanaPlay-i dəstəklədiyiniz üçün təşəkkürlər! %1$d bilet əlavə olundu.</item>
+        <item quantity="other">GaanaPlay-i dəstəklədiyiniz üçün təşəkkürlər! %1$d bilet əlavə olundu.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Bilet almaq YMusic-in inkişafını dəstəkləyir. Onlarla ymix-də əylənin.</string>
+    <string name="ymix_no_ticket_support">Bilet almaq GaanaPlay-in inkişafını dəstəkləyir. Onlarla ymix-də əylənin.</string>
     <string name="ymix_store_purchase_blocked">Bu hesab üçün alışlar dayandırılıb.</string>
     <string name="ymix_error_refund_blocked">Geri qaytarılmış alışdan sonra bu hesab üçün səsvermə dayandırılıb.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Premium əldə et</string>
     <string name="ymix_claim_body">Support Development aldığın üçün təşəkkürlər! Hesabın Premium və ymix biletləri alır. Bunu bir dəfə, bir hesab üçün əldə etmək olar.</string>
     <string name="ymix_claim_update_body">Support Development aldığın üçün təşəkkürlər! Premium və ymix biletlərini hesabın üçün almaq üçün onu Google Play-də yenilə.</string>
@@ -1038,7 +1038,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Bu Google hesabı ilə Premium artıq əldə edilib.</string>
     <string name="ymix_claim_not_bought">Bu Google hesabı Support Development almayıb.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Alışlar Google Play-dəki Support Development tətbiqimiz vasitəsilə edilir. Bu, ödənişli tətbiqdir: onu almaq hesabına həm də Premium və ymix biletləri verir. Artıq varsa, onu yenilə.</string>
     <string name="ymix_store_app_open">Google Play-i aç</string>

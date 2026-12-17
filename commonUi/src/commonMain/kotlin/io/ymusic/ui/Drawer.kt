@@ -73,6 +73,7 @@ internal fun listedSections(showCatalogue: Boolean, guest: Boolean, showCoffee: 
         .filter { it != AppSection.Ymix || showYmix }
         .filter { it != AppSection.PlayAgain || !guest }
         .filter { it != AppSection.Coffee || showCoffee }
+        .filter { it != AppSection.Telegram && it != AppSection.Feedback && it != AppSection.Coffee }
 
 /** The navigation drawer (design/final/drawer.html): brand header + three nav sections. */
 @Composable
@@ -144,9 +145,7 @@ private fun DrawerHeader(appVersion: String?, premium: Boolean, onCheckUpdate: (
                         stringResource(Res.string.app_name),
                         style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, color = DesignColors.InkStrong),
                     )
-                    if (premium) {
-                        PremiumBadge()
-                    }
+                    
                 }
                 appVersion?.let {
                     Text(
@@ -191,7 +190,7 @@ internal fun DrawerLinks(onCheckUpdate: (() -> Unit)?, updateWaiting: Boolean, w
                 }
             }
         }
-        HeaderLink("ymusic.io") { uriHandler.openUri(websiteUrl) }
+        
     }
 }
 

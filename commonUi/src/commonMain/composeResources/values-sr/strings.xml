@@ -266,7 +266,7 @@
     <string name="settings_show_fps_hint">Приказује број слика у секунди преко видеа у „Сада се пушта“. Мерење стаје при паузи или када напустите тај екран.</string>
     <string name="settings_licenses">Лиценце отвореног кода</string>
     <string name="settings_terms">Услови и приватност</string>
-    <string name="settings_licenses_intro">YMusic је отвореног кода под лиценцом GNU GPL v3.0. Обухвата следеће компоненте:</string>
+    <string name="settings_licenses_intro">GaanaPlay је отвореног кода под лиценцом GNU GPL v3.0. Обухвата следеће компоненте:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Реците нам шта је пошло наопако или шта бисте волели да видите, на GitHub-у или имејлом. Приложите своје анонимне податке испод да бисмо пронашли ваше логове и одговорили.</string>
@@ -282,10 +282,10 @@
     <string name="feedback_github_hint">Јавно. Најбоље за грешке и идеје — други могу да прате и допуњују.</string>
     <string name="feedback_email_title">Пошаљи имејл на %1$s</string>
     <string name="feedback_email_hint">Приватно. Најбоље за питања о налогу или лична питања.</string>
-    <string name="feedback_email_subject">Повратне информације за YMusic</string>
+    <string name="feedback_email_subject">Повратне информације за GaanaPlay</string>
     <string name="feedback_prefilled_note">Обе опције се отварају са већ попуњеним подацима. Ако недостају, налепите их — без њих не можемо да помогнемо.</string>
     <string name="feedback_reports_off_title">Анонимни извештаји су искључени</string>
-    <string name="feedback_reports_off_message">Да бисмо истражили проблем, потребни су нам логови ове апликације. Додирните Настави и YMusic ће поново укључити анонимне извештаје и послати логове.</string>
+    <string name="feedback_reports_off_message">Да бисмо истражили проблем, потребни су нам логови ове апликације. Додирните Настави и GaanaPlay ће поново укључити анонимне извештаје и послати логове.</string>
     <string name="feedback_reports_off_note">Не шаље се име, имејл ни налог. Извештаје можете поново да искључите у Подешавањима.</string>
     <string name="feedback_continue">Настави</string>
     <string name="feedback_sentry_link">или преко Sentry-ја</string>
@@ -343,7 +343,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Пријавите се преко YouTube-а</string>
-    <string name="signin_preface_subtitle">и добијте све YouTube функције у YMusic-у</string>
+    <string name="signin_preface_subtitle">и добијте све YouTube функције у GaanaPlay-у</string>
     <string name="signin_enables">Пријављивање омогућава:</string>
     <string name="signin_feature_home">Персонализовани YouTube почетни фид</string>
     <string name="signin_feature_subscriptions">Фид праћених канала</string>
@@ -356,8 +356,8 @@
     <string name="signin_screen_title">Пријављивање</string>
     <string name="signin_loading">Учитавање пријављивања…</string>
     <string name="signin_unavailable">Пријављивање још није доступно на овом уређају</string>
-    <string name="signin_qr_title">Скенирајте апликацијом YMusic</string>
-    <string name="signin_qr_hint">На телефону отворите YMusic → Подешавања → Повежи уређаје → Отвори камеру, па скенирајте овај кôд.</string>
+    <string name="signin_qr_title">Скенирајте апликацијом GaanaPlay</string>
+    <string name="signin_qr_hint">На телефону отворите GaanaPlay → Подешавања → Повежи уређаје → Отвори камеру, па скенирајте овај кôд.</string>
     <string name="signin_qr_waiting">Чека се телефон…</string>
     <string name="signin_qr_sas_hint">Телефон ће приказати исти кôд. Пошаљите само ако се подударају.</string>
     <string name="signin_or_paste">Или налепите колачиће из прегледача</string>
@@ -383,11 +383,11 @@
     <string name="signin_paste_no_cookie_title">Тај захтев нема колачиће</string>
     <string name="signin_paste_no_cookie_body">Копирајте као cURL из другог захтева, пожељно Fetch/XHR, на пример:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Важи</string>
-    <string name="cd_device_link_qr">QR кôд за скенирање апликацијом YMusic</string>
+    <string name="cd_device_link_qr">QR кôд за скенирање апликацијом GaanaPlay</string>
     <string name="settings_link_devices">Повежи уређаје</string>
     <string name="settings_link_devices_hint">Пријавите се на рачунару скенирањем његовог QR кôда</string>
     <string name="device_link_title">Повежи уређаје</string>
-    <string name="device_link_intro">Скенирајте QR кôд приказан у YMusic-у на рачунару. Овај телефон већ мора бити пријављен.</string>
+    <string name="device_link_intro">Скенирајте QR кôд приказан у GaanaPlay-у на рачунару. Овај телефон већ мора бити пријављен.</string>
     <string name="device_link_open_camera">Отвори камеру</string>
     <string name="device_link_scan_hint">Усмерите камеру ка QR кôду на рачунару</string>
     <string name="device_link_sas_hint">Овај кôд мора да се подудара са рачунаром. Ако се не подудара, додирните Откажи.</string>
@@ -557,8 +557,8 @@
     <string name="folder_picker_use_folder">Користи ову фасциклу</string>
     <string name="folder_picker_empty">Овде нема фасцикли</string>
     <string name="folder_picker_storage_denied">Да бисте изабрали фасциклу, дозволите у подешавањима приступ музичким фајловима.</string>
-    <string name="folder_picker_companion_message">Овај уређај нема алатку за избор фасцикли. Да бисте бирали фасцикле, преузмите и инсталирајте са овог линка YMusic Files, малу помоћну апликацију за YMusic, па покушајте поново.</string>
-    <string name="folder_picker_companion_update">YMusic Files треба ажурирати да би радио са овом верзијом YMusic-а. Преузмите и инсталирајте најновију верзију са овог линка, па покушајте поново.</string>
+    <string name="folder_picker_companion_message">Овај уређај нема алатку за избор фасцикли. Да бисте бирали фасцикле, преузмите и инсталирајте са овог линка GaanaPlay Files, малу помоћну апликацију за GaanaPlay, па покушајте поново.</string>
+    <string name="folder_picker_companion_update">GaanaPlay Files треба ажурирати да би радио са овом верзијом GaanaPlay-а. Преузмите и инсталирајте најновију верзију са овог линка, па покушајте поново.</string>
     <string name="folder_picker_companion_open">Отвори линк</string>
     <string name="folder_picker_missing">Овај уређај нема алатку за избор фолдера, па фолдер не може да се изабере.</string>
     <string name="error_supervised_account">Овај Google налог је под надзором, па се YouTube овде не може користити. Одјавите се или пређите на други налог.</string>
@@ -607,7 +607,7 @@
     <string name="video_details_delete_message">Трајно избрисати ваш коментар и све одговоре на њега?</string>
     <string name="video_details_deleted">Коментар је избрисан</string>
     <string name="cookie_protect_title">Заштитити пријаву лозинком?</string>
-    <string name="cookie_protect_body">Ваша пријава је сачувана на овом рачунару, где могу да је прочитају друге апликације које покрећете. Подесите лозинку да бисте је закључали; YMusic ће је тражити при сваком покретању.</string>
+    <string name="cookie_protect_body">Ваша пријава је сачувана на овом рачунару, где могу да је прочитају друге апликације које покрећете. Подесите лозинку да бисте је закључали; GaanaPlay ће је тражити при сваком покретању.</string>
     <string name="cookie_password">Лозинка</string>
     <string name="cookie_protect_confirm">Потврдите лозинку</string>
     <string name="cookie_protect_mismatch">Лозинке се не подударају.</string>
@@ -623,7 +623,7 @@
     <string name="cookie_unlock_sign_out">Одјави се</string>
     <string name="cookie_unlock_sign_out_hint">Уклања ову сачувану пријаву.</string>
     <string name="cookie_unlock_sign_out_title">Одјавити се?</string>
-    <string name="cookie_unlock_sign_out_body">Ово уклања сачувану пријаву са овог рачунара. Да бисте се поново пријавили, скенирајте QR кôд апликацијом YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Ово уклања сачувану пријаву са овог рачунара. Да бисте се поново пријавили, скенирајте QR кôд апликацијом GaanaPlay.</string>
     <string name="menu_details_comments">Детаљи и коментари</string>
     <string name="menu_search_lyrics">Претражи текст песме</string>
     <string name="menu_speed_pitch">Брзина и висина тона</string>
@@ -635,7 +635,7 @@
     <string name="cd_move_to_top">Премести на врх</string>
     <string name="dialog_undo">Опозови</string>
     <string name="dialog_save">Сачувај</string>
-    <string name="upgraded_message">YMusic је ажуриран на %1$s</string>
+    <string name="upgraded_message">GaanaPlay је ажуриран на %1$s</string>
     <string name="upgraded_view_changelog">Погледај измене</string>
     <string name="menu_go_to_artist">Иди на извођача</string>
     <string name="menu_go_to_album">Иди на албум</string>
@@ -674,9 +674,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows је блокирао део апликације YMusic.</string>
+    <string name="native_blocked">Windows је блокирао део апликације GaanaPlay.</string>
     <string name="media_engine_unavailable">Музика и видео снимци се овде не могу пуштати, али и даље можете да прегледате и претражујете.</string>
-    <string name="native_blocked_help">На пословном или школском рачунару замолите администратора да дозволи YMusic. На свом рачунару проверите Smart App Control у оквиру Windows Security.</string>
+    <string name="native_blocked_help">На пословном или школском рачунару замолите администратора да дозволи GaanaPlay. На свом рачунару проверите Smart App Control у оквиру Windows Security.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Освежавање</string>
     <string name="a11y_loading">Учитавање</string>
@@ -708,9 +708,9 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Досад преузети садржај биће избрисан.</string>
     <string name="downloads_cancel_selected_keep">Задржи</string>
-    <string name="data_dir_unusable">YMusic не може да отвори своју фасциклу са подацима, %1$s. Проверите да ли је то фасцикла у коју можете да уписујете, па поново отворите YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay не може да отвори своју фасциклу са подацима, %1$s. Проверите да ли је то фасцикла у коју можете да уписујете, па поново отворите GaanaPlay. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
-    <string name="ymusic_account_title">ymusic налог</string>
+    <string name="ymusic_account_title">GaanaPlay налог</string>
     <string name="ymusic_account_row_signed_out">Пријави се да гласаш у ymix-у</string>
     <string name="ymusic_account_row_signed_in">Пријављен као %1$s</string>
     <string name="ymusic_account_nickname">Надимак</string>
@@ -953,7 +953,7 @@
     <string name="ymix_premium">Премијум</string>
     <string name="ymix_premium_pitch">Набавите %1$s уз било које улазнице или кафу и придружите се ћаскању.</string>
     <string name="ymix_chat_join_title">Придружите се ћаскању</string>
-    <string name="ymix_chat_join_body">Било које улазнице или кафа откључавају ћаскање и помажу да YMusic настави са радом.</string>
+    <string name="ymix_chat_join_body">Било које улазнице или кафа откључавају ћаскање и помажу да GaanaPlay настави са радом.</string>
     <string name="ymix_badge_gold_donor">Златни донатор</string>
     <string name="ymix_badge_platinum_donor">Платински донатор</string>
     <string name="ymix_badge_diamond_donor">Дијамантски донатор</string>
@@ -968,7 +968,7 @@
         <item quantity="few">%1$d кафе месечно</item>
         <item quantity="other">%1$d кафа месечно</item>
     </plurals>
-    <string name="ymix_buy_on_android">Купите у YMusic апликацији за Android</string>
+    <string name="ymix_buy_on_android">Купите у GaanaPlay апликацији за Android</string>
     <string name="ymix_store_move_coffee_body">Google Play на овом телефону има месечну кафу која припада другом ymusic налогу.</string>
     <string name="ymix_store_move_coffee">Пребаци на овај налог</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -1016,7 +1016,7 @@
     </plurals>
     <string name="ymix_shop_buy">Купи</string>
     <string name="section_coffee">Купи ми кафу</string>
-    <string name="ymix_coffee_title">Свиђа ли вам се YMusic?</string>
+    <string name="ymix_coffee_title">Свиђа ли вам се GaanaPlay?</string>
     <string name="ymix_coffee_one_time">Једнократно</string>
     <string name="ymix_coffee_monthly">Месечно</string>
     <plurals name="ymix_coffee_tickets">
@@ -1047,25 +1047,25 @@
     <string name="ymix_thanks_badge">Нови беџ: %1$s</string>
     <string name="ymix_thanks_badge_first">Приказује се поред вашег имена у ћаскању.</string>
     <string name="ymix_thanks_badge_next">Заузима место вашег беџа „%1$s“ поред вашег имена.</string>
-    <string name="ymix_thanks_tickets_body">Ваша подршка одржава YMusic. Забавите се са својим картама у ymix-у.</string>
-    <string name="ymix_shop_support_title">Подржите YMusic</string>
-    <string name="ymix_shop_intro">Свака куповина подржава развој YMusic-а. Забавите се са својим картама у ymix-у.</string>
-    <string name="ymix_shop_small_print">Купљено преко Google Play-а. Куповине подржавају развој YMusic-а, а карте никада не истичу.</string>
-    <string name="ymix_coffee_support_body">Кафа подржава развој YMusic-а. Уз то добијате и ymix карте за забаву.</string>
+    <string name="ymix_thanks_tickets_body">Ваша подршка одржава GaanaPlay. Забавите се са својим картама у ymix-у.</string>
+    <string name="ymix_shop_support_title">Подржите GaanaPlay</string>
+    <string name="ymix_shop_intro">Свака куповина подржава развој GaanaPlay-а. Забавите се са својим картама у ymix-у.</string>
+    <string name="ymix_shop_small_print">Купљено преко Google Play-а. Куповине подржавају развој GaanaPlay-а, а карте никада не истичу.</string>
+    <string name="ymix_coffee_support_body">Кафа подржава развој GaanaPlay-а. Уз то добијате и ymix карте за забаву.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">Ваша %1$d кафа подржава развој YMusic-а. Забавите се са својим картама у ymix-у.</item>
-        <item quantity="few">Ваше %1$d кафе подржавају развој YMusic-а. Забавите се са својим картама у ymix-у.</item>
-        <item quantity="other">Ваших %1$d кафа подржава развој YMusic-а. Забавите се са својим картама у ymix-у.</item>
+        <item quantity="one">Ваша %1$d кафа подржава развој GaanaPlay-а. Забавите се са својим картама у ymix-у.</item>
+        <item quantity="few">Ваше %1$d кафе подржавају развој GaanaPlay-а. Забавите се са својим картама у ymix-у.</item>
+        <item quantity="other">Ваших %1$d кафа подржава развој GaanaPlay-а. Забавите се са својим картама у ymix-у.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Хвала што подржавате YMusic! Додата је %1$d карта.</item>
-        <item quantity="few">Хвала што подржавате YMusic! Додате су %1$d карте.</item>
-        <item quantity="other">Хвала што подржавате YMusic! Додато је %1$d карата.</item>
+        <item quantity="one">Хвала што подржавате GaanaPlay! Додата је %1$d карта.</item>
+        <item quantity="few">Хвала што подржавате GaanaPlay! Додате су %1$d карте.</item>
+        <item quantity="other">Хвала што подржавате GaanaPlay! Додато је %1$d карата.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Куповина карата подржава развој YMusic-а. Забавите се са њима у ymix-у.</string>
+    <string name="ymix_no_ticket_support">Куповина карата подржава развој GaanaPlay-а. Забавите се са њима у ymix-у.</string>
     <string name="ymix_store_purchase_blocked">Куповине су паузиране за овај налог.</string>
     <string name="ymix_error_refund_blocked">Гласање је паузирано за овај налог након рефундиране куповине.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Преузми Премијум</string>
     <string name="ymix_claim_body">Хвала што сте купили Support Development! Ваш налог добија Премијум и карте за ymix. Можете их преузети једном, за један налог.</string>
     <string name="ymix_claim_update_body">Хвала што сте купили Support Development! Ажурирајте је на Google Play-у да бисте преузели Премијум и карте за ymix за свој налог.</string>
@@ -1073,7 +1073,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Премијум је већ преузет овим Google налогом.</string>
     <string name="ymix_claim_not_bought">Овај Google налог није купио Support Development.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Куповине иду преко наше апликације Support Development на Google Play-у. Она се плаћа: њеном куповином ваш налог добија и Премијум и карте за ymix. Ако је већ имате, ажурирајте је.</string>
     <string name="ymix_store_app_open">Отвори Google Play</string>

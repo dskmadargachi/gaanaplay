@@ -271,7 +271,7 @@
     <string name="settings_show_fps_hint">Zobrazí počet snímok za sekundu cez video v Práve hrá. Meranie sa zastaví pri pozastavení alebo opustení obrazovky.</string>
     <string name="settings_licenses">Licencie open source</string>
     <string name="settings_terms">Podmienky a súkromie</string>
-    <string name="settings_licenses_intro">YMusic je open source pod licenciou GNU GPL v3.0. Obsahuje tieto komponenty:</string>
+    <string name="settings_licenses_intro">GaanaPlay je open source pod licenciou GNU GPL v3.0. Obsahuje tieto komponenty:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Napíšte nám, čo sa pokazilo alebo čo by ste radi videli, na GitHube alebo e-mailom. Priložte svoje anonymné údaje nižšie, aby sme našli vaše logy a mohli odpovedať.</string>
@@ -287,10 +287,10 @@
     <string name="feedback_github_hint">Verejné. Najlepšie pre chyby a nápady — ostatní ich môžu sledovať a dopĺňať.</string>
     <string name="feedback_email_title">Napísať na %1$s</string>
     <string name="feedback_email_hint">Súkromné. Najlepšie pre otázky k účtu alebo osobné otázky.</string>
-    <string name="feedback_email_subject">Spätná väzba k YMusic</string>
+    <string name="feedback_email_subject">Spätná väzba k GaanaPlay</string>
     <string name="feedback_prefilled_note">Obe možnosti sa otvoria s už vyplnenými údajmi. Ak chýbajú, vložte ich — bez nich nemôžeme pomôcť.</string>
     <string name="feedback_reports_off_title">Anonymné hlásenia sú vypnuté</string>
-    <string name="feedback_reports_off_message">Na preskúmanie vášho problému potrebujeme logy tejto aplikácie. Klepnite na Pokračovať a YMusic anonymné hlásenia znova zapne a odošle logy.</string>
+    <string name="feedback_reports_off_message">Na preskúmanie vášho problému potrebujeme logy tejto aplikácie. Klepnite na Pokračovať a GaanaPlay anonymné hlásenia znova zapne a odošle logy.</string>
     <string name="feedback_reports_off_note">Neodosiela sa žiadne meno, e‑mail ani účet. Hlásenia môžete znova vypnúť v Nastaveniach.</string>
     <string name="feedback_continue">Pokračovať</string>
     <string name="feedback_sentry_link">alebo cez Sentry</string>
@@ -348,7 +348,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Prihlásiť sa cez YouTube</string>
-    <string name="signin_preface_subtitle">a získať všetky funkcie YouTube v YMusic</string>
+    <string name="signin_preface_subtitle">a získať všetky funkcie YouTube v GaanaPlay</string>
     <string name="signin_enables">Prihlásenie vám umožní:</string>
     <string name="signin_feature_home">Prispôsobený domovský feed YouTube</string>
     <string name="signin_feature_subscriptions">Feed odberov</string>
@@ -361,8 +361,8 @@
     <string name="signin_screen_title">Prihlásenie</string>
     <string name="signin_loading">Načítava sa prihlásenie…</string>
     <string name="signin_unavailable">Prihlásenie zatiaľ na tomto zariadení nie je dostupné</string>
-    <string name="signin_qr_title">Naskenujte aplikáciou YMusic</string>
-    <string name="signin_qr_hint">V telefóne otvorte YMusic → Nastavenia → Prepojiť zariadenia → Otvoriť fotoaparát a naskenujte tento kód.</string>
+    <string name="signin_qr_title">Naskenujte aplikáciou GaanaPlay</string>
+    <string name="signin_qr_hint">V telefóne otvorte GaanaPlay → Nastavenia → Prepojiť zariadenia → Otvoriť fotoaparát a naskenujte tento kód.</string>
     <string name="signin_qr_waiting">Čaká sa na telefón…</string>
     <string name="signin_qr_sas_hint">Telefón zobrazí rovnaký kód. Odošlite, len ak sa zhodujú.</string>
     <string name="signin_or_paste">Alebo vložte cookies z prehliadača</string>
@@ -388,11 +388,11 @@
     <string name="signin_paste_no_cookie_title">Táto požiadavka nemá žiadne cookies</string>
     <string name="signin_paste_no_cookie_body">Skopírujte ako cURL inú požiadavku, najlepšie Fetch/XHR, napríklad:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Rozumiem</string>
-    <string name="cd_device_link_qr">QR kód na naskenovanie aplikáciou YMusic</string>
+    <string name="cd_device_link_qr">QR kód na naskenovanie aplikáciou GaanaPlay</string>
     <string name="settings_link_devices">Prepojiť zariadenia</string>
     <string name="settings_link_devices_hint">Prihláste sa na počítači naskenovaním jeho QR kódu</string>
     <string name="device_link_title">Prepojiť zariadenia</string>
-    <string name="device_link_intro">Naskenujte QR kód zobrazený v YMusic na počítači. Tento telefón už musí byť prihlásený.</string>
+    <string name="device_link_intro">Naskenujte QR kód zobrazený v GaanaPlay na počítači. Tento telefón už musí byť prihlásený.</string>
     <string name="device_link_open_camera">Otvoriť fotoaparát</string>
     <string name="device_link_scan_hint">Namierte fotoaparát na QR kód počítača</string>
     <string name="device_link_sas_hint">Tento kód sa musí zhodovať s počítačom. Ak nie, ťuknite na Zrušiť.</string>
@@ -566,8 +566,8 @@
     <string name="folder_picker_use_folder">Použiť tento priečinok</string>
     <string name="folder_picker_empty">Žiadne priečinky</string>
     <string name="folder_picker_storage_denied">Ak chcete vybrať priečinok, povoľte v nastaveniach prístup k hudobným súborom.</string>
-    <string name="folder_picker_companion_message">Toto zariadenie nemá výber priečinkov. Ak chcete vyberať priečinky, stiahnite si z tohto odkazu a nainštalujte YMusic Files, malého pomocníka pre YMusic, a skúste to znova.</string>
-    <string name="folder_picker_companion_update">YMusic Files je potrebné aktualizovať, aby fungoval s touto verziou YMusic. Stiahnite si a nainštalujte najnovšiu verziu z tohto odkazu a skúste to znova.</string>
+    <string name="folder_picker_companion_message">Toto zariadenie nemá výber priečinkov. Ak chcete vyberať priečinky, stiahnite si z tohto odkazu a nainštalujte GaanaPlay Files, malého pomocníka pre GaanaPlay, a skúste to znova.</string>
+    <string name="folder_picker_companion_update">GaanaPlay Files je potrebné aktualizovať, aby fungoval s touto verziou GaanaPlay. Stiahnite si a nainštalujte najnovšiu verziu z tohto odkazu a skúste to znova.</string>
     <string name="folder_picker_companion_open">Otvoriť odkaz</string>
     <string name="folder_picker_missing">Toto zariadenie nemá výber priečinkov, takže priečinok nie je možné vybrať.</string>
     <string name="error_supervised_account">Tento účet Google je pod dohľadom, takže tu nie je možné používať YouTube. Odhláste sa alebo prepnite na iný účet.</string>
@@ -616,7 +616,7 @@
     <string name="video_details_delete_message">Natrvalo odstrániť váš komentár a všetky odpovede naň?</string>
     <string name="video_details_deleted">Komentár odstránený</string>
     <string name="cookie_protect_title">Chrániť prihlásenie heslom?</string>
-    <string name="cookie_protect_body">Vaše prihlásenie je uložené v tomto počítači, kde ho môžu čítať aj iné aplikácie, ktoré spúšťate. Nastavte heslo, ktoré ho uzamkne; YMusic si ho vypýta pri každom spustení.</string>
+    <string name="cookie_protect_body">Vaše prihlásenie je uložené v tomto počítači, kde ho môžu čítať aj iné aplikácie, ktoré spúšťate. Nastavte heslo, ktoré ho uzamkne; GaanaPlay si ho vypýta pri každom spustení.</string>
     <string name="cookie_password">Heslo</string>
     <string name="cookie_protect_confirm">Potvrdenie hesla</string>
     <string name="cookie_protect_mismatch">Heslá sa nezhodujú.</string>
@@ -632,7 +632,7 @@
     <string name="cookie_unlock_sign_out">Odhlásiť sa</string>
     <string name="cookie_unlock_sign_out_hint">Odstráni toto uložené prihlásenie.</string>
     <string name="cookie_unlock_sign_out_title">Odhlásiť sa?</string>
-    <string name="cookie_unlock_sign_out_body">Týmto odstránite uložené prihlásenie z tohto počítača. Ak sa chcete znova prihlásiť, naskenujte QR kód aplikáciou YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Týmto odstránite uložené prihlásenie z tohto počítača. Ak sa chcete znova prihlásiť, naskenujte QR kód aplikáciou GaanaPlay.</string>
     <string name="menu_details_comments">Podrobnosti a komentáre</string>
     <string name="menu_search_lyrics">Vyhľadať text piesne</string>
     <string name="menu_speed_pitch">Rýchlosť a výška tónu</string>
@@ -644,7 +644,7 @@
     <string name="cd_move_to_top">Presunúť nahor</string>
     <string name="dialog_undo">Späť</string>
     <string name="dialog_save">Uložiť</string>
-    <string name="upgraded_message">YMusic bol aktualizovaný na %1$s</string>
+    <string name="upgraded_message">GaanaPlay bol aktualizovaný na %1$s</string>
     <string name="upgraded_view_changelog">Zobraziť zoznam zmien</string>
     <string name="menu_go_to_artist">Prejsť na interpreta</string>
     <string name="menu_go_to_album">Prejsť na album</string>
@@ -683,9 +683,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Systém Windows zablokoval časť aplikácie YMusic.</string>
+    <string name="native_blocked">Systém Windows zablokoval časť aplikácie GaanaPlay.</string>
     <string name="media_engine_unavailable">Hudbu a videá tu nemožno prehrávať, ale stále môžete prehliadať a vyhľadávať.</string>
-    <string name="native_blocked_help">Na pracovnom alebo školskom počítači požiadajte správcu, aby povolil YMusic. Na vlastnom počítači skontrolujte Smart App Control v Zabezpečení Windows.</string>
+    <string name="native_blocked_help">Na pracovnom alebo školskom počítači požiadajte správcu, aby povolil GaanaPlay. Na vlastnom počítači skontrolujte Smart App Control v Zabezpečení Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Obnovuje sa</string>
     <string name="a11y_loading">Načítava sa</string>
@@ -721,7 +721,7 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Doteraz stiahnuté dáta sa odstránia.</string>
     <string name="downloads_cancel_selected_keep">Ponechať</string>
-    <string name="data_dir_unusable">YMusic nemôže otvoriť svoj priečinok s údajmi, %1$s. Uistite sa, že je to priečinok, do ktorého môžete zapisovať, a potom YMusic otvorte znova. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay nemôže otvoriť svoj priečinok s údajmi, %1$s. Uistite sa, že je to priečinok, do ktorého môžete zapisovať, a potom GaanaPlay otvorte znova. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
     <string name="ymusic_account_title">účet ymusic</string>
     <string name="ymusic_account_row_signed_out">Prihlás sa a hlasuj v ymix</string>
@@ -973,7 +973,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">Získajte %1$s s akýmikoľvek lístkami alebo kávou a zapojte sa do chatu.</string>
     <string name="ymix_chat_join_title">Zapojte sa do chatu</string>
-    <string name="ymix_chat_join_body">Akékoľvek lístky alebo káva odomknú chat a pomôžu udržať YMusic v chode.</string>
+    <string name="ymix_chat_join_body">Akékoľvek lístky alebo káva odomknú chat a pomôžu udržať GaanaPlay v chode.</string>
     <string name="ymix_badge_gold_donor">Zlatý darca</string>
     <string name="ymix_badge_platinum_donor">Platinový darca</string>
     <string name="ymix_badge_diamond_donor">Diamantový darca</string>
@@ -990,7 +990,7 @@
         <item quantity="many">%1$d kávy mesačne</item>
         <item quantity="other">%1$d káv mesačne</item>
     </plurals>
-    <string name="ymix_buy_on_android">Kúpte si to v aplikácii YMusic pre Android</string>
+    <string name="ymix_buy_on_android">Kúpte si to v aplikácii GaanaPlay pre Android</string>
     <string name="ymix_store_move_coffee_body">Google Play v tomto telefóne má mesačnú kávu, ktorá patrí inému účtu ymusic.</string>
     <string name="ymix_store_move_coffee">Presunúť na tento účet</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -1045,7 +1045,7 @@
     </plurals>
     <string name="ymix_shop_buy">Kúpiť</string>
     <string name="section_coffee">Kúpte mi kávu</string>
-    <string name="ymix_coffee_title">Páči sa vám YMusic?</string>
+    <string name="ymix_coffee_title">Páči sa vám GaanaPlay?</string>
     <string name="ymix_coffee_one_time">Jednorazovo</string>
     <string name="ymix_coffee_monthly">Mesačne</string>
     <plurals name="ymix_coffee_tickets">
@@ -1080,27 +1080,27 @@
     <string name="ymix_thanks_badge">Získali ste odznak %1$s</string>
     <string name="ymix_thanks_badge_first">Zobrazuje sa vedľa vášho mena v chate.</string>
     <string name="ymix_thanks_badge_next">Nahradí váš odznak „%1$s“ vedľa vášho mena.</string>
-    <string name="ymix_thanks_tickets_body">Vaša podpora udržiava YMusic pri živote. Zabavte sa so svojimi lístkami v ymix.</string>
-    <string name="ymix_shop_support_title">Podporte YMusic</string>
-    <string name="ymix_shop_intro">Každý nákup podporuje vývoj YMusic. Zabavte sa so svojimi lístkami v ymix.</string>
-    <string name="ymix_shop_small_print">Kúpené cez Google Play. Nákupy podporujú vývoj YMusic a lístky nikdy neexpirujú.</string>
-    <string name="ymix_coffee_support_body">Káva podporuje vývoj YMusic. Navyše dostanete lístky ymix na zábavu.</string>
+    <string name="ymix_thanks_tickets_body">Vaša podpora udržiava GaanaPlay pri živote. Zabavte sa so svojimi lístkami v ymix.</string>
+    <string name="ymix_shop_support_title">Podporte GaanaPlay</string>
+    <string name="ymix_shop_intro">Každý nákup podporuje vývoj GaanaPlay. Zabavte sa so svojimi lístkami v ymix.</string>
+    <string name="ymix_shop_small_print">Kúpené cez Google Play. Nákupy podporujú vývoj GaanaPlay a lístky nikdy neexpirujú.</string>
+    <string name="ymix_coffee_support_body">Káva podporuje vývoj GaanaPlay. Navyše dostanete lístky ymix na zábavu.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">Vaša %1$d káva podporuje vývoj YMusic. Zabavte sa so svojimi lístkami v ymix.</item>
-        <item quantity="few">Vaše %1$d kávy podporujú vývoj YMusic. Zabavte sa so svojimi lístkami v ymix.</item>
-        <item quantity="many">Vašich %1$d kávy podporuje vývoj YMusic. Zabavte sa so svojimi lístkami v ymix.</item>
-        <item quantity="other">Vašich %1$d káv podporuje vývoj YMusic. Zabavte sa so svojimi lístkami v ymix.</item>
+        <item quantity="one">Vaša %1$d káva podporuje vývoj GaanaPlay. Zabavte sa so svojimi lístkami v ymix.</item>
+        <item quantity="few">Vaše %1$d kávy podporujú vývoj GaanaPlay. Zabavte sa so svojimi lístkami v ymix.</item>
+        <item quantity="many">Vašich %1$d kávy podporuje vývoj GaanaPlay. Zabavte sa so svojimi lístkami v ymix.</item>
+        <item quantity="other">Vašich %1$d káv podporuje vývoj GaanaPlay. Zabavte sa so svojimi lístkami v ymix.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Ďakujeme, že podporujete YMusic! Pridaný %1$d lístok.</item>
-        <item quantity="few">Ďakujeme, že podporujete YMusic! Pridané %1$d lístky.</item>
-        <item quantity="many">Ďakujeme, že podporujete YMusic! Pridané %1$d lístka.</item>
-        <item quantity="other">Ďakujeme, že podporujete YMusic! Pridaných %1$d lístkov.</item>
+        <item quantity="one">Ďakujeme, že podporujete GaanaPlay! Pridaný %1$d lístok.</item>
+        <item quantity="few">Ďakujeme, že podporujete GaanaPlay! Pridané %1$d lístky.</item>
+        <item quantity="many">Ďakujeme, že podporujete GaanaPlay! Pridané %1$d lístka.</item>
+        <item quantity="other">Ďakujeme, že podporujete GaanaPlay! Pridaných %1$d lístkov.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Kúpou lístkov podporujete vývoj YMusic. Zabavte sa s nimi v ymix.</string>
+    <string name="ymix_no_ticket_support">Kúpou lístkov podporujete vývoj GaanaPlay. Zabavte sa s nimi v ymix.</string>
     <string name="ymix_store_purchase_blocked">Nákupy sú pre tento účet pozastavené.</string>
     <string name="ymix_error_refund_blocked">Hlasovanie je pre tento účet pozastavené po vrátení peňazí za nákup.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Získať Premium</string>
     <string name="ymix_claim_body">Ďakujeme, že ste si kúpili Support Development! Váš účet dostane Premium a lístky do ymix. Získať ich možno raz, pre jeden účet.</string>
     <string name="ymix_claim_update_body">Ďakujeme, že ste si kúpili Support Development! Aktualizujte ju v Google Play a získajte Premium a lístky do ymix pre svoj účet.</string>
@@ -1108,7 +1108,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Premium už bolo s týmto účtom Google získané.</string>
     <string name="ymix_claim_not_bought">Tento účet Google si Support Development nekúpil.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Nákupy prebiehajú cez našu aplikáciu Support Development v Google Play. Je platená: jej kúpou váš účet získa aj Premium a lístky do ymix. Ak ju už máte, aktualizujte ju.</string>
     <string name="ymix_store_app_open">Otvoriť Google Play</string>

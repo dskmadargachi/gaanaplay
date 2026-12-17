@@ -70,7 +70,7 @@ data class DesignPalette(
 }
 
 /** The accent when the user has not picked one. */
-val DefaultAccent = Color(0xFFE8732A)
+val DefaultAccent = Color(0xFFFF0000)
 
 val LightDesignColors = DesignPalette(
     isDark = false,
@@ -99,13 +99,13 @@ val LightDesignColors = DesignPalette(
     SurfaceElevated = Color(0xFFF5F5F5),
     SettingsCard = Color(0xFFF2F2F2),
     FieldPill = Color(0xFFF1F1F1),
-    BrandGreen = Color(0xFF1DB954),
+    BrandGreen = Color(0xFFFF0000),
 )
 
 val DarkDesignColors = DesignPalette(
     isDark = true,
     Accent = DefaultAccent,
-    InkStrong = Color(0xFFEDEDED),
+    InkStrong = Color(0xFFFFFFFF),
     Ink = Color(0xFFE2E2E2),
     InkMuted = Color(0xFFC6C6C6),
     InkSoft = Color(0xFFB2B2B2),
@@ -129,12 +129,12 @@ val DarkDesignColors = DesignPalette(
     OutlineSoft = Color(0xFF525252),
     Divider = Color(0xFF2A2A2A),
     DividerMini = Color(0xFF2D2D2D),
-    Surface = Color(0xFF272727),
-    SurfaceDim = Color(0xFF313131),
-    SurfaceElevated = Color(0xFF292929),
-    SettingsCard = Color(0xFF333333),
-    FieldPill = Color(0xFF3F3F3F),
-    BrandGreen = Color(0xFF1DB954),
+    Surface = Color(0xFF000000),
+    SurfaceDim = Color(0xFF0F0F0F),
+    SurfaceElevated = Color(0xFF212121),
+    SettingsCard = Color(0xFF212121),
+    FieldPill = Color(0xFF272727),
+    BrandGreen = Color(0xFFFF0000),
 )
 
 /** Dark with every ground pure black, for OLED screens. */

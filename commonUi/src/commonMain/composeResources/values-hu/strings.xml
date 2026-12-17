@@ -261,7 +261,7 @@
     <string name="settings_show_fps_hint">Másodpercenkénti képkockaszám megjelenítése a Most szól videón. A mérés leáll szüneteltetéskor vagy a képernyő elhagyásakor.</string>
     <string name="settings_licenses">Nyílt forráskódú licencek</string>
     <string name="settings_terms">Feltételek és adatvédelem</string>
-    <string name="settings_licenses_intro">A YMusic nyílt forráskódú, GNU GPL v3.0 licenc alatt. A következő összetevőket tartalmazza:</string>
+    <string name="settings_licenses_intro">A GaanaPlay nyílt forráskódú, GNU GPL v3.0 licenc alatt. A következő összetevőket tartalmazza:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Írd meg, mi romlott el, vagy mit szeretnél látni, GitHubon vagy e-mailben. Csatold az alábbi anonim adataidat, hogy megtaláljuk a naplóidat és válaszolhassunk.</string>
@@ -277,10 +277,10 @@
     <string name="feedback_github_hint">Nyilvános. Hibákhoz és ötletekhez a legjobb — mások is követhetik és kiegészíthetik.</string>
     <string name="feedback_email_title">E-mail küldése ide: %1$s</string>
     <string name="feedback_email_hint">Privát. Fiókkal kapcsolatos vagy személyes kérdésekhez a legjobb.</string>
-    <string name="feedback_email_subject">YMusic visszajelzés</string>
+    <string name="feedback_email_subject">GaanaPlay visszajelzés</string>
     <string name="feedback_prefilled_note">Mindkettő a már kitöltött adatokkal nyílik meg. Ha hiányoznak, illeszd be őket — nélkülük nem tudunk segíteni.</string>
     <string name="feedback_reports_off_title">A névtelen jelentések ki vannak kapcsolva</string>
-    <string name="feedback_reports_off_message">A probléma kivizsgálásához szükségünk van az alkalmazás naplóira. Koppints a Folytatás gombra, és a YMusic újra bekapcsolja a névtelen jelentéseket, majd elküldi a naplókat.</string>
+    <string name="feedback_reports_off_message">A probléma kivizsgálásához szükségünk van az alkalmazás naplóira. Koppints a Folytatás gombra, és a GaanaPlay újra bekapcsolja a névtelen jelentéseket, majd elküldi a naplókat.</string>
     <string name="feedback_reports_off_note">Nem küldünk nevet, e-mailt vagy fiókot. A jelentéseket a Beállításokban újra kikapcsolhatod.</string>
     <string name="feedback_continue">Folytatás</string>
     <string name="feedback_sentry_link">vagy Sentryn keresztül</string>
@@ -338,7 +338,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Bejelentkezés YouTube-bal</string>
-    <string name="signin_preface_subtitle">és érd el az összes YouTube-funkciót a YMusicban</string>
+    <string name="signin_preface_subtitle">és érd el az összes YouTube-funkciót a GaanaPlayban</string>
     <string name="signin_enables">A bejelentkezéssel elérhető:</string>
     <string name="signin_feature_home">Személyre szabott YouTube-kezdőlap</string>
     <string name="signin_feature_subscriptions">Feliratkozások hírfolyama</string>
@@ -351,8 +351,8 @@
     <string name="signin_screen_title">Bejelentkezés</string>
     <string name="signin_loading">Bejelentkezés betöltése…</string>
     <string name="signin_unavailable">A bejelentkezés még nem érhető el ezen az eszközön</string>
-    <string name="signin_qr_title">Olvasd be a YMusic alkalmazással</string>
-    <string name="signin_qr_hint">A telefonodon nyisd meg: YMusic → Beállítások → Eszközök összekapcsolása → Kamera megnyitása, majd olvasd be ezt a kódot.</string>
+    <string name="signin_qr_title">Olvasd be a GaanaPlay alkalmazással</string>
+    <string name="signin_qr_hint">A telefonodon nyisd meg: GaanaPlay → Beállítások → Eszközök összekapcsolása → Kamera megnyitása, majd olvasd be ezt a kódot.</string>
     <string name="signin_qr_waiting">Várakozás a telefonra…</string>
     <string name="signin_qr_sas_hint">A telefonod ugyanezt a kódot fogja mutatni. Csak akkor küldd el, ha egyeznek.</string>
     <string name="signin_or_paste">Vagy illessz be sütiket egy böngészőből</string>
@@ -378,11 +378,11 @@
     <string name="signin_paste_no_cookie_title">Ebben a kérésben nincsenek sütik</string>
     <string name="signin_paste_no_cookie_body">Másolj cURL-ként egy másik kérést, lehetőleg Fetch/XHR típusút, például:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Értem</string>
-    <string name="cd_device_link_qr">QR-kód a YMusic alkalmazással való beolvasáshoz</string>
+    <string name="cd_device_link_qr">QR-kód a GaanaPlay alkalmazással való beolvasáshoz</string>
     <string name="settings_link_devices">Eszközök összekapcsolása</string>
     <string name="settings_link_devices_hint">Jelentkezz be egy számítógépen a QR-kódja beolvasásával</string>
     <string name="device_link_title">Eszközök összekapcsolása</string>
-    <string name="device_link_intro">Olvasd be a számítógépen a YMusicban megjelenő QR-kódot. Ennek a telefonnak már bejelentkezve kell lennie.</string>
+    <string name="device_link_intro">Olvasd be a számítógépen a GaanaPlayban megjelenő QR-kódot. Ennek a telefonnak már bejelentkezve kell lennie.</string>
     <string name="device_link_open_camera">Kamera megnyitása</string>
     <string name="device_link_scan_hint">Irányítsd a kamerát a számítógép QR-kódjára</string>
     <string name="device_link_sas_hint">Ennek a kódnak egyeznie kell a számítógépen lévővel. Ha nem egyezik, koppints a Mégse gombra.</string>
@@ -548,8 +548,8 @@
     <string name="folder_picker_use_folder">Ennek a mappának a használata</string>
     <string name="folder_picker_empty">Itt nincsenek mappák</string>
     <string name="folder_picker_storage_denied">Mappa kiválasztásához engedélyezd a zenefájlokhoz való hozzáférést a beállításokban.</string>
-    <string name="folder_picker_companion_message">Ezen az eszközön nincs mappaválasztó. Mappák kiválasztásához töltsd le és telepítsd erről a linkről a YMusic Files-t, a YMusic kis segédalkalmazását, majd próbáld újra.</string>
-    <string name="folder_picker_companion_update">A YMusic Files frissítésre szorul, hogy működjön a YMusic ezen verziójával. Töltsd le és telepítsd a legújabb verziót erről a linkről, majd próbáld újra.</string>
+    <string name="folder_picker_companion_message">Ezen az eszközön nincs mappaválasztó. Mappák kiválasztásához töltsd le és telepítsd erről a linkről a GaanaPlay Files-t, a GaanaPlay kis segédalkalmazását, majd próbáld újra.</string>
+    <string name="folder_picker_companion_update">A GaanaPlay Files frissítésre szorul, hogy működjön a GaanaPlay ezen verziójával. Töltsd le és telepítsd a legújabb verziót erről a linkről, majd próbáld újra.</string>
     <string name="folder_picker_companion_open">Link megnyitása</string>
     <string name="folder_picker_missing">Ezen az eszközön nincs mappaválasztó, ezért nem lehet mappát választani.</string>
     <string name="error_supervised_account">Ez a Google-fiók felügyelt, ezért a YouTube itt nem használható. Jelentkezz ki, vagy válts másik fiókra.</string>
@@ -598,7 +598,7 @@
     <string name="video_details_delete_message">Véglegesen törlöd a hozzászólásodat és az összes rá érkezett választ?</string>
     <string name="video_details_deleted">Hozzászólás törölve</string>
     <string name="cookie_protect_title">Jelszóval véded a bejelentkezésed?</string>
-    <string name="cookie_protect_body">A bejelentkezésed ezen a számítógépen van mentve, ahol az általad futtatott más alkalmazások is olvashatják. Állíts be jelszót a zárolásához; a YMusic minden indításkor kérni fogja.</string>
+    <string name="cookie_protect_body">A bejelentkezésed ezen a számítógépen van mentve, ahol az általad futtatott más alkalmazások is olvashatják. Állíts be jelszót a zárolásához; a GaanaPlay minden indításkor kérni fogja.</string>
     <string name="cookie_password">Jelszó</string>
     <string name="cookie_protect_confirm">Jelszó megerősítése</string>
     <string name="cookie_protect_mismatch">A jelszavak nem egyeznek.</string>
@@ -614,7 +614,7 @@
     <string name="cookie_unlock_sign_out">Kijelentkezés</string>
     <string name="cookie_unlock_sign_out_hint">Törli ezt a mentett bejelentkezést.</string>
     <string name="cookie_unlock_sign_out_title">Kijelentkezel?</string>
-    <string name="cookie_unlock_sign_out_body">Ezzel törlöd a mentett bejelentkezést erről a számítógépről. Az újbóli bejelentkezéshez olvasd be a QR-kódot a YMusic alkalmazással.</string>
+    <string name="cookie_unlock_sign_out_body">Ezzel törlöd a mentett bejelentkezést erről a számítógépről. Az újbóli bejelentkezéshez olvasd be a QR-kódot a GaanaPlay alkalmazással.</string>
     <string name="menu_details_comments">Részletek és hozzászólások</string>
     <string name="menu_search_lyrics">Dalszöveg keresése</string>
     <string name="menu_speed_pitch">Sebesség és hangmagasság</string>
@@ -626,7 +626,7 @@
     <string name="cd_move_to_top">Áthelyezés a tetejére</string>
     <string name="dialog_undo">Visszavonás</string>
     <string name="dialog_save">Mentés</string>
-    <string name="upgraded_message">A YMusic frissült erre: %1$s</string>
+    <string name="upgraded_message">A GaanaPlay frissült erre: %1$s</string>
     <string name="upgraded_view_changelog">Változások megtekintése</string>
     <string name="menu_go_to_artist">Ugrás az előadóhoz</string>
     <string name="menu_go_to_album">Ugrás az albumhoz</string>
@@ -665,9 +665,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">A Windows letiltotta a YMusic egy részét.</string>
+    <string name="native_blocked">A Windows letiltotta a GaanaPlay egy részét.</string>
     <string name="media_engine_unavailable">A zene és a videók itt nem játszhatók le, de továbbra is böngészhetsz és kereshetsz.</string>
-    <string name="native_blocked_help">Munkahelyi vagy iskolai gépen kérd meg a rendszergazdát, hogy engedélyezze a YMusicot. A saját gépeden ellenőrizd a Smart App Control beállítást a Windows biztonságban.</string>
+    <string name="native_blocked_help">Munkahelyi vagy iskolai gépen kérd meg a rendszergazdát, hogy engedélyezze a GaanaPlayot. A saját gépeden ellenőrizd a Smart App Control beállítást a Windows biztonságban.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Frissítés</string>
     <string name="a11y_loading">Betöltés</string>
@@ -695,7 +695,7 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Az eddig letöltött rész törlődik.</string>
     <string name="downloads_cancel_selected_keep">Megtartás</string>
-    <string name="data_dir_unusable">A YMusic nem tudja megnyitni az adatmappáját (%1$s). Győződj meg róla, hogy olyan mappa, amelybe írhatsz, majd nyisd meg újra a YMusicot. (%2$s)</string>
+    <string name="data_dir_unusable">A GaanaPlay nem tudja megnyitni az adatmappáját (%1$s). Győződj meg róla, hogy olyan mappa, amelybe írhatsz, majd nyisd meg újra a GaanaPlayot. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
     <string name="ymusic_account_title">ymusic-fiók</string>
     <string name="ymusic_account_row_signed_out">Jelentkezz be, hogy szavazhass az ymixben</string>
@@ -933,7 +933,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">Szerezz %1$s tagságot bármilyen jeggyel vagy egy kávéval, és csatlakozz a csevegéshez.</string>
     <string name="ymix_chat_join_title">Csatlakozz a csevegéshez</string>
-    <string name="ymix_chat_join_body">Bármilyen jegy vagy egy kávé megnyitja a csevegést, és segít fenntartani a YMusicot.</string>
+    <string name="ymix_chat_join_body">Bármilyen jegy vagy egy kávé megnyitja a csevegést, és segít fenntartani a GaanaPlayot.</string>
     <string name="ymix_badge_gold_donor">Arany adományozó</string>
     <string name="ymix_badge_platinum_donor">Platina adományozó</string>
     <string name="ymix_badge_diamond_donor">Gyémánt adományozó</string>
@@ -946,7 +946,7 @@
         <item quantity="one">%1$d kávé havonta</item>
         <item quantity="other">%1$d kávé havonta</item>
     </plurals>
-    <string name="ymix_buy_on_android">Kérjük, vásárold meg a YMusic Android-alkalmazásban</string>
+    <string name="ymix_buy_on_android">Kérjük, vásárold meg a GaanaPlay Android-alkalmazásban</string>
     <string name="ymix_store_move_coffee_body">A telefonon lévő Google Playen van egy havi kávé, amely egy másik ymusic-fiókhoz tartozik.</string>
     <string name="ymix_store_move_coffee">Áthelyezés erre a fiókra</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -987,7 +987,7 @@
     </plurals>
     <string name="ymix_shop_buy">Vásárlás</string>
     <string name="section_coffee">Hívj meg egy kávéra</string>
-    <string name="ymix_coffee_title">Tetszik a YMusic?</string>
+    <string name="ymix_coffee_title">Tetszik a GaanaPlay?</string>
     <string name="ymix_coffee_one_time">Egyszeri</string>
     <string name="ymix_coffee_monthly">Havi</string>
     <plurals name="ymix_coffee_tickets">
@@ -1014,23 +1014,23 @@
     <string name="ymix_thanks_badge">Új jelvény: %1$s</string>
     <string name="ymix_thanks_badge_first">A csevegésben a neved mellett jelenik meg.</string>
     <string name="ymix_thanks_badge_next">Ez váltja fel a neved mellett a korábbi jelvényedet (%1$s).</string>
-    <string name="ymix_thanks_tickets_body">A támogatásod életben tartja a YMusicot. Érezd jól magad a jegyeiddel a ymixben.</string>
-    <string name="ymix_shop_support_title">A YMusic támogatása</string>
-    <string name="ymix_shop_intro">Minden vásárlás a YMusic fejlesztését támogatja. Érezd jól magad a jegyeiddel a ymixben.</string>
-    <string name="ymix_shop_small_print">Vásárlás a Google Playen keresztül. A vásárlások a YMusic fejlesztését támogatják, és a jegyek soha nem járnak le.</string>
-    <string name="ymix_coffee_support_body">Egy kávé a YMusic fejlesztését támogatja. Emellett ymix jegyeket is kapsz, szórakozásra.</string>
+    <string name="ymix_thanks_tickets_body">A támogatásod életben tartja a GaanaPlayot. Érezd jól magad a jegyeiddel a ymixben.</string>
+    <string name="ymix_shop_support_title">A GaanaPlay támogatása</string>
+    <string name="ymix_shop_intro">Minden vásárlás a GaanaPlay fejlesztését támogatja. Érezd jól magad a jegyeiddel a ymixben.</string>
+    <string name="ymix_shop_small_print">Vásárlás a Google Playen keresztül. A vásárlások a GaanaPlay fejlesztését támogatják, és a jegyek soha nem járnak le.</string>
+    <string name="ymix_coffee_support_body">Egy kávé a GaanaPlay fejlesztését támogatja. Emellett ymix jegyeket is kapsz, szórakozásra.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">A(z) %1$d kávéd a YMusic fejlesztését támogatja. Érezd jól magad a jegyeiddel a ymixben.</item>
-        <item quantity="other">A(z) %1$d kávéd a YMusic fejlesztését támogatja. Érezd jól magad a jegyeiddel a ymixben.</item>
+        <item quantity="one">A(z) %1$d kávéd a GaanaPlay fejlesztését támogatja. Érezd jól magad a jegyeiddel a ymixben.</item>
+        <item quantity="other">A(z) %1$d kávéd a GaanaPlay fejlesztését támogatja. Érezd jól magad a jegyeiddel a ymixben.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Köszönjük, hogy támogatod a YMusicot! %1$d jegy hozzáadva.</item>
-        <item quantity="other">Köszönjük, hogy támogatod a YMusicot! %1$d jegy hozzáadva.</item>
+        <item quantity="one">Köszönjük, hogy támogatod a GaanaPlayot! %1$d jegy hozzáadva.</item>
+        <item quantity="other">Köszönjük, hogy támogatod a GaanaPlayot! %1$d jegy hozzáadva.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">A jegyvásárlás a YMusic fejlesztését támogatja. Érezd jól magad velük a ymixben.</string>
+    <string name="ymix_no_ticket_support">A jegyvásárlás a GaanaPlay fejlesztését támogatja. Érezd jól magad velük a ymixben.</string>
     <string name="ymix_store_purchase_blocked">Ennél a fióknál a vásárlások szünetelnek.</string>
     <string name="ymix_error_refund_blocked">Ennél a fióknál a szavazás szünetel egy visszatérített vásárlás után.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Premium igénylése</string>
     <string name="ymix_claim_body">Köszönjük, hogy megvetted a Support Development alkalmazást! A fiókod Premiumot és ymix-jegyeket kap. Egyszer, egyetlen fiókhoz igényelheted.</string>
     <string name="ymix_claim_update_body">Köszönjük, hogy megvetted a Support Development alkalmazást! Frissítsd a Google Playen, hogy igényelhesd a Premiumot és az ymix-jegyeket a fiókodhoz.</string>
@@ -1038,7 +1038,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">A Premiumot ezzel a Google-fiókkal már igényelték.</string>
     <string name="ymix_claim_not_bought">Ez a Google-fiók nem vette meg a Support Development alkalmazást.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">A vásárlás a Support Development alkalmazásunkon keresztül megy a Google Playen. Ez fizetős: ha megveszed, a fiókod Premiumot és ymix-jegyeket is kap. Ha már megvan, frissítsd.</string>
     <string name="ymix_store_app_open">Google Play megnyitása</string>

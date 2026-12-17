@@ -261,7 +261,7 @@
     <string name="settings_show_fps_hint">Toon beelden per seconde over de video in Speelt nu. Meten stopt bij pauzeren of als je dat scherm verlaat.</string>
     <string name="settings_licenses">Opensourcelicenties</string>
     <string name="settings_terms">Voorwaarden &amp; privacy</string>
-    <string name="settings_licenses_intro">YMusic is open source onder de GNU GPL v3.0. Het bevat deze componenten:</string>
+    <string name="settings_licenses_intro">GaanaPlay is open source onder de GNU GPL v3.0. Het bevat deze componenten:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Vertel ons wat er misging of wat je graag zou zien, op GitHub of per e-mail. Voeg je anonieme info hieronder toe zodat we je logs kunnen vinden en kunnen antwoorden.</string>
@@ -277,10 +277,10 @@
     <string name="feedback_github_hint">Openbaar. Het beste voor bugs en ideeën — anderen kunnen meelezen en aanvullen.</string>
     <string name="feedback_email_title">E-mail naar %1$s</string>
     <string name="feedback_email_hint">Privé. Het beste voor vragen over je account of persoonlijke vragen.</string>
-    <string name="feedback_email_subject">YMusic-feedback</string>
+    <string name="feedback_email_subject">GaanaPlay-feedback</string>
     <string name="feedback_prefilled_note">Beide openen met de info al ingevuld. Ontbreekt die, plak hem dan — zonder kunnen we niet helpen.</string>
     <string name="feedback_reports_off_title">Anonieme rapporten staan uit</string>
-    <string name="feedback_reports_off_message">Om je probleem te onderzoeken hebben we de logs van deze app nodig. Tik op Doorgaan en YMusic zet anonieme rapporten weer aan en verstuurt de logs.</string>
+    <string name="feedback_reports_off_message">Om je probleem te onderzoeken hebben we de logs van deze app nodig. Tik op Doorgaan en GaanaPlay zet anonieme rapporten weer aan en verstuurt de logs.</string>
     <string name="feedback_reports_off_note">Er wordt geen naam, e-mail of account verstuurd. Je kunt rapporten in Instellingen weer uitzetten.</string>
     <string name="feedback_continue">Doorgaan</string>
     <string name="feedback_sentry_link">of via Sentry</string>
@@ -338,7 +338,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Inloggen met YouTube</string>
-    <string name="signin_preface_subtitle">en krijg alle YouTube-functies in YMusic</string>
+    <string name="signin_preface_subtitle">en krijg alle YouTube-functies in GaanaPlay</string>
     <string name="signin_enables">Door in te loggen kun je:</string>
     <string name="signin_feature_home">Gepersonaliseerde YouTube-homefeed</string>
     <string name="signin_feature_subscriptions">Abonnementenfeed</string>
@@ -351,8 +351,8 @@
     <string name="signin_screen_title">Inloggen</string>
     <string name="signin_loading">Inloggen laden…</string>
     <string name="signin_unavailable">Inloggen is nog niet beschikbaar op dit apparaat</string>
-    <string name="signin_qr_title">Scan met de YMusic-app</string>
-    <string name="signin_qr_hint">Open op je telefoon YMusic → Instellingen → Apparaten koppelen → Camera openen en scan deze code.</string>
+    <string name="signin_qr_title">Scan met de GaanaPlay-app</string>
+    <string name="signin_qr_hint">Open op je telefoon GaanaPlay → Instellingen → Apparaten koppelen → Camera openen en scan deze code.</string>
     <string name="signin_qr_waiting">Wachten op de telefoon…</string>
     <string name="signin_qr_sas_hint">Je telefoon toont dezelfde code. Verstuur alleen als ze overeenkomen.</string>
     <string name="signin_or_paste">Of plak cookies uit een browser</string>
@@ -378,11 +378,11 @@
     <string name="signin_paste_no_cookie_title">Dat verzoek bevat geen cookies</string>
     <string name="signin_paste_no_cookie_body">Gebruik Copy as cURL op een ander verzoek, bij voorkeur Fetch/XHR, bijvoorbeeld:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Begrepen</string>
-    <string name="cd_device_link_qr">QR-code om te scannen met de YMusic-app</string>
+    <string name="cd_device_link_qr">QR-code om te scannen met de GaanaPlay-app</string>
     <string name="settings_link_devices">Apparaten koppelen</string>
     <string name="settings_link_devices_hint">Log in op een computer door de QR-code ervan te scannen</string>
     <string name="device_link_title">Apparaten koppelen</string>
-    <string name="device_link_intro">Scan de QR-code die YMusic op je computer toont. Deze telefoon moet al ingelogd zijn.</string>
+    <string name="device_link_intro">Scan de QR-code die GaanaPlay op je computer toont. Deze telefoon moet al ingelogd zijn.</string>
     <string name="device_link_open_camera">Camera openen</string>
     <string name="device_link_scan_hint">Richt de camera op de QR-code van de computer</string>
     <string name="device_link_sas_hint">Deze code moet overeenkomen met de computer. Zo niet, tik op Annuleren.</string>
@@ -548,8 +548,8 @@
     <string name="folder_picker_use_folder">Deze map gebruiken</string>
     <string name="folder_picker_empty">Geen mappen hier</string>
     <string name="folder_picker_storage_denied">Sta in de instellingen toegang tot je muziekbestanden toe om een map te kiezen.</string>
-    <string name="folder_picker_companion_message">Dit apparaat heeft geen mapkiezer. Download en installeer YMusic Files, een kleine hulp-app voor YMusic, via deze link om mappen te kiezen en probeer het daarna opnieuw.</string>
-    <string name="folder_picker_companion_update">YMusic Files moet worden bijgewerkt om met deze versie van YMusic te werken. Download en installeer de nieuwste versie via deze link en probeer het daarna opnieuw.</string>
+    <string name="folder_picker_companion_message">Dit apparaat heeft geen mapkiezer. Download en installeer GaanaPlay Files, een kleine hulp-app voor GaanaPlay, via deze link om mappen te kiezen en probeer het daarna opnieuw.</string>
+    <string name="folder_picker_companion_update">GaanaPlay Files moet worden bijgewerkt om met deze versie van GaanaPlay te werken. Download en installeer de nieuwste versie via deze link en probeer het daarna opnieuw.</string>
     <string name="folder_picker_companion_open">Link openen</string>
     <string name="folder_picker_missing">Dit apparaat heeft geen mapkiezer, dus er kan geen map worden gekozen.</string>
     <string name="error_supervised_account">Dit Google-account staat onder toezicht, dus YouTube kan hier niet worden gebruikt. Log uit of schakel over naar een ander account.</string>
@@ -598,7 +598,7 @@
     <string name="video_details_delete_message">Je reactie en alle antwoorden erop definitief verwijderen?</string>
     <string name="video_details_deleted">Reactie verwijderd</string>
     <string name="cookie_protect_title">Inloggegevens beveiligen met een wachtwoord?</string>
-    <string name="cookie_protect_body">Je inloggegevens zijn op deze computer opgeslagen, waar andere apps die je gebruikt ze kunnen lezen. Stel een wachtwoord in om ze te vergrendelen; YMusic vraagt er bij elke start om.</string>
+    <string name="cookie_protect_body">Je inloggegevens zijn op deze computer opgeslagen, waar andere apps die je gebruikt ze kunnen lezen. Stel een wachtwoord in om ze te vergrendelen; GaanaPlay vraagt er bij elke start om.</string>
     <string name="cookie_password">Wachtwoord</string>
     <string name="cookie_protect_confirm">Wachtwoord bevestigen</string>
     <string name="cookie_protect_mismatch">De wachtwoorden komen niet overeen.</string>
@@ -614,7 +614,7 @@
     <string name="cookie_unlock_sign_out">Uitloggen</string>
     <string name="cookie_unlock_sign_out_hint">Verwijdert deze opgeslagen inloggegevens.</string>
     <string name="cookie_unlock_sign_out_title">Uitloggen?</string>
-    <string name="cookie_unlock_sign_out_body">Hiermee worden de opgeslagen inloggegevens van deze computer verwijderd. Scan de QR-code met de YMusic-app om opnieuw in te loggen.</string>
+    <string name="cookie_unlock_sign_out_body">Hiermee worden de opgeslagen inloggegevens van deze computer verwijderd. Scan de QR-code met de GaanaPlay-app om opnieuw in te loggen.</string>
     <string name="menu_details_comments">Details en reacties</string>
     <string name="menu_search_lyrics">Songtekst zoeken</string>
     <string name="menu_speed_pitch">Snelheid en toonhoogte</string>
@@ -626,7 +626,7 @@
     <string name="cd_move_to_top">Naar boven verplaatsen</string>
     <string name="dialog_undo">Ongedaan maken</string>
     <string name="dialog_save">Opslaan</string>
-    <string name="upgraded_message">YMusic is bijgewerkt naar %1$s</string>
+    <string name="upgraded_message">GaanaPlay is bijgewerkt naar %1$s</string>
     <string name="upgraded_view_changelog">Wijzigingen bekijken</string>
     <string name="menu_go_to_artist">Ga naar artiest</string>
     <string name="menu_go_to_album">Ga naar album</string>
@@ -665,9 +665,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows heeft een deel van YMusic geblokkeerd.</string>
+    <string name="native_blocked">Windows heeft een deel van GaanaPlay geblokkeerd.</string>
     <string name="media_engine_unavailable">Muziek en video's kunnen hier niet worden afgespeeld, maar je kunt nog wel bladeren en zoeken.</string>
-    <string name="native_blocked_help">Vraag op een werk- of school-pc je beheerder om YMusic toe te staan. Controleer op je eigen pc Smart App Control in Windows-beveiliging.</string>
+    <string name="native_blocked_help">Vraag op een werk- of school-pc je beheerder om GaanaPlay toe te staan. Controleer op je eigen pc Smart App Control in Windows-beveiliging.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Vernieuwen</string>
     <string name="a11y_loading">Laden</string>
@@ -695,7 +695,7 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Wat tot nu toe is gedownload, wordt verwijderd.</string>
     <string name="downloads_cancel_selected_keep">Behouden</string>
-    <string name="data_dir_unusable">YMusic kan zijn gegevensmap, %1$s, niet openen. Zorg dat het een map is waarin je kunt schrijven en open YMusic daarna opnieuw. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay kan zijn gegevensmap, %1$s, niet openen. Zorg dat het een map is waarin je kunt schrijven en open GaanaPlay daarna opnieuw. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
     <string name="ymusic_account_title">ymusic-account</string>
     <string name="ymusic_account_row_signed_out">Log in om te stemmen in ymix</string>
@@ -933,7 +933,7 @@
     <string name="ymix_premium">Premium</string>
     <string name="ymix_premium_pitch">Krijg %1$s met tickets of een koffie en doe mee in de chat.</string>
     <string name="ymix_chat_join_title">Doe mee in de chat</string>
-    <string name="ymix_chat_join_body">Tickets of een koffie ontgrendelen de chat en helpen YMusic draaiende te houden.</string>
+    <string name="ymix_chat_join_body">Tickets of een koffie ontgrendelen de chat en helpen GaanaPlay draaiende te houden.</string>
     <string name="ymix_badge_gold_donor">Gouden donateur</string>
     <string name="ymix_badge_platinum_donor">Platina donateur</string>
     <string name="ymix_badge_diamond_donor">Diamanten donateur</string>
@@ -946,7 +946,7 @@
         <item quantity="one">%1$d koffie per maand</item>
         <item quantity="other">%1$d koffies per maand</item>
     </plurals>
-    <string name="ymix_buy_on_android">Koop dit in de YMusic-app voor Android</string>
+    <string name="ymix_buy_on_android">Koop dit in de GaanaPlay-app voor Android</string>
     <string name="ymix_store_move_coffee_body">Google Play op deze telefoon heeft een maandelijkse koffie die bij een ander ymusic-account hoort.</string>
     <string name="ymix_store_move_coffee">Verplaats naar dit account</string>
     <plurals name="ymix_coffee_thanks_monthly">
@@ -987,7 +987,7 @@
     </plurals>
     <string name="ymix_shop_buy">Kopen</string>
     <string name="section_coffee">Trakteer me op een koffie</string>
-    <string name="ymix_coffee_title">Vind je YMusic leuk?</string>
+    <string name="ymix_coffee_title">Vind je GaanaPlay leuk?</string>
     <string name="ymix_coffee_one_time">Eenmalig</string>
     <string name="ymix_coffee_monthly">Maandelijks</string>
     <plurals name="ymix_coffee_tickets">
@@ -1014,23 +1014,23 @@
     <string name="ymix_thanks_badge">Je hebt de badge %1$s gekregen</string>
     <string name="ymix_thanks_badge_first">Hij staat in de chat naast je naam.</string>
     <string name="ymix_thanks_badge_next">Hij vervangt je badge %1$s naast je naam.</string>
-    <string name="ymix_thanks_tickets_body">Jouw steun houdt YMusic draaiende. Veel plezier met je tickets in ymix.</string>
-    <string name="ymix_shop_support_title">Steun YMusic</string>
-    <string name="ymix_shop_intro">Elke aankoop steunt de ontwikkeling van YMusic. Veel plezier met je tickets in ymix.</string>
-    <string name="ymix_shop_small_print">Aankoop via Google Play. Aankopen steunen de ontwikkeling van YMusic, en tickets verlopen nooit.</string>
-    <string name="ymix_coffee_support_body">Een koffie steunt de ontwikkeling van YMusic. Je krijgt er ook ymix-tickets bij om plezier mee te hebben.</string>
+    <string name="ymix_thanks_tickets_body">Jouw steun houdt GaanaPlay draaiende. Veel plezier met je tickets in ymix.</string>
+    <string name="ymix_shop_support_title">Steun GaanaPlay</string>
+    <string name="ymix_shop_intro">Elke aankoop steunt de ontwikkeling van GaanaPlay. Veel plezier met je tickets in ymix.</string>
+    <string name="ymix_shop_small_print">Aankoop via Google Play. Aankopen steunen de ontwikkeling van GaanaPlay, en tickets verlopen nooit.</string>
+    <string name="ymix_coffee_support_body">Een koffie steunt de ontwikkeling van GaanaPlay. Je krijgt er ook ymix-tickets bij om plezier mee te hebben.</string>
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">Je %1$d koffie steunt de ontwikkeling van YMusic. Veel plezier met je tickets in ymix.</item>
-        <item quantity="other">Je %1$d koffies steunen de ontwikkeling van YMusic. Veel plezier met je tickets in ymix.</item>
+        <item quantity="one">Je %1$d koffie steunt de ontwikkeling van GaanaPlay. Veel plezier met je tickets in ymix.</item>
+        <item quantity="other">Je %1$d koffies steunen de ontwikkeling van GaanaPlay. Veel plezier met je tickets in ymix.</item>
     </plurals>
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Bedankt voor je steun aan YMusic! %1$d ticket toegevoegd.</item>
-        <item quantity="other">Bedankt voor je steun aan YMusic! %1$d tickets toegevoegd.</item>
+        <item quantity="one">Bedankt voor je steun aan GaanaPlay! %1$d ticket toegevoegd.</item>
+        <item quantity="other">Bedankt voor je steun aan GaanaPlay! %1$d tickets toegevoegd.</item>
     </plurals>
-    <string name="ymix_no_ticket_support">Met tickets steun je de ontwikkeling van YMusic. Veel plezier ermee in ymix.</string>
+    <string name="ymix_no_ticket_support">Met tickets steun je de ontwikkeling van GaanaPlay. Veel plezier ermee in ymix.</string>
     <string name="ymix_store_purchase_blocked">Aankopen zijn gepauzeerd voor dit account.</string>
     <string name="ymix_error_refund_blocked">Stemmen is gepauzeerd voor dit account na een terugbetaalde aankoop.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Premium claimen</string>
     <string name="ymix_claim_body">Bedankt dat je Support Development hebt gekocht! Je account krijgt Premium en ymix-tickets. Je kunt dit één keer claimen, voor één account.</string>
     <string name="ymix_claim_update_body">Bedankt dat je Support Development hebt gekocht! Werk hem bij op Google Play om Premium en ymix-tickets voor je account te claimen.</string>
@@ -1038,7 +1038,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Premium is al geclaimd met dit Google-account.</string>
     <string name="ymix_claim_not_bought">Dit Google-account heeft Support Development niet gekocht.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Aankopen gaan via onze app Support Development op Google Play. Dat is een betaalde app: als je hem koopt, krijgt je account ook Premium en ymix-tickets. Heb je hem al, werk hem dan bij.</string>
     <string name="ymix_store_app_open">Google Play openen</string>

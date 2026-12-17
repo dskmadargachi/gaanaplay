@@ -40,7 +40,7 @@ val baseVersionCode = appVersionCode()
 val versionCodeOffset = 10_000
 
 // Outputs read YMusic-<versionName>-<abi>-release.apk.
-base { archivesName.set("YMusic-$appVersionName") }
+base { archivesName.set("GaanaPlay-$appVersionName") }
 
 // The ABIs every native the app needs — quickjs, mse, ffmpeg — is built for. A device on any other
 // ABI could install an APK carrying only some of them and crash at the first engine call.
@@ -54,7 +54,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "io.ymusic.android"
+        applicationId = "com.gaanaplay.app"
         minSdk = Versions.minSdk
         targetSdk = Versions.targetSdk
         versionCode = versionCodeOffset + baseVersionCode

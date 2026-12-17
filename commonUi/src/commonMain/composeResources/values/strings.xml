@@ -1,6 +1,6 @@
 <resources>
     <!-- Brand marks — identical in every language; translations omit them on purpose. -->
-    <string name="app_name">YMusic</string>
+    <string name="app_name">GaanaPlay</string>
     <string name="badge_premium">PREMIUM</string>
 
     <!-- Drawer sections -->
@@ -297,7 +297,7 @@
     <string name="playback_unavailable">This video is unavailable</string>
     <string name="playback_retry_later">This video can’t be played right now. Try again later</string>
     <string name="playback_file_missing">This file is no longer on your device</string>
-    <string name="playback_folder_access_lost">YMusic lost access to this folder. Add it again to play this file</string>
+    <string name="playback_folder_access_lost">GaanaPlay lost access to this folder. Add it again to play this file</string>
     <string name="playback_add_folder_again">Add folder</string>
     <string name="playback_video_unsupported">Your device can't play this video format. Pick another quality.</string>
     <string name="playback_botguard_failed">Botguard bypass failure</string>
@@ -326,7 +326,7 @@
     <string name="settings_versions_app">App v%1$s/%2$s</string>
     <string name="settings_versions_engine">EngineJs %1$s</string>
     <string name="settings_versions_player">PlayerJs %1$s</string>
-    <string name="settings_licenses_intro">YMusic is open source under the GNU GPL v3.0. It includes these components:</string>
+    <string name="settings_licenses_intro">GaanaPlay is open source under the GNU GPL v3.0. It includes these components:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Tell us what went wrong or what you’d like to see, on GitHub or by email. Include your anonymous info below so we can find your logs and reply.</string>
@@ -342,10 +342,10 @@
     <string name="feedback_github_hint">Public. Best for bugs and ideas — others can follow and add to it.</string>
     <string name="feedback_email_title">Email %1$s</string>
     <string name="feedback_email_hint">Private. Best for account or personal questions.</string>
-    <string name="feedback_email_subject">YMusic feedback</string>
+    <string name="feedback_email_subject">GaanaPlay feedback</string>
     <string name="feedback_prefilled_note">Both open with the info already filled in. If it’s missing, paste it — we can’t help without it.</string>
     <string name="feedback_reports_off_title">Anonymous reports are off</string>
-    <string name="feedback_reports_off_message">To look into your problem we need this app’s logs. Tap Continue and YMusic turns anonymous reports back on and sends the logs.</string>
+    <string name="feedback_reports_off_message">To look into your problem we need this app’s logs. Tap Continue and GaanaPlay turns anonymous reports back on and sends the logs.</string>
     <string name="feedback_reports_off_note">No name, email or account is sent. You can turn reports off again in Settings.</string>
     <string name="feedback_continue">Continue</string>
     <string name="feedback_sentry_link">or via Sentry</string>
@@ -398,7 +398,7 @@
     <string name="cd_drag_to_reorder">Drag to reorder</string>
     <string name="cd_send">Send</string>
     <string name="cd_vote">Vote</string>
-    <string name="cd_open_app">Open YMusic</string>
+    <string name="cd_open_app">Open GaanaPlay</string>
     <string name="cd_stop_dismiss">Stop and dismiss</string>
     <string name="mini_player_nothing_playing">Nothing playing</string>
     <string name="folder_picker_title">Choose a music folder</string>
@@ -410,7 +410,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Sign in with YouTube</string>
-    <string name="signin_preface_subtitle">and get all YouTube features inside YMusic</string>
+    <string name="signin_preface_subtitle">and get all YouTube features inside GaanaPlay</string>
     <string name="signin_enables">Signing in enables:</string>
     <string name="signin_feature_home">Personalized YouTube home feed</string>
     <string name="signin_feature_subscriptions">Subscriptions feed</string>
@@ -423,8 +423,8 @@
     <string name="signin_screen_title">Sign in</string>
     <string name="signin_loading">Loading sign-in…</string>
     <string name="signin_unavailable">Sign-in isn’t available on this device yet</string>
-    <string name="signin_qr_title">Scan with the YMusic app</string>
-    <string name="signin_qr_hint">On your phone, open YMusic → Settings → Link devices → Open camera, then scan this code.</string>
+    <string name="signin_qr_title">Scan with the GaanaPlay app</string>
+    <string name="signin_qr_hint">On your phone, open GaanaPlay → Settings → Link devices → Open camera, then scan this code.</string>
     <string name="signin_qr_waiting">Waiting for the phone…</string>
     <string name="signin_qr_sas_hint">Your phone will show this same code. Send only if they match.</string>
     <string name="signin_or_paste">Or paste cookies from a browser</string>
@@ -451,11 +451,11 @@
     <string name="signin_paste_no_cookie_title">That request has no cookies</string>
     <string name="signin_paste_no_cookie_body">Copy as cURL from another request, preferably Fetch/XHR, for example:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Got it</string>
-    <string name="cd_device_link_qr">QR code to scan with the YMusic app</string>
+    <string name="cd_device_link_qr">QR code to scan with the GaanaPlay app</string>
     <string name="settings_link_devices">Link devices</string>
     <string name="settings_link_devices_hint">Sign in on a computer by scanning its QR code</string>
     <string name="device_link_title">Link devices</string>
-    <string name="device_link_intro">Scan the QR code shown in YMusic on your computer. This phone must already be signed in.</string>
+    <string name="device_link_intro">Scan the QR code shown in GaanaPlay on your computer. This phone must already be signed in.</string>
     <string name="device_link_open_camera">Open camera</string>
     <string name="device_link_scan_hint">Point the camera at the computer’s QR code</string>
     <string name="device_link_sas_hint">This code must match the computer. If it doesn’t, tap Cancel.</string>
@@ -531,8 +531,8 @@
     <string name="update_version">Version %1$s</string>
     <string name="update_download">Download</string>
     <string name="update_install_now">Install now</string>
-    <string name="update_install_permission">Android needs your permission before YMusic can install updates. Allow it, or download the new version in your browser instead.</string>
-    <string name="update_install_permission_allow">Android needs your permission before YMusic can install updates.</string>
+    <string name="update_install_permission">Android needs your permission before GaanaPlay can install updates. Allow it, or download the new version in your browser instead.</string>
+    <string name="update_install_permission_allow">Android needs your permission before GaanaPlay can install updates.</string>
     <string name="update_allow_install">Allow</string>
     <string name="update_download_in_browser">Download in browser</string>
     <string name="update_ask_later">Ask later</string>
@@ -544,7 +544,7 @@
     <!-- Why this desktop copy cannot update itself; each fills update_manual_hint's %1$s. -->
     <string name="update_blocked_not_installed">the app is not running from an installed copy</string>
     <string name="update_blocked_mac_swap">this macOS cannot swap the app in place</string>
-    <string name="update_blocked_folder_read_only">the folder holding YMusic is not writable</string>
+    <string name="update_blocked_folder_read_only">the folder holding GaanaPlay is not writable</string>
     <string name="update_blocked_not_deb">this copy was not installed from the .deb package</string>
     <string name="update_blocked_no_pkexec">pkexec or apt-get is missing</string>
     <string name="update_failed">Update failed: %1$s</string>
@@ -654,8 +654,8 @@
     <string name="folder_picker_use_folder">Use this folder</string>
     <string name="folder_picker_empty">No folders here</string>
     <string name="folder_picker_storage_denied">Allow access to your music files in settings to choose a folder.</string>
-    <string name="folder_picker_companion_message">This device has no folder picker. To choose folders, download and install YMusic Files, a small helper for YMusic, from this link, then try again.</string>
-    <string name="folder_picker_companion_update">YMusic Files needs an update to work with this version of YMusic. Download and install the latest version from this link, then try again.</string>
+    <string name="folder_picker_companion_message">This device has no folder picker. To choose folders, download and install GaanaPlay Files, a small helper for GaanaPlay, from this link, then try again.</string>
+    <string name="folder_picker_companion_update">GaanaPlay Files needs an update to work with this version of GaanaPlay. Download and install the latest version from this link, then try again.</string>
     <string name="folder_picker_companion_open">Open link</string>
     <string name="folder_picker_missing">This device doesn't have a folder picker, so a folder can't be chosen.</string>
     <string name="error_supervised_account">This Google account is supervised, so YouTube can't be used here. Sign out or switch to another account.</string>
@@ -706,7 +706,7 @@
     <string name="video_details_delete_message">Delete your comment and all of its replies permanently?</string>
     <string name="video_details_deleted">Comment deleted</string>
     <string name="cookie_protect_title">Protect your sign-in with a password?</string>
-    <string name="cookie_protect_body">Your sign-in is saved on this computer, where other apps you run can read it. Set a password to lock it; YMusic asks for it at each start.</string>
+    <string name="cookie_protect_body">Your sign-in is saved on this computer, where other apps you run can read it. Set a password to lock it; GaanaPlay asks for it at each start.</string>
     <string name="cookie_password">Password</string>
     <string name="cookie_protect_confirm">Confirm password</string>
     <string name="cookie_protect_mismatch">The passwords don’t match.</string>
@@ -722,8 +722,8 @@
     <string name="cookie_unlock_sign_out">Sign out</string>
     <string name="cookie_unlock_sign_out_hint">Removes this saved sign-in.</string>
     <string name="cookie_unlock_sign_out_title">Sign out?</string>
-    <string name="cookie_unlock_sign_out_body">This removes the saved sign-in from this computer. To sign in again, scan the QR code with the YMusic app.</string>
-    <string name="link_unsupported">YMusic can't open this link</string>
+    <string name="cookie_unlock_sign_out_body">This removes the saved sign-in from this computer. To sign in again, scan the QR code with the GaanaPlay app.</string>
+    <string name="link_unsupported">GaanaPlay can't open this link</string>
     <string name="link_open_failed">Can't open: %1$s</string>
     <string name="link_queued_next">Will play next</string>
     <string name="link_queued_last">Added to the end of the queue</string>
@@ -765,8 +765,8 @@
         <item quantity="other">Restored %1$d playlists</item>
     </plurals>
     <string name="playlist_restore_failed_title">Can’t restore</string>
-    <string name="error_playlist_backup_invalid">This file isn’t a YMusic playlist backup.</string>
-    <string name="error_playlist_backup_newer">This backup was made by a newer version of YMusic. Update the app to restore it.</string>
+    <string name="error_playlist_backup_invalid">This file isn’t a GaanaPlay playlist backup.</string>
+    <string name="error_playlist_backup_newer">This backup was made by a newer version of GaanaPlay. Update the app to restore it.</string>
     <plurals name="n_playlists">
         <item quantity="one">%1$d playlist</item>
         <item quantity="other">%1$d playlists</item>
@@ -781,7 +781,7 @@
     <string name="cd_move_to_top">Move to top</string>
     <string name="dialog_undo">Undo</string>
     <string name="dialog_save">Save</string>
-    <string name="upgraded_message">YMusic updated to %1$s</string>
+    <string name="upgraded_message">GaanaPlay updated to %1$s</string>
     <string name="upgraded_view_changelog">View changelog</string>
     <string name="menu_go_to_artist">Go to artist</string>
     <string name="menu_go_to_album">Go to album</string>
@@ -820,9 +820,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows blocked part of YMusic from running.</string>
+    <string name="native_blocked">Windows blocked part of GaanaPlay from running.</string>
     <string name="media_engine_unavailable">Music and videos can't play here, but you can still browse and search.</string>
-    <string name="native_blocked_help">On a work or school PC, ask your administrator to allow YMusic. On your own PC, check Smart App Control in Windows Security.</string>
+    <string name="native_blocked_help">On a work or school PC, ask your administrator to allow GaanaPlay. On your own PC, check Smart App Control in Windows Security.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Refreshing</string>
     <!-- A focused spinner while a page of items loads -->
@@ -851,9 +851,9 @@
     </plurals>
     <string name="downloads_cancel_selected_message">What was downloaded so far is deleted.</string>
     <string name="downloads_cancel_selected_keep">Keep</string>
-    <string name="data_dir_unusable">YMusic can't open its data folder, %1$s. Make sure it's a folder you can write to, then open YMusic again. (%2$s)</string>
+    <string name="data_dir_unusable">GaanaPlay can't open its data folder, %1$s. Make sure it's a folder you can write to, then open GaanaPlay again. (%2$s)</string>
     <string name="settings_section_ymix">ymix</string>
-    <string name="ymusic_account_title">ymusic account</string>
+    <string name="ymusic_account_title">GaanaPlay account</string>
     <string name="ymusic_account_row_signed_out">Sign in to vote in ymix</string>
     <string name="ymusic_account_row_signed_in">Signed in as %1$s</string>
     <!-- The ymusic account's nickname: the public name everyone sees in ymix (chat, thank-you, blocked list). The username stays private. -->
@@ -1101,7 +1101,7 @@
     <string name="ymix_premium_pitch">Get %1$s with any tickets or a coffee, and join the chat.</string>
     <!-- Under the chat for an account that can't write (not Premium). -->
     <string name="ymix_chat_join_title">Join the chat</string>
-    <string name="ymix_chat_join_body">Any tickets or a coffee unlock chat, and help keep YMusic running.</string>
+    <string name="ymix_chat_join_body">Any tickets or a coffee unlock chat, and help keep GaanaPlay running.</string>
     <!-- Donor badges' full names: the account page and the thank-you. -->
     <string name="ymix_badge_gold_donor">Gold donor</string>
     <string name="ymix_badge_platinum_donor">Platinum donor</string>
@@ -1118,7 +1118,7 @@
         <item quantity="other">%1$d coffees a month</item>
     </plurals>
     <!-- On desktop, in place of the ticket shop and Buy me a coffee: purchases are made only in the Android app. -->
-    <string name="ymix_buy_on_android">Please buy it on the YMusic Android app</string>
+    <string name="ymix_buy_on_android">Please buy it on the GaanaPlay Android app</string>
     <string name="ymix_store_move_coffee_body">Google Play on this phone has a monthly coffee that belongs to another ymusic account.</string>
     <string name="ymix_store_move_coffee">Move it to this account</string>
     <!-- Account page, under the donor badge, while this phone's monthly coffee belongs to the signed-in account: %1$d = its coffees a month. -->
@@ -1175,7 +1175,7 @@
     <string name="ymix_shop_buy">Buy</string>
     <!-- Drawer item and page title: the donation page, where a coffee (a fixed amount) supports the app and gives ymix tickets back. -->
     <string name="section_coffee">Buy me a coffee</string>
-    <string name="ymix_coffee_title">Enjoying YMusic?</string>
+    <string name="ymix_coffee_title">Enjoying GaanaPlay?</string>
     <!-- Buy me a coffee: the tab of one-time coffees (vs. Monthly). -->
     <string name="ymix_coffee_one_time">One-time</string>
     <!-- Buy me a coffee: the tab of monthly coffees, a subscription renewing each month. -->
@@ -1214,32 +1214,32 @@
     <!-- %1$s = the earlier badge's short name, e.g. "Gold". -->
     <string name="ymix_thanks_badge_next">It takes your %1$s badge's place beside your name.</string>
     <!-- Thank-you after buying a ticket bundle. -->
-    <string name="ymix_thanks_tickets_body">Your support keeps YMusic going. Have fun with your tickets in ymix.</string>
-    <!-- Title of the ticket shop: buying ymix tickets supports YMusic's development, and the tickets are to have fun with in ymix. -->
-    <string name="ymix_shop_support_title">Support YMusic</string>
+    <string name="ymix_thanks_tickets_body">Your support keeps GaanaPlay going. Have fun with your tickets in ymix.</string>
+    <!-- Title of the ticket shop: buying ymix tickets supports GaanaPlay's development, and the tickets are to have fun with in ymix. -->
+    <string name="ymix_shop_support_title">Support GaanaPlay</string>
     <!-- At the top of the ticket shop. -->
-    <string name="ymix_shop_intro">Every purchase supports YMusic's development. Have fun with your tickets in ymix.</string>
+    <string name="ymix_shop_intro">Every purchase supports GaanaPlay's development. Have fun with your tickets in ymix.</string>
     <!-- Small print at the bottom of the ticket shop and Buy me a coffee. -->
-    <string name="ymix_shop_small_print">Made through Google Play. Purchases support YMusic's development, and tickets never expire.</string>
+    <string name="ymix_shop_small_print">Made through Google Play. Purchases support GaanaPlay's development, and tickets never expire.</string>
     <!-- Under the title of Buy me a coffee (the donation page). -->
-    <string name="ymix_coffee_support_body">A coffee supports YMusic's development. You also get ymix tickets to have fun with.</string>
+    <string name="ymix_coffee_support_body">A coffee supports GaanaPlay's development. You also get ymix tickets to have fun with.</string>
     <!-- The thank-you after buying coffees; %1$d = how many coffees. -->
     <plurals name="ymix_thanks_support_body">
-        <item quantity="one">Your %1$d coffee supports YMusic's development. Have fun with your tickets in ymix.</item>
-        <item quantity="other">Your %1$d coffees support YMusic's development. Have fun with your tickets in ymix.</item>
+        <item quantity="one">Your %1$d coffee supports GaanaPlay's development. Have fun with your tickets in ymix.</item>
+        <item quantity="other">Your %1$d coffees support GaanaPlay's development. Have fun with your tickets in ymix.</item>
     </plurals>
     <!-- After a ticket purchase went through; %1$d = the tickets added. -->
     <plurals name="ymix_store_thanks_added">
-        <item quantity="one">Thank you for supporting YMusic! %1$d ticket added.</item>
-        <item quantity="other">Thank you for supporting YMusic! %1$d tickets added.</item>
+        <item quantity="one">Thank you for supporting GaanaPlay! %1$d ticket added.</item>
+        <item quantity="other">Thank you for supporting GaanaPlay! %1$d tickets added.</item>
     </plurals>
     <!-- In the out-of-tickets dialog, next to its Get tickets button. -->
-    <string name="ymix_no_ticket_support">Getting tickets supports YMusic's development. Have fun with them in ymix.</string>
+    <string name="ymix_no_ticket_support">Getting tickets supports GaanaPlay's development. Have fun with them in ymix.</string>
     <!-- In the ticket shop and Buy me a coffee, in place of the Buy buttons, for an account whose purchases are paused (shown only to that account). Neutral, not accusing. -->
     <string name="ymix_store_purchase_blocked">Purchases are paused for this account.</string>
     <!-- A vote refused because a refunded purchase left the account owing tickets. Neutral, not accusing. -->
     <string name="ymix_error_refund_blocked">Voting is paused for this account after a refunded purchase.</string>
-    <!-- Title and button of the prompt to bind the Premium of YMusic's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
+    <!-- Title and button of the prompt to bind the Premium of GaanaPlay's paid Google Play app, named Support Development (never translated), to the signed-in account. -->
     <string name="ymix_claim_title">Claim Premium</string>
     <string name="ymix_claim_body">Thank you for buying Support Development! Your account gets Premium and ymix tickets. You can claim it once, for one account.</string>
     <string name="ymix_claim_update_body">Thank you for buying Support Development! Update it on Google Play to claim Premium and ymix tickets for your account.</string>
@@ -1247,7 +1247,7 @@
     <!-- The claim was refused: the Premium is on another account. -->
     <string name="ymix_claim_taken">Premium was already claimed with this Google account.</string>
     <string name="ymix_claim_not_bought">This Google account hasn't bought Support Development.</string>
-    <!-- Asked before a purchase: they are made in YMusic's paid Google Play app, named Support Development (never translated). -->
+    <!-- Asked before a purchase: they are made in GaanaPlay's paid Google Play app, named Support Development (never translated). -->
     <string name="ymix_store_app_title">Support Development</string>
     <string name="ymix_store_app_body">Purchases go through our Support Development app on Google Play. It's a paid app: buying it also gives your account Premium and ymix tickets. If you already have it, update it.</string>
     <string name="ymix_store_app_open">Open Google Play</string>

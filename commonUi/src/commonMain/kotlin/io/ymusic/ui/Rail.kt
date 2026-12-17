@@ -361,7 +361,7 @@ private fun RailHeader(rail: RailContent, onToggle: () -> Unit) {
                     stringResource(Res.string.app_name),
                     style = TextStyle(fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, color = DesignColors.InkStrong),
                 )
-                if (rail.premium) PremiumBadge()
+                
             }
             rail.appVersion?.let {
                 Text(
