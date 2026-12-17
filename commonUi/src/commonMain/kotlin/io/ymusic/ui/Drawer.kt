@@ -131,7 +131,7 @@ fun AppDrawer(
                     }
             }
             Text(
-                "GaanaPlay \u2022 by Rajesh Das",
+                "GaanaPlay \u2022 by rajeshshop.in",
                 style = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.Medium, color = DesignColors.InkFaint),
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp),
             )
