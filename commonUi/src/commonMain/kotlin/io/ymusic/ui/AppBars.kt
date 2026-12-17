@@ -5,12 +5,18 @@ import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -415,6 +421,28 @@ internal fun RowScope.AppBarTitle(text: String, fill: Boolean = true, reserveWid
     }
 }
 
+
+/** Animated blur glow behind the Home header (artwork-colour haze, slowly drifting). */
+@Composable
+internal fun HomeBlurGlow(modifier: Modifier = Modifier) {
+    val t by rememberInfiniteTransition().animateFloat(
+        initialValue = 0f, targetValue = 1f,
+        animationSpec = infiniteRepeatable(tween(9000, easing = FastOutSlowInEasing), repeatMode = RepeatMode.Reverse),
+    )
+    Canvas(modifier) {
+        val w = size.width; val h = size.height * 3.2f
+        drawRect(brush = Brush.radialGradient(
+            colors = listOf(Color(0xFF7A1020).copy(alpha = 0.55f), Color.Transparent),
+            center = Offset(w * (0.18f + 0.14f * t), -h * 0.25f), radius = w * 0.75f))
+        drawRect(brush = Brush.radialGradient(
+            colors = listOf(Color(0xFF0E3A4A).copy(alpha = 0.50f), Color.Transparent),
+            center = Offset(w * (0.85f - 0.16f * t), -h * 0.15f), radius = w * 0.70f))
+        drawRect(brush = Brush.radialGradient(
+            colors = listOf(Color(0xFF3A1450).copy(alpha = 0.40f), Color.Transparent),
+            center = Offset(w * (0.52f + 0.10f * (1f - t)), h * 0.10f), radius = w * 0.65f))
+    }
+}
+
 /** The home shell's app bar (design/final/home.html): menu · title · [inline tabs on landscape] ·
  *  search. Bare (no elevation wrap) — the shell's ElevatedBarColumn carries it plus the tab row. */
 @Composable
@@ -428,6 +456,8 @@ internal fun DesignAppBar(
     onHistory: (() -> Unit)? = null,
     onProfile: (() -> Unit)? = null,
 ) {
+  Box {
+    if (brand) HomeBlurGlow(Modifier.matchParentSize())
     AppBarRow {
         if (brand) {
             Spacer(Modifier.width(DesignSpacing.Space8))
@@ -464,8 +494,8 @@ internal fun DesignAppBar(
             Spacer(Modifier.width(8.dp))
         }
     }
+  }
 }
-
 /** The search input bar: back · pill field (`.sfield`: 40dp gray pill, 15sp text, clear ✕ while
  *  non-empty, else the [onVoice] mic). [voiceFirst] (TV) moves the mic before the pill, focuses it
  *  instead of the field, and shows [voiceHint] under the row. [autoFocus] off for showcase hosting

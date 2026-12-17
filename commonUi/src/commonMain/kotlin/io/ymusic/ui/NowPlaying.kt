@@ -76,6 +76,8 @@ import androidx.compose.material.icons.outlined.GraphicEq
 import androidx.compose.material.icons.outlined.Image
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.Lyrics
+import androidx.compose.material.icons.outlined.ThumbDown
+import androidx.compose.material.icons.outlined.ThumbUp
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.Speed
@@ -752,7 +754,7 @@ private fun PortraitNowPlaying(
         // Black: HW overlay letterbox is transparent, so this fill is the bars.
         Box(
             Modifier.fillMaxWidth()
-                .then(if (videoHeight != null) Modifier.height(videoHeight) else Modifier.aspectRatio(16f / 9f))
+                .then(if (videoHeight != null) Modifier.height(videoHeight) else Modifier.aspectRatio(1.02f))
                 .then(if (desktopLayoutHole) Modifier else Modifier.background(Color.Black)),
         ) {
             PlayerSurfaceHole(
@@ -807,14 +809,13 @@ private fun PortraitNowPlaying(
                     Column(Modifier.fillMaxWidth()) {
                         Column(
                             Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 4.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally,
+                            horizontalAlignment = Alignment.Start,
                         ) {
                             Text(
                                 current?.displayTitle.orEmpty(),
-                                style = TextStyle(fontSize = 18.sp, fontWeight = FontWeight.Bold, color = DesignColors.InkStrong),
+                                style = TextStyle(fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DesignColors.InkStrong),
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
-                                textAlign = TextAlign.Center,
                             )
                             ArtistLine(
                                 current,
@@ -823,8 +824,19 @@ private fun PortraitNowPlaying(
                                 Modifier.padding(top = 5.dp),
                             )
                         }
+                        Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 4.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(DesignColors.SurfaceElevated).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                                Icon(Icons.Outlined.ThumbUp, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                                Icon(Icons.Outlined.ThumbDown, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                            }
+                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(DesignColors.SurfaceElevated).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                Icon(Icons.Outlined.Lyrics, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                                Text("Lyrics", style = TextStyle(fontSize = 15.sp, color = DesignColors.Ink))
+                            }
+                        }
                         SeekBar(player, progress)
                         TransportRow(coordinator, status.showsPause())
+                        Text(current?.displayTitle?.let { "$it mix" }.orEmpty(), style = TextStyle(fontSize = 15.sp, color = DesignColors.InkSecondary), modifier = Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 10.dp), textAlign = TextAlign.Center, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
                 stickyHeader(key = QUEUE_HEADER_KEY) {

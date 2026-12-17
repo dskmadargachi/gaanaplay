@@ -152,46 +152,25 @@ internal fun AudioOnlyArtWave(
         }
     }
     BoxWithConstraints(modifier.clipToBounds()) {
-        val side = minOf(maxHeight * 0.86f, maxWidth * 0.32f)
-        // The square, floored at the system artwork size; the blurred backdrop reuses this decode.
+        val side = minOf(maxWidth - 40.dp, maxHeight - 16.dp)
         val decodeSize = with(LocalDensity.current) {
             maxOf(side.roundToPx(), NOW_PLAYING_ART_PX).let { IntSize(it, it) }
         }
         val art = rememberArtTransition(url, decodeSize)
         PrefetchNextArt(player, decodeSize)
-        Box(Modifier.matchParentSize().blur(28.dp)) {
+        // Animated blur glow: artwork colours blurred behind, slowly breathing/zooming.
+        val glow by rememberInfiniteTransition().animateFloat(
+            initialValue = 1.05f, targetValue = 1.22f,
+            animationSpec = infiniteRepeatable(tween(7000, easing = FastOutSlowInEasing), repeatMode = androidx.compose.animation.core.RepeatMode.Reverse),
+        )
+        Box(Modifier.matchParentSize().graphicsLayer { scaleX = glow; scaleY = glow }.blur(48.dp)) {
             ArtBackdrop(art)
         }
-        Box(Modifier.matchParentSize().background(Color.Black.copy(alpha = 0.36f)))
-        Row(
-            Modifier.fillMaxSize().padding(start = 12.dp, end = 14.dp, top = 10.dp, bottom = 10.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
+        Box(Modifier.matchParentSize().background(Color.Black.copy(alpha = 0.42f)))
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Box(
-                Modifier
-                    .size(side)
-                    .shadow(10.dp, RoundedCornerShape(8.dp))
-                    .clip(RoundedCornerShape(8.dp)),
-            ) {
-                ArtSquare(art)
-            }
-            Spacer(Modifier.width(14.dp))
-            Canvas(Modifier.weight(1f).fillMaxHeight()) {
-                val n = levels.size.coerceAtLeast(1)
-                val gap = size.width * 0.014f
-                val barW = ((size.width - gap * (n - 1)) / n).coerceAtLeast(1.5f)
-                val mid = size.height * 0.5f
-                val maxH = minOf(size.height * 0.92f, side.toPx() * 2f)
-                for (i in 0 until n) {
-                    val h = (levels[i].coerceIn(0f, 1f) * maxH).coerceAtLeast(2f)
-                    drawRoundRect(
-                        color = Color.White.copy(alpha = 0.92f),
-                        topLeft = Offset(i * (barW + gap), mid - h * 0.5f),
-                        size = Size(barW, h),
-                        cornerRadius = CornerRadius(barW * 0.45f, barW * 0.45f),
-                    )
-                }
-            }
+                Modifier.size(side).shadow(18.dp, RoundedCornerShape(14.dp)).clip(RoundedCornerShape(14.dp)),
+            ) { ArtSquare(art) }
         }
     }
 }
