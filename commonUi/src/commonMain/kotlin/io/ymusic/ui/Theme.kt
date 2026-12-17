@@ -106,12 +106,12 @@ val DarkDesignColors = DesignPalette(
     isDark = true,
     Accent = DefaultAccent,
     InkStrong = Color(0xFFFFFFFF),
-    Ink = Color(0xFFE2E2E2),
-    InkMuted = Color(0xFFC6C6C6),
-    InkSoft = Color(0xFFB2B2B2),
-    InkSecondary = Color(0xFF9A9A9A),
-    InkFaint = Color(0xFF7E7E7E),
-    IconDots = Color(0xFF8E8E8E),
+    Ink = Color(0xFFFFFFFF),
+    InkMuted = Color(0xFFF4F4F4),
+    InkSoft = Color(0xFFECECEC),
+    InkSecondary = Color(0xFFE2E2E2),
+    InkFaint = Color(0xFFD6D6D6),
+    IconDots = Color(0xFFE8E8E8),
     OnInk = Color(0xFF141414),
     OnAccent = Color.White,
     // The legacy YMusic grounds (#303030 / #343434 / #383838, from the v3 app) and their
@@ -119,30 +119,32 @@ val DarkDesignColors = DesignPalette(
     // (0xFF121212 / 0xFF171717 / 0xFF1F1F1F): placeholders/stacks/pills sit clearly above the
     // surface, outlines lift further, and dividers stay the legacy way — slightly DARKER lines
     // cut into the grey rather than light hairlines on black.
-    Placeholder = Color(0xFF454545),
-    PlaceholderDim = Color(0xFF414141),
-    PlaceholderIcon = Color(0xFF767676),
-    StackNear = Color(0xFF454545),
-    StackFar = Color(0xFF3D3D3D),
-    StackTab = Color(0xFF424242),
-    Outline = Color(0xFF5C5C5C),
-    OutlineSoft = Color(0xFF525252),
-    Divider = Color(0xFF2A2A2A),
-    DividerMini = Color(0xFF2D2D2D),
-    Surface = Color(0xFF000000),
-    SurfaceDim = Color(0xFF0F0F0F),
-    SurfaceElevated = Color(0xFF212121),
-    SettingsCard = Color(0xFF212121),
-    FieldPill = Color(0xFF272727),
+    // GaanaPlay v1.7: surfaces are translucent glass over the full-screen artwork
+    // blur — no opaque black/grey blocks anywhere (drawer, cards, sheets, search).
+    Placeholder = Color(0x2EFFFFFF),
+    PlaceholderDim = Color(0x24FFFFFF),
+    PlaceholderIcon = Color(0xFFD8D8D8),
+    StackNear = Color(0x2EFFFFFF),
+    StackFar = Color(0x1FFFFFFF),
+    StackTab = Color(0x2EFFFFFF),
+    Outline = Color(0x59FFFFFF),
+    OutlineSoft = Color(0x40FFFFFF),
+    Divider = Color(0x33FFFFFF),
+    DividerMini = Color(0x2BFFFFFF),
+    Surface = Color(0x1F000000),
+    SurfaceDim = Color(0x26000000),
+    SurfaceElevated = Color(0x38000000),
+    SettingsCard = Color(0x38000000),
+    FieldPill = Color(0x4D000000),
     BrandGreen = Color(0xFFFF0000),
 )
 
 /** Dark with every ground pure black, for OLED screens. */
 val AmoledDesignColors = DarkDesignColors.copy(
-    Surface = Color.Black,
-    SurfaceDim = Color.Black,
-    SurfaceElevated = Color.Black,
-    SettingsCard = Color.Black,
+    Surface = Color(0x1F000000),
+    SurfaceDim = Color(0x26000000),
+    SurfaceElevated = Color(0x38000000),
+    SettingsCard = Color(0x38000000),
 )
 
 /** [AppSettings.theme] value → whether the UI is dark; "" follows the system. */

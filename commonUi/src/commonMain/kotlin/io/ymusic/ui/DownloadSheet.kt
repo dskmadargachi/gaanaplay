@@ -153,7 +153,7 @@ internal fun DownloadSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
-        containerColor = DesignColors.Surface,
+        containerColor = Color.Black.copy(alpha = 0.45f),
     ) {
         Column(
             Modifier
@@ -472,7 +472,7 @@ private fun DropdownOptionRow(icon: ImageVector, title: String, value: String, c
         DropdownMenu(
             expanded = open,
             onDismissRequest = { open = false },
-            containerColor = DesignColors.Surface,
+            containerColor = Color.Black.copy(alpha = 0.45f),
         ) { ChoiceMenuItems(choices) { open = false } }
     }
 }

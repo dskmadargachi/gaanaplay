@@ -110,7 +110,7 @@ internal fun AudioOnlyCover(
     modifier: Modifier = Modifier,
 ) {
     Box(
-        modifier.clip(RectangleShape).background(DesignColors.Placeholder),
+        modifier.clip(RectangleShape),
         contentAlignment = Alignment.Center,
     ) {
         ArtImage(url, RectangleShape)
@@ -325,7 +325,7 @@ private fun BoxScope.ArtShade() {
         animationSpec = infiniteRepeatable(tween(ART_SHIMMER_MS, easing = LinearEasing)),
     )
     Box(
-        Modifier.matchParentSize().background(Color.Black).background(Color.White.copy(alpha = 0.07f)).drawWithCache {
+        Modifier.matchParentSize().background(Color.White.copy(alpha = 0.14f)).drawWithCache {
             val band = size.width * 0.6f
             val x = sweep * size.width
             val brush = Brush.linearGradient(

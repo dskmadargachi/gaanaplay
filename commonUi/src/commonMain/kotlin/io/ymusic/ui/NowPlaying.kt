@@ -327,7 +327,7 @@ fun MiniPlayer(
             MiniArtTile(coordinator, item, surface, onExpand, Modifier.height(tileH).aspectRatio(16f / 9f), coverOnly = true, liveTag = true)
             Column(
                 Modifier.weight(1f)
-                    .background(Color.Black.copy(alpha = 0.55f))
+                    .background(Color.Black.copy(alpha = 0.16f))
                     .onSizeChanged { colH = it.height },
             ) {
                 MiniProgress({ progress }, Modifier.fillMaxWidth().height(4.dp))
@@ -338,11 +338,11 @@ fun MiniPlayer(
                     Column(Modifier.weight(1f)) {
                         Text(
                             item.displayTitle,
-                            style = TextStyle(fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.Ink),
+                            style = TextStyle(fontSize = 13.5.sp, fontWeight = FontWeight.Bold, color = Color.White),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
-                        PlayerArtistLine(artistText(item, status), TextStyle(fontSize = 11.sp, color = DesignColors.InkSecondary), tag = false)
+                        PlayerArtistLine(artistText(item, status), TextStyle(fontSize = 11.5.sp, color = Color.White.copy(alpha = 0.88f)), tag = false)
                     }
                     IconButton(
                         onClick = { coordinator.player.togglePlay() },
@@ -353,7 +353,7 @@ fun MiniPlayer(
                         Icon(
                             if (status.showsPause()) Icons.Default.Pause else Icons.Default.PlayArrow,
                             null,
-                            tint = DesignColors.InkMuted,
+                            tint = Color.White,
                         )
                     }
                     val liveLocked = LocalLiveLocked.current
@@ -362,7 +362,7 @@ fun MiniPlayer(
                         enabled = !liveLocked,
                         modifier = Modifier.a11yActionLabel(stringResource(Res.string.cd_next)),
                     ) {
-                        Icon(Icons.Default.SkipNext, null, tint = DesignColors.InkMuted.lockedAlpha(liveLocked))
+                        Icon(Icons.Default.SkipNext, null, tint = Color.White.lockedAlpha(liveLocked))
                     }
                 }
             }
@@ -385,7 +385,7 @@ internal fun MiniArtTile(
 ) {
     val status by coordinator.player.status.collectAsStateWithLifecycle()
     Box(
-        modifier.then(if (desktopLayoutHole) Modifier else Modifier.background(Color.Black)),
+        modifier,
         contentAlignment = Alignment.Center,
     ) {
         val audioOnly = showsAudioOnly(coordinator.player)
@@ -824,11 +824,11 @@ private fun PortraitNowPlaying(
                             )
                         }
                         Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 4.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.Black.copy(alpha = 0.45f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.White.copy(alpha = 0.20f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                                 Icon(Icons.Default.ThumbUp, null, Modifier.size(20.dp), tint = DesignColors.Ink)
                                 Icon(Icons.Default.ThumbDown, null, Modifier.size(20.dp), tint = DesignColors.Ink)
                             }
-                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.Black.copy(alpha = 0.45f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.White.copy(alpha = 0.20f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                 Icon(Icons.Default.Lyrics, null, Modifier.size(20.dp), tint = DesignColors.Ink)
                                 Text("Lyrics", style = TextStyle(fontSize = 15.sp, color = DesignColors.Ink))
                             }
@@ -844,13 +844,12 @@ private fun PortraitNowPlaying(
                     val pinned = controlsOnVideo
                     val headerShadow by animateDpAsState(if (pinned) 4.dp else 0.dp)
                     val headerColor by animateColorAsState(
-                        if (pinned) DesignColors.SurfaceElevated else DesignColors.Surface,
+                        Color.Black.copy(alpha = if (pinned) 0.28f else 0.14f),
                     )
                     Column(
-                        Modifier.fillMaxWidth().then(
-                            if (pinned) Modifier.shadow(headerShadow).background(headerColor)
-                            else Modifier,
-                        ),
+                        Modifier.fillMaxWidth()
+                            .then(if (pinned) Modifier.shadow(headerShadow) else Modifier)
+                            .background(headerColor),
                     ) {
                         QueueHeader(coordinator, queue.currentIndex, queue.displayTotal, queue.shuffle, queue.loopMode, locateCurrent, live)
                         HorizontalDivider(color = DesignColors.Divider)
@@ -934,7 +933,7 @@ private fun LandscapeNowPlaying(
             Column(
                 Modifier.width(paneWidth).fillMaxHeight()
                     .windowInsetsPadding(WindowInsets.navigationBars)
-                    .background(Color.Black.copy(alpha = 0.35f)),
+                    .background(Color.Black.copy(alpha = 0.14f)),
             ) {
                 PlayerTopBar(coordinator, onClose)
                 if (live != null) {

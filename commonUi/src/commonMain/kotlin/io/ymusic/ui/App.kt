@@ -58,6 +58,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SwipeToDismissBox
 import androidx.compose.material3.SwipeToDismissBoxValue
 import androidx.compose.material3.Text
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.material3.rememberSwipeToDismissBoxState
 import androidx.compose.runtime.Composable
@@ -1796,7 +1797,7 @@ private fun GaanaBottomNav(
     onSearch: () -> Unit,
     onLibrary: () -> Unit,
 ) {
-    Column(Modifier.fillMaxWidth().background(Color.Black.copy(alpha = 0.55f)).navigationBarsPadding()) {
+    Column(Modifier.fillMaxWidth().background(Color.Black.copy(alpha = 0.16f)).navigationBarsPadding()) {
         HorizontalDivider(color = DesignColors.Divider)
         Row(Modifier.fillMaxWidth().height(64.dp)) {
             GaanaNavItem(Icons.Default.Home, "Home", section == AppSection.YtMusic && !libraryTab && !searchOpen, onHome, Modifier.weight(1f))
@@ -1814,7 +1815,7 @@ private fun GaanaNavItem(icon: ImageVector, label: String, selected: Boolean, on
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
     ) {
-        Icon(icon, label, Modifier.size(26.dp), tint = if (selected) Color.White else DesignColors.InkSecondary)
-        Text(label, color = if (selected) Color.White else DesignColors.InkSecondary, fontSize = 12.sp)
+        Icon(icon, label, Modifier.size(26.dp), tint = if (selected) Color.White else Color.White.copy(alpha = 0.82f))
+        Text(label, color = if (selected) Color.White else Color.White.copy(alpha = 0.82f), fontSize = 12.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium)
     }
 }

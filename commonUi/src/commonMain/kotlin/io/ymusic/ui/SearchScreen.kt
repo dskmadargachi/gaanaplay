@@ -276,7 +276,8 @@ fun SearchScreen(
                     item {
                         Row(
                             Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)
-                                .clip(RoundedCornerShape(12.dp)).background(DesignColors.SurfaceElevated)
+                                .clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.16f))
+                                .border(1.dp, Color.White.copy(alpha = 0.28f), RoundedCornerShape(12.dp))
                                 .clickable { submit("new music videos") }.padding(16.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
@@ -508,12 +509,14 @@ private fun SearchExploreCards(onPick: (String) -> Unit) {
                 rowCards.forEach { (icon, label, query) ->
                     Column(
                         Modifier.weight(1f).height(104.dp).clip(RoundedCornerShape(12.dp))
-                            .background(DesignColors.SurfaceElevated).clickable { onPick(query) }
+                            .background(Color.White.copy(alpha = 0.16f))
+                            .border(1.dp, Color.White.copy(alpha = 0.28f), RoundedCornerShape(12.dp))
+                            .clickable { onPick(query) }
                             .padding(16.dp),
                         verticalArrangement = Arrangement.SpaceBetween,
                     ) {
-                        Icon(icon, label, Modifier.size(26.dp), tint = DesignColors.Ink)
-                        Text(label, color = DesignColors.Ink, fontSize = 17.sp, fontWeight = FontWeight.Medium)
+                        Icon(icon, label, Modifier.size(26.dp), tint = Color.White)
+                        Text(label, color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
                     }
                 }
             }

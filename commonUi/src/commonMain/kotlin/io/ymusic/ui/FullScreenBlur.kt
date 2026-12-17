@@ -111,10 +111,10 @@ internal fun FullScreenArtBlur(player: Player, modifier: Modifier = Modifier) {
             Modifier.fillMaxSize().background(
                 Brush.verticalGradient(
                     listOf(
+                        Color.Black.copy(alpha = 0.10f),
                         Color.Black.copy(alpha = 0.18f),
                         Color.Black.copy(alpha = 0.30f),
-                        Color.Black.copy(alpha = 0.52f),
-                        Color.Black.copy(alpha = 0.72f),
+                        Color.Black.copy(alpha = 0.42f),
                     ),
                 ),
             ),
