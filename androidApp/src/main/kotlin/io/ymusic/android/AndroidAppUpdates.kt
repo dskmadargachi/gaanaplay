@@ -419,7 +419,7 @@ class AndroidAppUpdates(
         )
         val rel = fetch("https://api.github.com/repos/dskmadargachi/gaanaplay/releases/latest")
         val url = Regex(""""browser_download_url"\s*:\s*"([^"]+\.apk)"""").find(rel)?.groupValues?.get(1)
-            ?: "https://github.com/dskmadargachi/gaanaplay/releases/download/v1.0/gaanaplay.apk"
+            ?: "https://github.com/dskmadargachi/gaanaplay/releases/latest/download/gaanaplay.apk"
         val size = Regex(""""size"\s*:\s*(\d+)""").findAll(rel).lastOrNull()?.groupValues?.get(1)?.toLongOrNull() ?: 0L
         val sha = Regex(""""digest"\s*:\s*"sha256:([0-9a-fA-F]+)"""").find(rel)?.groupValues?.get(1)?.lowercase() ?: ""
         AppUpdate(
