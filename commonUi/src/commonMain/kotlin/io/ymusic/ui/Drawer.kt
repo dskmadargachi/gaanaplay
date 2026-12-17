@@ -130,10 +130,13 @@ fun AppDrawer(
                         }
                     }
             }
+            val creditUriHandler = LocalUriHandler.current
             Text(
                 "GaanaPlay \u2022 by rajeshshop.in",
                 style = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.Medium, color = DesignColors.InkFaint),
-                modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp),
+                modifier = Modifier.fillMaxWidth()
+                    .clickable { creditUriHandler.openUri("https://rajeshshop.in") }
+                    .padding(horizontal = 18.dp, vertical = 16.dp),
             )
         }
     }
