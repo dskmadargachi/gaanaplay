@@ -823,16 +823,51 @@ private fun PortraitNowPlaying(
                                 Modifier.padding(top = 5.dp),
                             )
                         }
-                        Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 4.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.White.copy(alpha = 0.20f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                                Icon(Icons.Default.ThumbUp, null, Modifier.size(20.dp), tint = DesignColors.Ink)
-                                Icon(Icons.Default.ThumbDown, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                        // Like and Dislike are separate buttons; Lyrics opens the lyrics
+                        // sheet; Download and the sleep-timer clock sit beside Lyrics.
+                        var liked by remember(current?.videoId, current?.displayTitle) { mutableStateOf<Boolean?>(null) }
+                        var lyricsOpen by remember { mutableStateOf(false) }
+                        Row(
+                            Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Box(
+                                Modifier.clip(CircleShape)
+                                    .background(if (liked == true) DesignColors.Accent else Color.White.copy(alpha = 0.20f))
+                                    .clickable { liked = if (liked == true) null else true }
+                                    .padding(11.dp),
+                            ) {
+                                Icon(Icons.Default.ThumbUp, "Like", Modifier.size(20.dp), tint = Color.White)
                             }
-                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.White.copy(alpha = 0.20f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                Icon(Icons.Default.Lyrics, null, Modifier.size(20.dp), tint = DesignColors.Ink)
-                                Text("Lyrics", style = TextStyle(fontSize = 15.sp, color = DesignColors.Ink))
+                            Box(
+                                Modifier.clip(CircleShape)
+                                    .background(if (liked == false) DesignColors.Accent else Color.White.copy(alpha = 0.20f))
+                                    .clickable { liked = if (liked == false) null else false }
+                                    .padding(11.dp),
+                            ) {
+                                Icon(Icons.Default.ThumbDown, "Dislike", Modifier.size(20.dp), tint = Color.White)
                             }
+                            Row(
+                                Modifier.clip(RoundedCornerShape(999.dp)).background(Color.White.copy(alpha = 0.20f))
+                                    .clickable { lyricsOpen = true }
+                                    .padding(horizontal = 16.dp, vertical = 11.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Icon(Icons.Default.Lyrics, null, Modifier.size(20.dp), tint = Color.White)
+                                Text("Lyrics", style = TextStyle(fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = Color.White))
+                            }
+                            if (LocalDownloadLauncher.current != null && coordinator.downloadable(current) != null) {
+                                Box(
+                                    Modifier.clip(CircleShape).background(Color.White.copy(alpha = 0.20f)).padding(2.dp),
+                                ) { DownloadAction(coordinator, tint = Color.White) }
+                            }
+                            Box(
+                                Modifier.clip(CircleShape).background(Color.White.copy(alpha = 0.20f)).padding(2.dp),
+                            ) { PlayerSleepTimerButton(coordinator, offTint = Color.White) }
                         }
+                        if (lyricsOpen) LyricsSheet(current) { lyricsOpen = false }
                         SeekBar(player, progress)
                         TransportRow(coordinator, status.showsPause())
                         Text(current?.displayTitle?.let { "$it mix" }.orEmpty(), style = TextStyle(fontSize = 15.sp, color = DesignColors.InkSecondary), modifier = Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 10.dp), textAlign = TextAlign.Center, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -844,7 +879,7 @@ private fun PortraitNowPlaying(
                     val pinned = controlsOnVideo
                     val headerShadow by animateDpAsState(if (pinned) 4.dp else 0.dp)
                     val headerColor by animateColorAsState(
-                        Color.Black.copy(alpha = if (pinned) 0.28f else 0.14f),
+                        Color.Black.copy(alpha = if (pinned) 0.50f else 0.22f),
                     )
                     Column(
                         Modifier.fillMaxWidth()

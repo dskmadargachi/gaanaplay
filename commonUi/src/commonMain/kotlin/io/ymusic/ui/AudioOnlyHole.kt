@@ -154,7 +154,7 @@ internal fun AudioOnlyArtWave(
         }
     }
     BoxWithConstraints(modifier.clipToBounds()) {
-        val side = minOf(maxWidth - 40.dp, maxHeight - 16.dp)
+        val side = minOf(maxWidth - 24.dp, maxHeight - 8.dp)
         val decodeSize = with(LocalDensity.current) {
             maxOf(side.roundToPx(), NOW_PLAYING_ART_PX).let { IntSize(it, it) }
         }
@@ -164,7 +164,7 @@ internal fun AudioOnlyArtWave(
         // this hole stays transparent so the blur is continuous whole-screen.
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Box(
-                Modifier.size(side).shadow(18.dp, RoundedCornerShape(14.dp)).clip(RoundedCornerShape(14.dp)),
+                Modifier.size(side).clip(RoundedCornerShape(16.dp)),
             ) { ArtSquare(art) }
         }
     }
