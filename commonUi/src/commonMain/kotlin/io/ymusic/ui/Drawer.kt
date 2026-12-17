@@ -131,8 +131,8 @@ fun AppDrawer(
                     }
             }
             Text(
-                "Created by Rajesh Das",
-                style = TextStyle(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = DesignColors.InkFaint),
+                "GaanaPlay \u2022 by Rajesh Das",
+                style = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.Medium, color = DesignColors.InkFaint),
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp),
             )
         }
