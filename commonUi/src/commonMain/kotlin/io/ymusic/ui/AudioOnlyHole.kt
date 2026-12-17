@@ -160,29 +160,8 @@ internal fun AudioOnlyArtWave(
         }
         val art = rememberArtTransition(url, decodeSize)
         PrefetchNextArt(player, decodeSize)
-        // Animated blur glow: artwork colours blurred behind, slowly breathing/zooming.
-        val glow by rememberInfiniteTransition().animateFloat(
-            initialValue = 1.05f, targetValue = 1.22f,
-            animationSpec = infiniteRepeatable(tween(7000, easing = FastOutSlowInEasing), repeatMode = androidx.compose.animation.core.RepeatMode.Reverse),
-        )
-        // Strong visible glow: saturated artwork backdrop + palette radial glows.
-        // (Modifier.blur alone is a no-op below API 31 and the old 0.42 black dim
-        // washed it out to flat grey on device, so colour is painted explicitly.)
-        Box(Modifier.matchParentSize().graphicsLayer { scaleX = glow; scaleY = glow }.blur(64.dp)) {
-            ArtBackdrop(art)
-        }
-        val palette = remember(art.current) { art.current?.let { thumbnailPalette(it) } ?: listOf(Color(0xFFFF2A3C)) }
-        Canvas(Modifier.matchParentSize()) {
-            val drift = (glow - 1.05f) / 0.17f
-            palette.forEachIndexed { i, c ->
-                drawRect(brush = Brush.radialGradient(
-                    colors = listOf(c.copy(alpha = 0.85f), c.copy(alpha = 0.35f), Color.Transparent),
-                    center = Offset(size.width * (0.22f + 0.28f * i + 0.10f * drift), size.height * (0.30f + 0.16f * i)),
-                    radius = size.width * 0.85f))
-            }
-        }
-        Box(Modifier.matchParentSize().background(Brush.verticalGradient(
-            listOf(Color.Black.copy(alpha = 0.05f), Color.Transparent, Color.Black.copy(alpha = 0.55f)))))
+        // Full-screen blur is painted at the app root (FullScreenArtBlur);
+        // this hole stays transparent so the blur is continuous whole-screen.
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Box(
                 Modifier.size(side).shadow(18.dp, RoundedCornerShape(14.dp)).clip(RoundedCornerShape(14.dp)),

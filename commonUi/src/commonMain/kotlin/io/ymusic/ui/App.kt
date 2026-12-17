@@ -35,7 +35,8 @@ import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.StarBorder
 import androidx.compose.material.icons.outlined.FileDownload
 import androidx.compose.material.icons.outlined.History
-import androidx.compose.material.icons.outlined.Home
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.outlined.LibraryMusic
 import androidx.compose.material.icons.outlined.LocalCafe
 import androidx.compose.material.icons.outlined.MusicNote
@@ -980,17 +981,12 @@ private fun AppRoot(
         val appBarSlot = remember { AppBarSlot() }
         Box(
             Modifier.fillMaxSize()
-                .then(if (desktopLayoutHole) Modifier else Modifier.background(DesignColors.Surface))
+                .then(if (desktopLayoutHole) Modifier else Modifier.background(Color.Black))
                 // Every screen that shows the drawer's Menu button (nothing pushed) takes the edge swipe.
                 .drawerEdgeGestureExclusion(!usesRail && !drawer.isOpen && !nowPlayingOpen && layers.isEmpty()),
         ) {
-            // The strip under the status bar is chrome too: it lifts with the app bar and rail beneath it.
-            if (!desktopLayoutHole) {
-                Box(
-                    Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.safeDrawing)
-                        .background(chromeTone(scrollHost.scrolled)),
-                )
-            }
+            // Full-screen artwork blur, edge-to-edge behind the status bar too.
+            if (!desktopLayoutHole) FullScreenArtBlur(graph.player, Modifier.fillMaxSize())
             BoxWithConstraints(
                 Modifier.fillMaxSize().safeDrawingPadding(),
             ) {
@@ -1368,8 +1364,7 @@ private fun AppRoot(
                                 if (desktopLayoutHole) {
                                     Column(Modifier.fillMaxSize()) {
                                         Column(
-                                            Modifier.weight(1f).fillMaxWidth().padding(padding)
-                                                .background(DesignColors.Surface),
+                                            Modifier.weight(1f).fillMaxWidth().padding(padding),
                                         ) { CompositionLocalProvider(LocalNestedBack provides nestedBack) { screens() } }
                                         if (!railWindow) mini(Modifier.fillMaxWidth())
                                     }
@@ -1504,7 +1499,7 @@ private fun SwipeableSnackbar(data: SnackbarData) {
  *  persisted (the tab a restart resumes): stable, never reused, independent of entry order. */
 /** [key] is what a restart resumes by: fixed, shared with the Rust app, never renamed. */
 enum class DiscoverTab(val key: String, val label: StringResource, val icon: ImageVector, val hasFeed: Boolean) {
-    Home("home", Res.string.tab_home, Icons.Outlined.Home, hasFeed = true),
+    Home("home", Res.string.tab_home, Icons.Default.Home, hasFeed = true),
     Music("music", Res.string.tab_music, Icons.Outlined.MusicNote, hasFeed = true),
     Recommended("recommended", Res.string.tab_recommended, Icons.Default.StarBorder, hasFeed = true),
     TopTracks("top_tracks", Res.string.tab_top_tracks, Icons.AutoMirrored.Outlined.TrendingUp, hasFeed = true),
@@ -1801,12 +1796,12 @@ private fun GaanaBottomNav(
     onSearch: () -> Unit,
     onLibrary: () -> Unit,
 ) {
-    Column(Modifier.fillMaxWidth().background(Color(0xFF0F0F0F)).navigationBarsPadding()) {
+    Column(Modifier.fillMaxWidth().background(Color.Black.copy(alpha = 0.55f)).navigationBarsPadding()) {
         HorizontalDivider(color = DesignColors.Divider)
         Row(Modifier.fillMaxWidth().height(64.dp)) {
-            GaanaNavItem(Icons.Outlined.Home, "Home", section == AppSection.YtMusic && !libraryTab && !searchOpen, onHome, Modifier.weight(1f))
+            GaanaNavItem(Icons.Default.Home, "Home", section == AppSection.YtMusic && !libraryTab && !searchOpen, onHome, Modifier.weight(1f))
             GaanaNavItem(Icons.Default.Search, "Search", searchOpen, onSearch, Modifier.weight(1f))
-            GaanaNavItem(Icons.Outlined.LibraryMusic, "Library", (section == AppSection.Library || (section == AppSection.YtMusic && libraryTab)) && !searchOpen, onLibrary, Modifier.weight(1f))
+            GaanaNavItem(Icons.Default.LibraryMusic, "Library", (section == AppSection.Library || (section == AppSection.YtMusic && libraryTab)) && !searchOpen, onLibrary, Modifier.weight(1f))
         }
     }
 }

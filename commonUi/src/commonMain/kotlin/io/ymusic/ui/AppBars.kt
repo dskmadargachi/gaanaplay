@@ -61,8 +61,8 @@ import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.outlined.History
-import androidx.compose.material.icons.outlined.Person
+import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.outlined.FilterAlt
 import androidx.compose.material3.Icon
@@ -231,7 +231,7 @@ internal fun ReplaceAppBar(enabled: Boolean, slot: AppBarSlot? = LocalAppBarSlot
 /** The app chrome's tone, shared by the app bars and the rail so they read as one layer. */
 @Composable
 internal fun chromeTone(elevated: Boolean): Color =
-    animateColorAsState(if (elevated) DesignColors.SurfaceElevated else DesignColors.Surface).value
+    animateColorAsState(if (elevated) Color.Black.copy(alpha = 0.45f) else Color.Transparent).value
 
 /** The painted elevation falloff, nearest the surface first. Approximates the 6dp blur of [ElevatedBarDialog]'s bars. */
 internal fun elevationShadowStops(alpha: Float): Array<Pair<Float, Color>> = arrayOf(
@@ -457,7 +457,6 @@ internal fun DesignAppBar(
     onProfile: (() -> Unit)? = null,
 ) {
   Box {
-    if (brand) HomeBlurGlow(Modifier.matchParentSize())
     AppBarRow {
         if (brand) {
             Spacer(Modifier.width(DesignSpacing.Space8))
@@ -480,17 +479,17 @@ internal fun DesignAppBar(
             Box(Modifier.weight(1f))
         }
         if (onHistory != null) {
-            ActionIcon(Icons.Outlined.History, "History", onClick = onHistory)
+            ActionIcon(Icons.Default.History, "History", onClick = onHistory)
         }
         if (onSearch != null) {
             ActionIcon(Icons.Default.Search, stringResource(Res.string.cd_search), onClick = onSearch)
         }
         if (onProfile != null) {
             Box(
-                Modifier.size(36.dp).clip(CircleShape).background(DesignColors.SurfaceElevated)
+                Modifier.size(36.dp).clip(CircleShape).background(Color.Black.copy(alpha = 0.45f))
                     .clickable(onClick = onProfile),
                 contentAlignment = Alignment.Center,
-            ) { Icon(Icons.Outlined.Person, "Profile", Modifier.size(22.dp), tint = DesignColors.Ink) }
+            ) { Icon(Icons.Default.Person, "Profile", Modifier.size(22.dp), tint = DesignColors.Ink) }
             Spacer(Modifier.width(8.dp))
         }
     }

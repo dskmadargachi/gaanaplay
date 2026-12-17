@@ -71,13 +71,13 @@ import androidx.compose.material.icons.filled.StayCurrentPortrait
 import androidx.compose.material.icons.outlined.ClosedCaptionOff
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.Equalizer
-import androidx.compose.material.icons.outlined.FileDownload
+import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.outlined.GraphicEq
 import androidx.compose.material.icons.outlined.Image
 import androidx.compose.material.icons.outlined.Info
-import androidx.compose.material.icons.outlined.Lyrics
-import androidx.compose.material.icons.outlined.ThumbDown
-import androidx.compose.material.icons.outlined.ThumbUp
+import androidx.compose.material.icons.filled.Lyrics
+import androidx.compose.material.icons.filled.ThumbDown
+import androidx.compose.material.icons.filled.ThumbUp
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.Speed
@@ -327,7 +327,7 @@ fun MiniPlayer(
             MiniArtTile(coordinator, item, surface, onExpand, Modifier.height(tileH).aspectRatio(16f / 9f), coverOnly = true, liveTag = true)
             Column(
                 Modifier.weight(1f)
-                    .background(DesignColors.SurfaceDim)
+                    .background(Color.Black.copy(alpha = 0.55f))
                     .onSizeChanged { colH = it.height },
             ) {
                 MiniProgress({ progress }, Modifier.fillMaxWidth().height(4.dp))
@@ -754,8 +754,7 @@ private fun PortraitNowPlaying(
         // Black: HW overlay letterbox is transparent, so this fill is the bars.
         Box(
             Modifier.fillMaxWidth()
-                .then(if (videoHeight != null) Modifier.height(videoHeight) else Modifier.aspectRatio(1.02f))
-                .then(if (desktopLayoutHole) Modifier else Modifier.background(Color.Black)),
+                .then(if (videoHeight != null) Modifier.height(videoHeight) else Modifier.aspectRatio(1.02f)),
         ) {
             PlayerSurfaceHole(
                 player,
@@ -801,7 +800,7 @@ private fun PortraitNowPlaying(
         Box(Modifier.weight(1f)) {
             LazyColumn(
                 state = listState,
-                modifier = Modifier.fillMaxSize().background(DesignColors.Surface)
+                modifier = Modifier.fillMaxSize()
                     .then(if (live != null) Modifier.liveLeaderCard(listState, live) else Modifier).itemList(),
                 overscrollEffect = null,
             ) {
@@ -825,12 +824,12 @@ private fun PortraitNowPlaying(
                             )
                         }
                         Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 4.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(DesignColors.SurfaceElevated).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                                Icon(Icons.Outlined.ThumbUp, null, Modifier.size(20.dp), tint = DesignColors.Ink)
-                                Icon(Icons.Outlined.ThumbDown, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.Black.copy(alpha = 0.45f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                                Icon(Icons.Default.ThumbUp, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                                Icon(Icons.Default.ThumbDown, null, Modifier.size(20.dp), tint = DesignColors.Ink)
                             }
-                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(DesignColors.SurfaceElevated).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                Icon(Icons.Outlined.Lyrics, null, Modifier.size(20.dp), tint = DesignColors.Ink)
+                            Row(Modifier.clip(RoundedCornerShape(999.dp)).background(Color.Black.copy(alpha = 0.45f)).padding(horizontal = 16.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                Icon(Icons.Default.Lyrics, null, Modifier.size(20.dp), tint = DesignColors.Ink)
                                 Text("Lyrics", style = TextStyle(fontSize = 15.sp, color = DesignColors.Ink))
                             }
                         }
@@ -935,7 +934,7 @@ private fun LandscapeNowPlaying(
             Column(
                 Modifier.width(paneWidth).fillMaxHeight()
                     .windowInsetsPadding(WindowInsets.navigationBars)
-                    .background(DesignColors.Surface),
+                    .background(Color.Black.copy(alpha = 0.35f)),
             ) {
                 PlayerTopBar(coordinator, onClose)
                 if (live != null) {
@@ -1695,7 +1694,6 @@ private fun PlayerTopBar(coordinator: PlaybackCoordinator, onClose: () -> Unit) 
     Row(
         // Paddings/gaps shave the ActionIcon hit-inset (8dp) so the glyphs keep the bar's metrics.
         Modifier.fillMaxWidth()
-            .background(DesignColors.Surface)
             .padding(horizontal = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(5.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -1724,7 +1722,7 @@ private fun DownloadAction(
     val downloadLauncher = LocalDownloadLauncher.current ?: return
     val downloadable = coordinator.downloadable(queue.currentItem) ?: return
     ActionIcon(
-        Icons.Outlined.FileDownload,
+        Icons.Default.FileDownload,
         stringResource(Res.string.cd_download),
         iconSize = iconSize,
         hitSize = hitSize,
@@ -2101,7 +2099,7 @@ private fun PlayerMoreMenu(coordinator: PlaybackCoordinator) {
                 }
             }
             if (current != null) {
-                MoreMenuItem(Icons.Outlined.Lyrics, stringResource(Res.string.menu_search_lyrics)) {
+                MoreMenuItem(Icons.Default.Lyrics, stringResource(Res.string.menu_search_lyrics)) {
                     uriHandler.openUri(lyricsSearchUrl(current))
                     open = false
                 }

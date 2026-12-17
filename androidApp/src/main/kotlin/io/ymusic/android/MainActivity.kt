@@ -577,8 +577,9 @@ class MainActivity : FragmentActivity() {
         AndroidInputMode.init(this)
         // The app is light-only (commonUi LightScheme paints white behind the bars), so the bar
         // icon color must not follow the SYSTEM dark-mode setting — that yields white-on-white.
-        val light = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT)
-        enableEdgeToEdge(statusBarStyle = light, navigationBarStyle = light)
+        // GaanaPlay: dark full-screen blur behind transparent bars, white bar icons.
+        val dark = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
+        enableEdgeToEdge(statusBarStyle = dark, navigationBarStyle = dark)
         // Compose paints its own surface; a window background under it is 1× overdraw on every pixel.
         window.setBackgroundDrawable(null)
         // Diagnosis-only instrumentation: the watchdog probes the main looper/choreographer/frame
