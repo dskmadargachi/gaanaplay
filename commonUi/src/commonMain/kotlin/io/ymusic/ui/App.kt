@@ -1374,6 +1374,7 @@ private fun AppRoot(
                                     }
                                 } else {
                                     val miniVisible = !railWindow && coordinator.player.queue.collectAsStateWithLifecycle().value.currentItem != null
+                                    val libraryTabSelected = remember(graph) { graph.settings.flow(AppSettings.lastYtMusicTab) }.collectAsStateWithLifecycle().value == "library"
                                     // GaanaPlay bottom nav (Home / Search / Library): mini player sits
                                     // directly above it, content ends above both.
                                     Column(Modifier.fillMaxSize().padding(padding)) {
@@ -1387,7 +1388,7 @@ private fun AppRoot(
                                         if (!railWindow) {
                                             GaanaBottomNav(
                                                 section = section,
-                                                libraryTab = remember(graph) { graph.settings.flow(AppSettings.lastYtMusicTab) }.collectAsStateWithLifecycle().value == "library",
+                                                libraryTab = libraryTabSelected,
                                                 searchOpen = layers.lastOrNull() is AppLayer.Search,
                                                 onHome = {
                                                     scope.launch { graph.settings.put(AppSettings.lastYtMusicTab, "home") }

@@ -26,10 +26,10 @@ import androidx.compose.material.icons.filled.NorthWest
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.Schedule
-import androidx.compose.material.icons.outlined.NewReleases
+import androidx.compose.material.icons.outlined.Album
 import androidx.compose.material.icons.automirrored.outlined.TrendingUp
-import androidx.compose.material.icons.outlined.EmojiEmotions
-import androidx.compose.material.icons.outlined.Podcasts
+import androidx.compose.material.icons.outlined.ThumbUp
+import androidx.compose.material.icons.outlined.GraphicEq
 import androidx.compose.foundation.layout.height
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -280,7 +280,7 @@ fun SearchScreen(
                                 .clickable { submit("new music videos") }.padding(16.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Icon(Icons.Outlined.NewReleases, null, Modifier.size(28.dp), tint = DesignColors.Ink)
+                            Icon(Icons.Outlined.Album, null, Modifier.size(28.dp), tint = DesignColors.Ink)
                             Text("  New music videos", color = DesignColors.Ink, fontSize = 16.sp, fontWeight = FontWeight.Medium)
                         }
                     }
@@ -497,10 +497,10 @@ private fun SearchSectionTitle(text: String) {
 @Composable
 private fun SearchExploreCards(onPick: (String) -> Unit) {
     val cards = listOf(
-        Triple(Icons.Outlined.NewReleases, "New releases", "new releases songs"),
-        Triple(Icons.AutoMirrored.Outlined.TrendingUp, "Charts", "top charts songs"),
-        Triple(Icons.Outlined.EmojiEmotions, "Moods and genres", "moods and genres songs"),
-        Triple(Icons.Outlined.Podcasts, "Podcasts", "podcasts"),
+        Triple(Icons.Outlined.Album, "New releases", "new releases songs"),
+        Triple(Icons.Outlined.GraphicEq, "Charts", "top charts songs"),
+        Triple(Icons.Outlined.ThumbUp, "Moods and genres", "moods and genres songs"),
+        Triple(Icons.Outlined.GraphicEq, "Podcasts", "podcasts"),
     )
     Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         cards.chunked(2).forEach { rowCards ->
