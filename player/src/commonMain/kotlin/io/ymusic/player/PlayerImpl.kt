@@ -688,12 +688,12 @@ internal class PlayerImpl(
         }
         val engine = _currentEngine.value ?: return
         val st = engine.status.value.state as? PlaybackState.Prepared ?: return
-        if (!st.playWhenReady || st.buffering || st.ended) return
+        if (!st.playWhenReady || st.ended) return
         val p = engine.progress.value
         val dur = p.durationMs
         if (dur <= 0L) return
-        val early = preloadNowGeneration == loadGeneration
-        if (!early && (p.positionMs > dur || contentEndMs(dur) - p.positionMs > PRELOAD_LEAD_MS)) return
+        // GaanaPlay: preload the next track immediately, so Next is instant with no delay.
+        if (p.positionMs > dur) return
         val nextItem = controller.state.items.getOrNull(nextIndex) ?: return
         val nextEngine = engineFor(nextItem, create = true) ?: run {
             prepareNextArmed = true
