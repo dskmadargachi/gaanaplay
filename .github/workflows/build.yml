@@ -72,4 +72,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v1.0 out/gaanaplay.apk --repo "$GITHUB_REPOSITORY" --title "GaanaPlay v1.0" --notes "GaanaPlay music-only APK (arm64)" || gh release upload v1.0 out/gaanaplay.apk --repo "$GITHUB_REPOSITORY" --clobber
+          VERSION=$(grep '^ymusic\.versionName=' YMusicV4/gradle.properties | cut -d= -f2 | tr -d '[:space:]')
+          gh release create v$VERSION out/gaanaplay.apk --repo "$GITHUB_REPOSITORY" --title "GaanaPlay v$VERSION" --notes "GaanaPlay music-only APK (arm64)" --latest || { gh release upload v$VERSION out/gaanaplay.apk --repo "$GITHUB_REPOSITORY" --clobber && gh release edit v$VERSION --repo "$GITHUB_REPOSITORY" --title "GaanaPlay v$VERSION" --latest; }
