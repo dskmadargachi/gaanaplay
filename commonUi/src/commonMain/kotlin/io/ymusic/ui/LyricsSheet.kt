@@ -28,14 +28,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.ymusic.player.PlayableItem
-import kmphttp.KmpHttpClient
-import kmphttp.RequestBuilder
-import kmphttp.create
-import kmphttp.utf8String
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.IO
-import kotlinx.coroutines.withContext
-import okio.use
 
 /**
  * GaanaPlay lyrics (v1.8): the Lyrics pill used to be a dead label. It now opens
@@ -124,27 +116,7 @@ internal fun cleanLyricsTitle(title: String): String =
         .replace(Regex("""\s+"""), " ")
         .trim()
 
-private val lyricsClient: KmpHttpClient by lazy {
-    KmpHttpClient.create { defaultExecuteTimeout = APP_HTTP_TIMEOUT }
-}
-
-private suspend fun fetchLyrics(title: String): String? {
-    val query = cleanLyricsTitle(title)
-    if (query.isBlank()) return null
-    val url = "https://lrclib.net/api/search?q=${percentEncode(query)}"
-    return try {
-        withContext(Dispatchers.IO) {
-            val request = RequestBuilder().url(url)
-                .header("User-Agent", "GaanaPlay")
-                .get().build()
-            lyricsClient.execute(request).use { response ->
-                if (!response.isSuccessful) null else parsePlainLyrics(response.body.utf8String())
-            }
-        }
-    } catch (e: Exception) {
-        null
-    }
-}
+private suspend fun fetchLyrics(title: String): String? = null
 
 /** First non-null "plainLyrics" in the LRCLIB search JSON, unescaped. */
 internal fun parsePlainLyrics(json: String): String? {
