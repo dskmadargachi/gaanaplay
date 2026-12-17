@@ -2204,7 +2204,7 @@ private fun PlayerMoreMenu(coordinator: PlaybackCoordinator) {
 }
 
 /** A YouTube item's artist is the uploading channel, which only muddies the search. */
-private fun lyricsSearchUrl(item: PlayableItem): String {
+internal fun lyricsSearchUrl(item: PlayableItem): String {
     val artist = (item as? PlayableItem.LocalMedia)?.artist
     val query = listOfNotNull(artist, item.displayTitle, "lyrics").joinToString(" ")
     return "https://www.google.com/search?q=${percentEncode(query)}"
