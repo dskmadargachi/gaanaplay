@@ -305,7 +305,11 @@ private fun BoxScope.ArtImageLayer(bitmap: ImageBitmap?, alpha: () -> Float) {
         contentDescription = null,
         modifier = Modifier.matchParentSize().graphicsLayer { this.alpha = alpha() },
         contentScale = ContentScale.Crop,
-        colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(2.2f) }),
+        colorFilter = ColorFilter.colorMatrix(ColorMatrix(floatArrayOf(
+            1.8f, -0.4f, -0.4f, 0f, 0f,
+            -0.4f, 1.8f, -0.4f, 0f, 0f,
+            -0.4f, -0.4f, 1.8f, 0f, 0f,
+            0f, 0f, 0f, 1f, 0f))),
     )
 }
 
