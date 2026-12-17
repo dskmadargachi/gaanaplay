@@ -270,8 +270,12 @@ private fun PrefetchNextArt(player: Player, decodeSize: IntSize) {
     val loader = LocalImageLoader.current ?: return
     val queue by player.queue.collectAsStateWithLifecycle()
     val nextUrl = queue.items.getOrNull(queue.currentIndex + 1)?.displayThumbnailUrl
-    LaunchedEffect(nextUrl, decodeSize, loader) {
-        if (nextUrl != null && decodeSize.width > 0 && decodeSize.height > 0) loader.prefetch(artRequest(nextUrl, decodeSize))
+    val prevUrl = queue.items.getOrNull(queue.currentIndex - 1)?.displayThumbnailUrl
+    LaunchedEffect(nextUrl, prevUrl, decodeSize, loader) {
+        if (decodeSize.width > 0 && decodeSize.height > 0) {
+            nextUrl?.let { loader.prefetch(artRequest(it, decodeSize)) }
+            prevUrl?.let { loader.prefetch(artRequest(it, decodeSize)) }
+        }
     }
 }
 

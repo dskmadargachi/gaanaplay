@@ -156,6 +156,18 @@ internal class QueueController(private val random: Random = Random.Default) {
         return next
     }
 
+    /** Previous index without changing state (for preloading, so Prev is instant). */
+    fun peekPrevious(): Int? {
+        val items = state.items
+        if (items.isEmpty()) return null
+        if (effectiveShuffle) return if (played.size >= 2) played[played.lastIndex - 1] else null
+        return when {
+            state.currentIndex > 0 -> state.currentIndex - 1
+            effectiveLoopMode == LoopMode.All -> items.lastIndex
+            else -> null
+        }
+    }
+
     /**
      * The item to go back to: the previously-played item under shuffle, the previous index otherwise
      * (wrapping under [LoopMode.All]). Null when there is nothing before the current item.

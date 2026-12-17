@@ -700,6 +700,12 @@ internal class PlayerImpl(
             return
         }
         if (nextEngine.status.value.state.readyToLoad) {
+            // GaanaPlay: preload BOTH previous and next, so Prev/Next click starts instantly.
+            controller.peekPrevious()?.let { prevIndex ->
+                controller.state.items.getOrNull(prevIndex)?.let { prevItem ->
+                    if (prevItem != nextItem) engineFor(prevItem, create = true)?.let { preloadOn(it, prevItem) }
+                }
+            }
             preloadOn(nextEngine, nextItem)
             val currentEngine = _currentEngine.value
             if (currentEngine != null && currentEngine !== nextEngine) {
