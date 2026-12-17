@@ -63,7 +63,15 @@ data class QuickDownloadPreset(
 
     /** This preset saving as [format] instead (null: unchanged); the height belongs to the old format, so a switch drops it. */
     fun withFormat(format: DownloadFormat?): QuickDownloadPreset =
-        if (format != null && format != this.format) copy(format = if (format.kind == DownloadKind.AUDIO) format else DownloadFormat.AUDIO_WEBM, // GaanaPlay: audio files only height = null) else this
+        if (format != null && format != this.format) {
+            // GaanaPlay: audio files only.
+            copy(
+                format = if (format.kind == DownloadKind.AUDIO) format else DownloadFormat.AUDIO_WEBM,
+                height = null,
+            )
+        } else {
+            this
+        }
 
     fun encode(): String = buildJsonObject {
         put(KEY_FORMAT, format.name)
