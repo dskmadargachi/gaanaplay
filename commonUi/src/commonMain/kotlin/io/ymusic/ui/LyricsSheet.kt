@@ -28,6 +28,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.ymusic.player.PlayableItem
+import kmphttp.KmpHttpClient
+import kmphttp.RequestBuilder
+import kmphttp.create
+import kmphttp.utf8String
 
 /**
  * GaanaPlay lyrics (v1.8): the Lyrics pill used to be a dead label. It now opens
@@ -116,7 +120,25 @@ internal fun cleanLyricsTitle(title: String): String =
         .replace(Regex("""\s+"""), " ")
         .trim()
 
-private suspend fun fetchLyrics(title: String): String? = null
+private suspend fun fetchLyrics(title: String): String? {
+    val query = cleanLyricsTitle(title)
+    if (query.isBlank()) return null
+    val url = "https://lrclib.net/api/search?q=${percentEncode(query)}"
+    return try {
+        val client = KmpHttpClient.create { defaultExecuteTimeout = APP_HTTP_TIMEOUT }
+        val request = RequestBuilder().url(url)
+            .header("User-Agent", "GaanaPlay")
+            .get().build()
+        val response = client.execute(request)
+        try {
+            if (!response.isSuccessful) null else parsePlainLyrics(response.body.utf8String())
+        } finally {
+            response.close()
+        }
+    } catch (e: Exception) {
+        null
+    }
+}
 
 /** First non-null "plainLyrics" in the LRCLIB search JSON, unescaped. */
 internal fun parsePlainLyrics(json: String): String? {
