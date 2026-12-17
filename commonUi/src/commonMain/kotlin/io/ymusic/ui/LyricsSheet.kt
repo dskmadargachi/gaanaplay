@@ -53,7 +53,7 @@ internal fun LyricsSheet(item: PlayableItem?, onDismiss: () -> Unit) {
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
-        containerColor = Color.Black.copy(alpha = 0.45f),
+        containerColor = Color.Black.copy(alpha = 0.88f),
     ) {
         Column(
             Modifier.fillMaxWidth().navigationBarsPadding()

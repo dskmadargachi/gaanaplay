@@ -112,7 +112,7 @@ fun ElevatedBarDialog(
             LaunchedEffect(Unit) { titleFocus.requestFocus() }
             Surface(
                 shape = RoundedCornerShape(4.dp),
-                color = if (DesignColors.isDark) Color.Black.copy(alpha = 0.45f) else DesignColors.Surface,
+                color = if (DesignColors.isDark) Color.Black.copy(alpha = 0.88f) else DesignColors.Surface,
                 modifier = Modifier
                     .then(if (wide) Modifier.padding(horizontal = 24.dp) else Modifier)
                     .widthIn(min = 280.dp, max = maxWidth)

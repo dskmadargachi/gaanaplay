@@ -101,7 +101,7 @@ fun AppDrawer(
 ) {
     ModalDrawerSheet(
         modifier = Modifier.offset(x = -startInset).width(DrawerSheetWidth + startInset),
-        drawerContainerColor = Color.Black.copy(alpha = 0.30f),
+        drawerContainerColor = if (DesignColors.isDark) Color.Black.copy(alpha = 0.92f) else Color.White.copy(alpha = 0.96f),
         drawerShape = RoundedCornerShape(0.dp),
         windowInsets = WindowInsets(0),
     ) {

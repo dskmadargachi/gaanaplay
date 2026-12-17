@@ -322,9 +322,14 @@ private fun schemeFor(c: DesignPalette) = with(c) {
         onPrimaryContainer = if (isDark) lerp(Accent, Color.White, 0.35f) else lerp(Accent, Color.Black, 0.4f),
         secondaryContainer = if (isDark) Color(0xFF3F3F3F) else Color(0xFFF0F1F0),
         onSecondaryContainer = Ink,
-        surfaceContainer = SurfaceDim,
-        surfaceContainerLow = SurfaceDim,
-        surfaceContainerHighest = Placeholder,
+        // GaanaPlay v1.9: dropdown menus (3-dot etc.) sit on surfaceContainer — it must be a
+        // strong frosted tint, not translucent glass, or the text underneath shows through
+        // and overlaps the menu items unreadably (owner v1.8 screenshots).
+        surfaceContainer = if (isDark) Color(0xF216161A) else Color(0xF7FFFFFF),
+        surfaceContainerLow = if (isDark) Color(0xF216161A) else Color(0xF7FFFFFF),
+        surfaceContainerHigh = if (isDark) Color(0xF71C1C21) else Color(0xFFFFFFFF),
+        surfaceContainerHighest = if (isDark) Color(0xF71C1C21) else Color(0xFFFFFFFF),
+        surfaceContainerLowest = if (isDark) Color(0xF2101013) else Color(0xF7FFFFFF),
         outline = Outline,
         outlineVariant = DividerMini,
         scrim = BadgeScrim,
