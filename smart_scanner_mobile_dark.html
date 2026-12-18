@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Scanner (Dark) — rajeshshop.in · Digital Seva Kendra</title>
+  <script src="tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#EA580C',
+        'brand-orange-end': '#F97316',
+        'primary': '#C2410C',
+        'on-primary': '#FFFFFF',
+        'whatsapp': '#22A55B',
+        'whatsapp-bright': '#25D366',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'print-paper': '#FFFFFF',
+        'light-background': '#FFF8F0',
+        'light-background-alt': '#FDF6EC',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#FDF6EC',
+        'light-surface-container-high': '#F7EBDD',
+        'light-on-surface': '#1A120B',
+        'light-on-surface-variant': '#6B5B4C',
+        'light-outline': '#F0E2D0',
+        'light-outline-strong': '#DEC8B0',
+        'light-primary-container': '#FFEDD5',
+        'light-on-primary-container': '#9A3412',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#166534',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-background': '#17110C',
+        'dark-background-alt': '#1C150F',
+        'dark-surface': '#211A15',
+        'dark-surface-container': '#2A211A',
+        'dark-surface-container-high': '#342920',
+        'dark-on-surface': '#FFF6EA',
+        'dark-on-surface-variant': '#CBB79F',
+        'dark-outline': '#3A2C20',
+        'dark-outline-strong': '#523F2F',
+        'dark-primary-container': '#431A07',
+        'dark-on-primary-container': '#FDBA74',
+        'dark-success-container': '#143321',
+        'dark-on-success-container': '#86EFAC',
+        'dark-error-container': '#451A1A',
+        'dark-on-error-container': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'bengali-body': ['15px', { lineHeight: '22px', fontWeight: '500' }],
+        'bengali-label': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'press': '150ms',
+        'surface-enter': '280ms',
+        'state-change': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="stitch-nav.css?v=1"></head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto flex flex-col pb-[84px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-background/95 dark:bg-dark-background/95 border-b border-light-outline dark:border-dark-outline px-lg py-md flex items-center justify-between gap-sm">
+      <a href="#top" class="flex items-center gap-sm min-w-0">
+        <div class="w-10 h-10 rounded-md bg-gradient-to-br from-primary to-light-on-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm relative">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+          </svg>
+          <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-light-on-surface dark:bg-dark-surface text-on-primary flex items-center justify-center border border-light-surface dark:border-dark-outline">
+            <svg class="w-2.5 h-2.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96ZM14 13v4h-4v-4H7l5-5 5 5h-3Z"></path>
+            </svg>
+          </span>
+        </div>
+        <div class="min-w-0">
+          <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight">rajeshshop.in</div>
+          <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-tight">Digital Seva Kendra</div>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-xs shrink-0">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2Zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2Z"></path>
+          </svg>
+        </button>
+        <button type="button" aria-label="Support" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 1c-4.97 0-9 4.03-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2c0-3.87 3.13-7 7-7s7 3.13 7 7v2h-4v8h3c1.66 0 3-1.34 3-3v-7c0-4.97-4.03-9-9-9Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="inline-flex items-center gap-xs h-10 px-md rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">EN · বাংলা</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 px-lg pt-lg flex flex-col gap-xl">
+
+      <!-- Sticky Service Tab Bar (Fixed Order) -->
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="sticky top-16 z-20 -mx-lg px-lg py-xs bg-light-background/95 dark:bg-dark-background/95">
+        <div role="tablist" aria-label="Print shop services" class="flex items-center gap-xs p-xs rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline overflow-x-auto no-scrollbar">
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Document print</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4Zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4Z"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Passport photo</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm-9 3.5c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2Zm4 8.5H7v-.75c0-1.33 2.67-2 4-2s4 .67 4 2V16Zm4-2h-3v-1.5h3V14Zm0-3h-3V9.5h3V11Z"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="font-label text-label-md">ID card / PVC</span>
+          </button>
+          <button role="tab" aria-selected="true" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary shadow-sm">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4 6h16V4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16v-2H4V6Zm16 5h-8v2h8v-2Zm0 4h-8v2h8v-2Z"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Scanner</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 7V3.5L18.5 9H13Z"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="font-label text-label-md">PDF tools</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Smart Scanner Header -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-sm">
+          <div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Smart scanner</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Scan documents with your phone — free, on-device.</p>
+          </div>
+          <span data-design-text-token="label-sm" class="px-sm py-xs rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">FREE</span>
+        </div>
+
+        <!-- Step Progress -->
+        <div class="grid grid-cols-3 gap-xs p-xs rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+          <div class="py-sm px-xs rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline flex items-center justify-center gap-xs">
+            <span class="w-5 h-5 rounded-full bg-gradient-to-br from-primary to-light-on-primary-container text-on-primary flex items-center justify-center font-label text-label-sm">1</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">Capture</span>
+          </div>
+          <div class="py-sm px-xs rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary flex items-center justify-center gap-xs shadow-sm">
+            <span class="w-5 h-5 rounded-full bg-light-surface text-primary flex items-center justify-center font-label text-label-sm">2</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Enhance</span>
+          </div>
+          <div class="py-sm px-xs rounded-md flex items-center justify-center gap-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="w-5 h-5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high flex items-center justify-center font-label text-label-sm">3</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Save</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 1: Capture or Upload -->
+      <section class="flex flex-col gap-md">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">1. Capture or upload page</h2>
+
+        <article class="p-xl rounded-xl bg-light-surface dark:bg-dark-surface border-2 border-dashed border-light-outline-strong dark:border-dark-outline-strong flex flex-col items-center text-center gap-md shadow-sm">
+          <div class="w-14 h-14 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9 2 7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9Zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5Z"></path>
+            </svg>
+          </div>
+          <div class="grid grid-cols-2 gap-sm w-full">
+            <button type="button" class="inline-flex items-center justify-center gap-xs min-h-[48px] px-md rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-md shadow-sm">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9 2 7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9Z"></path>
+              </svg>
+              <span data-design-text-token="label-md">Take Photo</span>
+            </button>
+            <button type="button" class="inline-flex items-center justify-center gap-xs min-h-[48px] px-md rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+              <svg class="w-4 h-4 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2Z"></path>
+              </svg>
+              <span data-design-text-token="label-md">Gallery</span>
+            </button>
+          </div>
+          <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Place document on a flat surface in good light · সমতল জায়গায় রেখে ছবি তুলুন
+          </p>
+        </article>
+      </section>
+
+      <!-- Step 2: Crop & Enhance (White Print-Truth Preview) -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">2. Crop &amp; enhance</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary dark:text-dark-on-primary-container">Page 1 of 1</span>
+        </div>
+
+        <article class="p-xl rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline shadow-sm flex flex-col gap-lg">
+          <!-- White Paper Scan Preview (print truth) -->
+          <div class="p-lg rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex justify-center">
+            <div class="w-48 h-64 rounded-sm bg-print-paper border-2 border-brand-orange p-lg flex flex-col justify-between shadow-sm relative">
+              <span class="w-3 h-3 rounded-full bg-brand-orange border-2 border-print-paper absolute -top-1.5 -left-1.5"></span>
+              <span class="w-3 h-3 rounded-full bg-brand-orange border-2 border-print-paper absolute -top-1.5 -right-1.5"></span>
+              <span class="w-3 h-3 rounded-full bg-brand-orange border-2 border-print-paper absolute -bottom-1.5 -left-1.5"></span>
+              <span class="w-3 h-3 rounded-full bg-brand-orange border-2 border-print-paper absolute -bottom-1.5 -right-1.5"></span>
+              <div class="flex flex-col gap-sm">
+                <div class="h-3 w-2/3 rounded bg-light-on-surface"></div>
+                <div class="h-2 w-full rounded bg-light-on-surface-variant/40"></div>
+                <div class="h-2 w-5/6 rounded bg-light-on-surface-variant/40"></div>
+                <div class="h-2 w-4/6 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+              <div class="flex items-center justify-between pt-md border-t border-light-outline">
+                <div class="h-2 w-16 rounded bg-light-on-surface-variant/40"></div>
+                <div class="h-4 w-10 rounded bg-light-primary-container"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wide">Scan filter</span>
+            <div class="grid grid-cols-3 gap-xs">
+              <button type="button" class="filter-btn min-h-[44px] px-sm rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm">
+                <span data-design-text-token="label-sm">B&amp;W Crisp</span>
+              </button>
+              <button type="button" class="filter-btn min-h-[44px] px-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+                <span data-design-text-token="label-sm">Colour</span>
+              </button>
+              <button type="button" class="filter-btn min-h-[44px] px-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+                <span data-design-text-token="label-sm">Original</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Step 3: Save or Send to Print -->
+      <section class="flex flex-col gap-md">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">3. Save or print</h2>
+
+        <div class="flex flex-col gap-sm">
+          <button type="button" class="w-full inline-flex items-center justify-center gap-sm min-h-[48px] px-xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+            </svg>
+            <span data-design-text-token="label-lg">Send to Document Print (₹5/page)</span>
+          </button>
+
+          <button type="button" class="w-full inline-flex items-center justify-center gap-sm min-h-[48px] px-xl rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-lg">
+            <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 9h-4V3H9v6H5l7 7 7-7ZM5 18v2h14v-2H5Z"></path>
+            </svg>
+            <span data-design-text-token="label-lg">Download PDF (Free)</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Bar -->
+    <nav aria-label="Quick actions" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface/95 dark:bg-dark-surface/95 border-t border-light-outline dark:border-dark-outline px-md py-sm grid grid-cols-3 gap-xs">
+      <a href="#whatsapp" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+        <svg class="w-5 h-5 text-whatsapp" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">WhatsApp</span>
+      </a>
+      <a href="#maps" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">Directions</span>
+      </a>
+      <button type="button" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99ZM17 19H7V5h10v14Zm-4-7h2l-3 3-3-3h2V8h2v4Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">Install app</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.filter-btn').forEach(function (b) {
+            b.className = 'filter-btn min-h-[44px] px-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm';
+          });
+          btn.className = 'filter-btn min-h-[44px] px-sm rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm';
+        });
+      });
+    })();
+  </script>
+
+
+<script src="stitch-nav.js?v=1"></script><script src="stitch-work.js?v=1"></script><script src="beta-work.js?v=1"></script></body></html>
