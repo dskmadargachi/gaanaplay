@@ -6,7 +6,7 @@ var path=location.pathname, file=path.split('/').pop()||'';
 /* tiny beta banner */
 if(!document.querySelector('.beta-banner')){
  var bn=document.createElement('div');bn.className='beta-banner';
- bn.innerHTML='Beta test — টাকা দেবেন না / Do not pay<small>Design test only · আসল order rajeshshop.in</small>';
+ bn.innerHTML='Beta v2 — টাকা দেবেন না / Do not pay<small>Design test only · আসল order rajeshshop.in</small>';
  document.body.insertBefore(bn,document.body.firstChild);
 }
 function toast(m){var t=document.getElementById('beta-toast');if(!t)return;t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('show')},3400)}
