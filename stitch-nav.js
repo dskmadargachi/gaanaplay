@@ -25,3 +25,4 @@ document.addEventListener('click',function(e){
 },true);
 document.addEventListener('submit',function(e){e.preventDefault();show()},true);
 })();
+;(function(){var b=document.createElement('div');b.textContent='Beta test — টাকা দেবেন না / Do not pay';b.style.cssText='position:sticky;top:0;z-index:9999;background:#EA580C;color:#fff;text-align:center;font:700 14px Figtree,sans-serif;padding:8px 12px';document.addEventListener('DOMContentLoaded',function(){document.body.prepend(b);});})();
