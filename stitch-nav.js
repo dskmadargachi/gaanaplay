@@ -16,6 +16,7 @@ var TEXT=[[/document print/i,'document_print_flow_mobile_'],[/passport photo/i,'
 function dest(text){for(var i=0;i<TEXT.length;i++)if(TEXT[i][0].test(text))return TEXT[i][1]+theme+'.html';return null}
 document.addEventListener('click',function(e){
  var a=e.target.closest('a,button');if(!a)return;
+ if(a.closest('[data-work]')||e.target.closest('[data-work]'))return;
  var href=a.getAttribute&&a.getAttribute('href');
  if(href&&MAP.hasOwnProperty(href)){e.preventDefault();if(MAP[href])location.href=MAP[href]+theme+'.html';else show();return}
  if(href&&/^https?:|^mailto:|^tel:/.test(href)){e.preventDefault();show();return}
@@ -23,6 +24,5 @@ document.addEventListener('click',function(e){
  if(d&&d!==file){e.preventDefault();location.href=d;return}
  if(a.tagName==='BUTTON'||(href&&href.charAt(0)==='#')){e.preventDefault();show()}
 },true);
-document.addEventListener('submit',function(e){e.preventDefault();show()},true);
+document.addEventListener('submit',function(e){if(e.target.closest&&e.target.closest('[data-work]'))return;e.preventDefault();show()},true);
 })();
-;(function(){var b=document.createElement('div');b.textContent='Beta test — টাকা দেবেন না / Do not pay';b.style.cssText='position:sticky;top:0;z-index:9999;background:#EA580C;color:#fff;text-align:center;font:700 14px Figtree,sans-serif;padding:8px 12px';document.addEventListener('DOMContentLoaded',function(){document.body.prepend(b);});})();
