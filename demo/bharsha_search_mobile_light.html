@@ -1,0 +1,249 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BHARSHA Beneficiary Search — rajeshshop.in · Digital Seva Kendra</title>
+  <script src="tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#EA580C',
+        'brand-orange-end': '#F97316',
+        'primary': '#C2410C',
+        'on-primary': '#FFFFFF',
+        'whatsapp': '#22A55B',
+        'whatsapp-bright': '#25D366',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'print-paper': '#FFFFFF',
+        'light-background': '#FFF8F0',
+        'light-background-alt': '#FDF6EC',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#FDF6EC',
+        'light-surface-container-high': '#F7EBDD',
+        'light-on-surface': '#1A120B',
+        'light-on-surface-variant': '#6B5B4C',
+        'light-outline': '#F0E2D0',
+        'light-outline-strong': '#DEC8B0',
+        'light-primary-container': '#FFEDD5',
+        'light-on-primary-container': '#9A3412',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#166534',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-background': '#17110C',
+        'dark-background-alt': '#1C150F',
+        'dark-surface': '#211A15',
+        'dark-surface-container': '#2A211A',
+        'dark-surface-container-high': '#342920',
+        'dark-on-surface': '#FFF6EA',
+        'dark-on-surface-variant': '#CBB79F',
+        'dark-outline': '#3A2C20',
+        'dark-outline-strong': '#523F2F',
+        'dark-primary-container': '#431A07',
+        'dark-on-primary-container': '#FDBA74',
+        'dark-success-container': '#143321',
+        'dark-on-success-container': '#86EFAC',
+        'dark-error-container': '#451A1A',
+        'dark-on-error-container': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'bengali-body': ['15px', { lineHeight: '22px', fontWeight: '500' }],
+        'bengali-label': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'press': '150ms',
+        'surface-enter': '280ms',
+        'state-change': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .bharsha-watermark {
+      position: relative;
+      overflow: hidden;
+    }
+    .bharsha-watermark::after {
+      content: "rajeshshop.in · Karandighi";
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      transform: rotate(-18deg);
+      opacity: 0.06;
+      pointer-events: none;
+      user-select: none;
+    }
+    @media print {
+      header, nav, form, .no-print { display: none !important; }
+      .bharsha-watermark::after { opacity: 0.12 !important; }
+    }
+  </style>
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="demo.css"></head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto flex flex-col pb-[84px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Heading Bar -->
+    <header class="sticky top-0 z-30 bg-light-background/95 dark:bg-dark-background/95 border-b border-light-outline dark:border-dark-outline px-md py-md flex items-center gap-sm">
+      <a href="#home" aria-label="Back to home" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path>
+        </svg>
+      </a>
+
+      <div class="w-10 h-10 rounded-lg bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5Zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14Z"></path>
+        </svg>
+      </div>
+
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center gap-xs">
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface leading-tight truncate">BHARSHA Search</h1>
+          <span data-design-text-token="label-sm" class="px-sm py-0.5 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">FREE</span>
+        </div>
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-tight truncate">Karandighi Block, Uttar Dinajpur</p>
+      </div>
+    </header>
+
+    <main class="flex-1 px-lg pt-xl flex flex-col gap-lg">
+
+      <!-- Search Box Only Card -->
+      <section aria-label="BHARSHA beneficiary search" class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex flex-col gap-md">
+        <div class="flex items-center gap-sm">
+          <div class="w-11 h-11 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4Zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4Z"></path>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Beneficiary Search</h2>
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">করণদিঘি ব্লক, উত্তর দিনাজপুর</p>
+          </div>
+        </div>
+
+        <form class="flex flex-col gap-md" onsubmit="return false;">
+          <label for="bharsha-query" class="sr-only">Search by Beneficiary Name, ID, or Village</label>
+          <div class="relative flex items-center">
+            <svg class="w-5 h-5 text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-3.5 pointer-events-none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5Zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14Z"></path>
+            </svg>
+            <input id="bharsha-query" type="search" placeholder="Name, Beneficiary ID, or Gram Panchayat" class="w-full min-h-[52px] pl-11 pr-md rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus:ring-2 focus:ring-primary">
+          </div>
+
+          <button type="submit" data-design-text-token="label-lg" class="w-full min-h-[48px] px-lg rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm flex items-center justify-center gap-xs">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5Zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14Z"></path>
+            </svg>
+            Search Beneficiary
+          </button>
+        </form>
+
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center">Karandighi Block, Uttar Dinajpur</p>
+      </section>
+
+      <!-- Results Header + Print Results Button + Watermarked Results Area -->
+      <section aria-label="Search results" class="flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-sm no-print">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Results</span>
+          <button type="button" onclick="window.print()" class="inline-flex items-center gap-xs min-h-[40px] px-md rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm shadow-sm">
+            <svg class="w-4 h-4 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+            </svg>
+            <span data-design-text-token="label-sm">Print Results</span>
+          </button>
+        </div>
+
+        <article class="bharsha-watermark rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex flex-col gap-xs">
+          <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-center py-md">
+            Enter a name, Beneficiary ID, or Gram Panchayat above to view Karandighi Block records.
+          </div>
+          <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center opacity-70">
+            rajeshshop.in · Karandighi Block, Uttar Dinajpur
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Bar -->
+    <nav aria-label="Quick actions" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface/95 dark:bg-dark-surface/95 border-t border-light-outline dark:border-dark-outline px-md py-sm grid grid-cols-3 gap-xs">
+      <a href="#whatsapp" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+        <svg class="w-5 h-5 text-whatsapp" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">WhatsApp</span>
+      </a>
+      <a href="#maps" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">Directions</span>
+      </a>
+      <button type="button" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99ZM17 19H7V5h10v14Zm-4-7h2l-3 3-3-3h2V8h2v4Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">Install app</span>
+      </button>
+    </nav>
+
+  </div>
+
+
+<script src="demo-nav.js"></script><script src="demo-work.js"></script></body></html>

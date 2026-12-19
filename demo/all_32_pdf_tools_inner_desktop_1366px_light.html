@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Tool Workspace — rajeshshop.in · Desktop (Light)</title>
+  <script src="tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#EA580C',
+        'brand-orange-end': '#F97316',
+        'primary': '#C2410C',
+        'on-primary': '#FFFFFF',
+        'whatsapp': '#22A55B',
+        'whatsapp-bright': '#25D366',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'print-paper': '#FFFFFF',
+        'light-background': '#FFF8F0',
+        'light-background-alt': '#FDF6EC',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#FDF6EC',
+        'light-surface-container-high': '#F7EBDD',
+        'light-on-surface': '#1A120B',
+        'light-on-surface-variant': '#6B5B4C',
+        'light-outline': '#F0E2D0',
+        'light-outline-strong': '#DEC8B0',
+        'light-primary-container': '#FFEDD5',
+        'light-on-primary-container': '#9A3412',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#166534',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-background': '#17110C',
+        'dark-background-alt': '#1C150F',
+        'dark-surface': '#211A15',
+        'dark-surface-container': '#2A211A',
+        'dark-surface-container-high': '#342920',
+        'dark-on-surface': '#FFF6EA',
+        'dark-on-surface-variant': '#CBB79F',
+        'dark-outline': '#3A2C20',
+        'dark-outline-strong': '#523F2F',
+        'dark-primary-container': '#431A07',
+        'dark-on-primary-container': '#FDBA74',
+        'dark-success-container': '#143321',
+        'dark-on-success-container': '#86EFAC',
+        'dark-error-container': '#451A1A',
+        'dark-on-error-container': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'bengali-body': ['15px', { lineHeight: '22px', fontWeight: '500' }],
+        'bengali-label': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'press': '150ms',
+        'surface-enter': '280ms',
+        'state-change': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="demo.css"></head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Desktop Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-background/95 dark:bg-dark-background/95 border-b border-light-outline dark:border-dark-outline">
+      <div class="max-w-[1200px] mx-auto px-xl h-16 flex items-center justify-between gap-lg">
+        <a href="#top" class="flex items-center gap-sm shrink-0">
+          <div class="w-10 h-10 rounded-md bg-gradient-to-br from-primary to-light-on-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+            </svg>
+          </div>
+          <div>
+            <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight">rajeshshop.in</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-tight">Digital Seva Kendra</div>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-lg">
+          <a href="#services" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Print &amp; Photos</a>
+          <a href="#tools" data-design-text-token="label-md" class="font-label text-label-md text-primary dark:text-dark-on-primary-container">PDF Tools (32)</a>
+          <a href="#how" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">How it works</a>
+          <a href="#reviews" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Reviews</a>
+          <a href="#faq" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-sm shrink-0">
+          <button type="button" aria-label="Toggle dark mode" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"></path>
+            </svg>
+          </button>
+          <a href="#whatsapp" class="inline-flex items-center gap-xs h-10 px-md rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-[1200px] w-full mx-auto px-xl py-xl flex flex-col gap-xl">
+
+      <!-- 1. Tool Heading Row: Back + Tool Icon + Tool Name + Description + Switcher (NO X button) -->
+      <section class="flex items-center justify-between gap-lg border-b border-light-outline dark:border-dark-outline pb-lg">
+        <div class="flex items-center gap-md min-w-0">
+          <a href="#pdf-tools" aria-label="Back to PDF tools" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path></svg>
+          </a>
+          <div class="w-12 h-12 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6Z"></path></svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-xs">
+              <h1 id="tool-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface truncate">Merge PDF</h1>
+              <span data-design-text-token="label-sm" class="px-sm py-0.5 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">FREE</span>
+            </div>
+            <p id="tool-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">Combine multiple PDFs into one file</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-sm shrink-0">
+          <label for="tool-selector" class="sr-only">Choose PDF tool (1 to 32)</label>
+          <select id="tool-selector" class="min-h-[44px] px-md rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md"></select>
+        </div>
+      </section>
+
+      <!-- State Switcher -->
+      <div role="group" aria-label="Tool state preview" class="max-w-[520px] grid grid-cols-5 gap-1 p-xs rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+        <button type="button" data-state="empty" class="state-btn min-h-[36px] px-xs rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm">Empty</button>
+        <button type="button" data-state="selected" class="state-btn min-h-[36px] px-xs rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Selected</button>
+        <button type="button" data-state="processing" class="state-btn min-h-[36px] px-xs rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Working</button>
+        <button type="button" data-state="success" class="state-btn min-h-[36px] px-xs rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Success</button>
+        <button type="button" data-state="error" class="state-btn min-h-[36px] px-xs rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Error</button>
+      </div>
+
+      <!-- 2-Column Workspace -->
+      <section class="grid grid-cols-12 gap-xl items-start">
+        <!-- Left (7 cols): Upload / Selected / Processing / Result / Error -->
+        <div class="col-span-7 flex flex-col gap-md">
+          <!-- STATE 1: Empty -->
+          <div id="state-empty">
+            <label for="tool-file-input" class="min-h-[360px] rounded-2xl border-2 border-dashed border-light-outline-strong dark:border-dark-outline-strong bg-light-surface dark:bg-dark-surface p-2xl text-center cursor-pointer shadow-sm flex flex-col items-center justify-center gap-md">
+              <input id="tool-file-input" type="file" class="sr-only">
+              <div class="w-16 h-16 rounded-2xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center">
+                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96ZM14 13v4h-4v-4H7l5-5 5 5h-3Z"></path></svg>
+              </div>
+              <span data-design-text-token="label-lg" class="inline-flex items-center justify-center gap-xs min-h-[48px] px-2xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm">Choose PDF file</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">or drag and drop here</p>
+              <p id="supported-types" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Supported: Multiple PDF files · Max 25 MB</p>
+            </label>
+          </div>
+
+          <!-- STATE 2: Selected -->
+          <div id="state-selected" hidden class="flex flex-col gap-md">
+            <article class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex items-center gap-md">
+              <div class="w-12 h-12 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6Z"></path></svg>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Document_1.pdf</div>
+                <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.2 MB · Ready on your device</p>
+              </div>
+              <button type="button" data-reset-state class="min-h-[40px] px-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Change</button>
+            </article>
+            <div id="tool-options-card" class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex flex-col gap-md"></div>
+            <button id="primary-action-btn" type="button" class="w-full min-h-[48px] px-xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm flex items-center justify-center gap-xs">
+              <span id="primary-action-label" data-design-text-token="label-lg">Merge PDF</span>
+            </button>
+          </div>
+
+          <!-- STATE 3: Processing -->
+          <div id="state-processing" hidden class="min-h-[320px] rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-2xl shadow-sm flex flex-col items-center justify-center text-center gap-md">
+            <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Processing on your device…</div>
+            <div class="w-full max-w-[420px] h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-gradient-to-r from-primary to-light-on-primary-container"></div>
+            </div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">75% · Please wait</p>
+          </div>
+
+          <!-- STATE 4: Success -->
+          <div id="state-success" hidden class="min-h-[320px] rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-2xl shadow-sm flex flex-col items-center justify-center text-center gap-md">
+            <div class="w-16 h-16 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center">
+              <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17Z"></path></svg>
+            </div>
+            <div>
+              <div data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface dark:text-dark-on-surface">Done! Ready to download</div>
+              <p id="result-file-meta" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-xs tabular-nums">Merged_Document.pdf · 1.1 MB</p>
+            </div>
+            <div class="flex items-center gap-md">
+              <button type="button" class="min-h-[48px] px-2xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm">Download</button>
+              <button type="button" data-reset-state class="min-h-[48px] px-xl rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-lg">Do another</button>
+            </div>
+          </div>
+
+          <!-- STATE 5: Error -->
+          <div id="state-error" hidden class="min-h-[320px] rounded-2xl bg-light-error-container dark:bg-dark-error-container border border-error/30 p-2xl text-center flex flex-col items-center justify-center gap-md shadow-sm">
+            <div data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-error-container dark:text-dark-on-error-container">Could not process file</div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-error-container dark:text-dark-on-error-container">Please check the file format or password and try again.</p>
+            <button type="button" data-reset-state class="min-h-[44px] px-xl rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">Try again</button>
+          </div>
+        </div>
+
+        <!-- Right (5 cols): How this tool works + Privacy line -->
+        <div class="col-span-5 flex flex-col gap-md">
+          <section aria-label="How this tool works" class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-xl shadow-sm flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">How this tool works</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">৩টি সহজ ধাপ</span>
+            </div>
+            <ol class="flex flex-col gap-md">
+              <li class="flex items-start gap-md">
+                <span class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-title text-title-md flex items-center justify-center shrink-0">1</span>
+                <div>
+                  <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Choose your file</div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Drop or pick files from your computer.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-md">
+                <span class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-title text-title-md flex items-center justify-center shrink-0">2</span>
+                <div>
+                  <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Pick options &amp; run</div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Everything runs locally inside your browser.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-md">
+                <span class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-title text-title-md flex items-center justify-center shrink-0">3</span>
+                <div>
+                  <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Download &amp; print</div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Save the result or print at Rajesh Shop.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <p data-design-text-token="label-sm" class="text-center font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance">
+            ফাইল আপনার ফোনেই থাকে, সার্ভারে যায় না / Your file stays on your device
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Desktop Footer -->
+    <footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-[1200px] mx-auto px-xl py-lg flex items-center justify-between text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span>rajeshshop.in · Digital Seva Kendra, Karandighi, Uttar Dinajpur</span>
+        <div class="flex items-center gap-lg">
+          <a href="#wifi-send" class="text-light-on-surface dark:text-dark-on-surface">Wi-Fi Send</a>
+          <a href="#counter-login" class="text-light-on-surface dark:text-dark-on-surface">Counter Login</a>
+          <a href="#directions" class="text-light-on-surface dark:text-dark-on-surface">Directions</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var TOOLS = [
+        { s: 'verify-signature', t: 'Verify PDF Signature', d: 'Check Aadhaar & govt e-Sign validity', btn: 'Verify Signature', sup: 'Supported: Signed PDF · Max 25 MB', res: 'Verified · DS UIDAI · Valid', opt: '' },
+        { s: 'merge-pdf', t: 'Merge PDF', d: 'Combine multiple PDFs into one file', btn: 'Merge PDF', sup: 'Supported: Multiple PDF files · Max 25 MB', res: 'Merged_Document.pdf · 1.1 MB', opt: 'merge' },
+        { s: 'compress-pdf', t: 'Compress PDF', d: 'Shrink PDF size under 200 KB for portals', btn: 'Compress PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Compressed_184KB.pdf · 184 KB', opt: 'compress' },
+        { s: 'jpg-to-pdf', t: 'JPG to PDF', d: 'Turn phone photos into a single PDF', btn: 'Convert to PDF', sup: 'Supported: JPG, JPEG · Max 25 MB', res: 'Photos_Combined.pdf · 840 KB', opt: 'page' },
+        { s: 'split-pdf', t: 'Split PDF', d: 'Separate one PDF into multiple files', btn: 'Split PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Split_Pages_1-3.pdf · 390 KB', opt: 'range' },
+        { s: 'pdf-to-jpg', t: 'PDF to JPG', d: 'Export PDF pages as crisp images', btn: 'Convert to JPG', sup: 'Supported: PDF · Max 25 MB', res: 'Pages_JPG_Pack.zip · 1.4 MB', opt: 'quality' },
+        { s: 'unlock-pdf', t: 'Unlock PDF', d: 'Remove Aadhaar or bank PDF password', btn: 'Unlock PDF', sup: 'Supported: Locked PDF · Max 25 MB', res: 'Unlocked_Document.pdf · 504 KB', opt: 'password' },
+        { s: 'scan-to-pdf', t: 'Scan to PDF', d: 'Capture paper pages straight to PDF', btn: 'Save Scan PDF', sup: 'Supported: Camera / JPG · Max 25 MB', res: 'Scanned_A4.pdf · 620 KB', opt: 'page' },
+        { s: 'fill-pdf', t: 'Fill PDF', d: 'Fill out PDF forms before printing', btn: 'Save Filled PDF', sup: 'Supported: PDF form · Max 25 MB', res: 'Filled_Form.pdf · 490 KB', opt: '' },
+        { s: 'pdf-to-word', t: 'PDF to Word', d: 'Extract editable text to DOCX', btn: 'Convert to Word', sup: 'Supported: PDF · Max 25 MB', res: 'Document.docx · 310 KB', opt: '' },
+        { s: 'word-to-pdf', t: 'Word to PDF', d: 'Convert DOCX documents for printing', btn: 'Convert to PDF', sup: 'Supported: DOC, DOCX · Max 25 MB', res: 'Document.pdf · 410 KB', opt: '' },
+        { s: 'edit-pdf', t: 'Edit PDF', d: 'Add text, highlights & edits to PDF', btn: 'Save Edited PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Edited_Document.pdf · 612 KB', opt: '' },
+        { s: 'remove-pages', t: 'Remove Pages', d: 'Delete unwanted pages before printing', btn: 'Remove Pages', sup: 'Supported: PDF · Max 25 MB', res: 'Trimmed_Document.pdf · 420 KB', opt: 'range' },
+        { s: 'reorder-pages', t: 'Reorder Pages', d: 'Arrange PDF pages in any order', btn: 'Save New Order', sup: 'Supported: PDF · Max 25 MB', res: 'Reordered.pdf · 510 KB', opt: 'range' },
+        { s: 'rotate-pdf', t: 'Rotate PDF', d: 'Fix sideways or upside-down pages', btn: 'Rotate PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Rotated_90.pdf · 510 KB', opt: 'rotate' },
+        { s: 'extract-pages', t: 'Extract Pages', d: 'Save selected pages as a new PDF', btn: 'Extract Pages', sup: 'Supported: PDF · Max 25 MB', res: 'Extracted_Pages.pdf · 260 KB', opt: 'range' },
+        { s: 'crop-pdf', t: 'Crop PDF', d: 'Trim extra margins for clean A4 print', btn: 'Crop PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Cropped_A4.pdf · 480 KB', opt: 'margin' },
+        { s: 'png-to-pdf', t: 'PNG to PDF', d: 'Convert PNG screenshots into PDF', btn: 'Convert to PDF', sup: 'Supported: PNG · Max 25 MB', res: 'Screenshots.pdf · 720 KB', opt: 'page' },
+        { s: 'excel-to-pdf', t: 'Excel to PDF', d: 'Format spreadsheets for A4 printing', btn: 'Convert to PDF', sup: 'Supported: XLS, XLSX · Max 25 MB', res: 'Sheet_A4.pdf · 340 KB', opt: 'page' },
+        { s: 'ppt-to-pdf', t: 'PPT to PDF', d: 'Convert presentation slides to PDF', btn: 'Convert to PDF', sup: 'Supported: PPT, PPTX · Max 25 MB', res: 'Slides.pdf · 920 KB', opt: '' },
+        { s: 'html-to-pdf', t: 'HTML to PDF', d: 'Save web pages as clean PDF files', btn: 'Convert to PDF', sup: 'Supported: HTML, HTM · Max 25 MB', res: 'Webpage.pdf · 280 KB', opt: 'page' },
+        { s: 'text-to-pdf', t: 'Text to PDF', d: 'Turn plain text notes into a PDF', btn: 'Convert to PDF', sup: 'Supported: TXT · Max 10 MB', res: 'Notes.pdf · 95 KB', opt: 'page' },
+        { s: 'pdf-to-pdfa', t: 'PDF to PDF/A', d: 'Archive-ready government portal format', btn: 'Convert to PDF/A', sup: 'Supported: PDF · Max 25 MB', res: 'Archive_PDFA.pdf · 540 KB', opt: '' },
+        { s: 'repair-pdf', t: 'Repair PDF', d: 'Fix damaged or unreadable PDF files', btn: 'Repair PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Repaired.pdf · 495 KB', opt: '' },
+        { s: 'grayscale-pdf', t: 'Grayscale PDF', d: 'Convert colour PDF for ₹5 B&W print', btn: 'Convert to B&W', sup: 'Supported: PDF · Max 25 MB', res: 'Grayscale_BW.pdf · 360 KB', opt: '' },
+        { s: 'flatten-pdf', t: 'Flatten PDF', d: 'Lock form fields before printing', btn: 'Flatten PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Flattened_Print.pdf · 450 KB', opt: '' },
+        { s: 'sign-pdf', t: 'Sign PDF', d: 'Add your signature or stamp to PDF', btn: 'Sign PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Signed_Document.pdf · 530 KB', opt: '' },
+        { s: 'protect-pdf', t: 'Protect PDF', d: 'Lock your PDF with a strong password', btn: 'Protect PDF', sup: 'Supported: PDF · Max 25 MB', res: 'Protected.pdf · 515 KB', opt: 'password' },
+        { s: 'redact-pdf', t: 'Redact PDF', d: 'Hide sensitive numbers before sharing', btn: 'Apply Redaction', sup: 'Supported: PDF · Max 25 MB', res: 'Redacted.pdf · 500 KB', opt: '' },
+        { s: 'add-page-numbers', t: 'Add Page Numbers', d: 'Number pages for college or court files', btn: 'Add Page Numbers', sup: 'Supported: PDF · Max 25 MB', res: 'Numbered.pdf · 515 KB', opt: 'numbers' },
+        { s: 'add-watermark', t: 'Add Watermark', d: 'Stamp text or mark across PDF pages', btn: 'Add Watermark', sup: 'Supported: PDF · Max 25 MB', res: 'Watermarked.pdf · 535 KB', opt: 'watermark' },
+        { s: 'resize-to-a4', t: 'Resize to A4', d: 'Scale any page to exact A4 print size', btn: 'Resize to A4', sup: 'Supported: PDF · Max 25 MB', res: 'Resized_A4.pdf · 490 KB', opt: 'margin' }
+      ];
+      var OPTION_HTML = {
+        merge: '<div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Merge order</div><p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Files will be joined in order: 1. Document_1.pdf, 2. Document_2.pdf</p>',
+        compress: '<div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Compression quality</div><div class="grid grid-cols-3 gap-xs"><button type="button" class="min-h-[40px] px-xs rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm">Under 200 KB</button><button type="button" class="min-h-[40px] px-xs rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">Balanced</button><button type="button" class="min-h-[40px] px-xs rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">High</button></div>',
+        range: '<label for="opt-range" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Page range</label><input id="opt-range" type="text" value="1-3, 5" class="w-full min-h-[44px] px-md rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-body text-body-md tabular-nums">',
+        rotate: '<div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Rotate angle</div><div class="grid grid-cols-3 gap-xs"><button type="button" class="min-h-[40px] rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm">90° Right</button><button type="button" class="min-h-[40px] rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">180°</button><button type="button" class="min-h-[40px] rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">270° Left</button></div>',
+        password: '<label for="opt-pass" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">PDF Password</label><input id="opt-pass" type="password" placeholder="Enter password" class="w-full min-h-[44px] px-md rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-body text-body-md">',
+        watermark: '<label for="opt-wm" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Watermark text</label><input id="opt-wm" type="text" value="CONFIDENTIAL" class="w-full min-h-[44px] px-md rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-body text-body-md">',
+        numbers: '<div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Number position</div><div class="grid grid-cols-3 gap-xs"><button type="button" class="min-h-[40px] rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm">Bottom Center</button><button type="button" class="min-h-[40px] rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">Bottom Right</button><button type="button" class="min-h-[40px] rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">Top Right</button></div>',
+        page: '<div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Page size</div><div class="grid grid-cols-2 gap-xs"><button type="button" class="min-h-[40px] rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm">A4 Portrait</button><button type="button" class="min-h-[40px] rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">A4 Landscape</button></div>',
+        quality: '<div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Image quality</div><div class="grid grid-cols-2 gap-xs"><button type="button" class="min-h-[40px] rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm">High (300 DPI)</button><button type="button" class="min-h-[40px] rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong font-label text-label-sm">Standard (150 DPI)</button></div>',
+        margin: '<div class="flex items-center justify-between"><span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Fit to A4 with safe print margin</span><input type="checkbox" checked class="w-5 h-5 rounded text-primary"></div>'
+      };
+      var selector = document.getElementById('tool-selector');
+      TOOLS.forEach(function (tool, idx) {
+        var opt = document.createElement('option');
+        opt.value = tool.s;
+        opt.textContent = (idx + 1) + '. ' + tool.t;
+        selector.appendChild(opt);
+      });
+      selector.value = 'merge-pdf';
+      function applyTool(slug) {
+        var tool = TOOLS.find(function (x) { return x.s === slug; }) || TOOLS[1];
+        document.getElementById('tool-title').textContent = tool.t;
+        document.getElementById('tool-desc').textContent = tool.d;
+        document.getElementById('supported-types').textContent = tool.sup;
+        document.getElementById('primary-action-label').textContent = tool.btn;
+        document.getElementById('result-file-meta').textContent = tool.res;
+        var optCard = document.getElementById('tool-options-card');
+        if (tool.opt && OPTION_HTML[tool.opt]) {
+          optCard.innerHTML = OPTION_HTML[tool.opt];
+          optCard.hidden = false;
+        } else {
+          optCard.innerHTML = '';
+          optCard.hidden = true;
+        }
+      }
+      selector.addEventListener('change', function () { applyTool(selector.value); });
+      applyTool('merge-pdf');
+
+      var panels = {
+        empty: document.getElementById('state-empty'),
+        selected: document.getElementById('state-selected'),
+        processing: document.getElementById('state-processing'),
+        success: document.getElementById('state-success'),
+        error: document.getElementById('state-error')
+      };
+      function setState(next) {
+        Object.keys(panels).forEach(function (k) {
+          if (panels[k]) panels[k].hidden = k !== next;
+        });
+        document.querySelectorAll('.state-btn').forEach(function (btn) {
+          var active = btn.getAttribute('data-state') === next;
+          btn.className = active
+            ? 'state-btn min-h-[36px] px-xs rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm'
+            : 'state-btn min-h-[36px] px-xs rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-label-sm';
+        });
+      }
+      document.querySelectorAll('.state-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () { setState(btn.getAttribute('data-state')); });
+      });
+      document.querySelectorAll('[data-reset-state]').forEach(function (btn) {
+        btn.addEventListener('click', function () { setState('empty'); });
+      });
+      document.getElementById('tool-file-input').addEventListener('change', function () { setState('selected'); });
+      document.getElementById('primary-action-btn').addEventListener('click', function () {
+        setState('processing');
+        setTimeout(function () { setState('success'); }, 900);
+      });
+    })();
+  </script>
+
+
+<script src="demo-nav.js"></script><script src="demo-work.js"></script></body></html>

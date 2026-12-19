@@ -1,0 +1,392 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify PDF Signature — rajeshshop.in · Digital Seva Kendra</title>
+  <script src="tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#EA580C',
+        'brand-orange-end': '#F97316',
+        'primary': '#C2410C',
+        'on-primary': '#FFFFFF',
+        'whatsapp': '#22A55B',
+        'whatsapp-bright': '#25D366',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'print-paper': '#FFFFFF',
+        'light-background': '#FFF8F0',
+        'light-background-alt': '#FDF6EC',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#FDF6EC',
+        'light-surface-container-high': '#F7EBDD',
+        'light-on-surface': '#1A120B',
+        'light-on-surface-variant': '#6B5B4C',
+        'light-outline': '#F0E2D0',
+        'light-outline-strong': '#DEC8B0',
+        'light-primary-container': '#FFEDD5',
+        'light-on-primary-container': '#9A3412',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#166534',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-background': '#17110C',
+        'dark-background-alt': '#1C150F',
+        'dark-surface': '#211A15',
+        'dark-surface-container': '#2A211A',
+        'dark-surface-container-high': '#342920',
+        'dark-on-surface': '#FFF6EA',
+        'dark-on-surface-variant': '#CBB79F',
+        'dark-outline': '#3A2C20',
+        'dark-outline-strong': '#523F2F',
+        'dark-primary-container': '#431A07',
+        'dark-on-primary-container': '#FDBA74',
+        'dark-success-container': '#143321',
+        'dark-on-success-container': '#86EFAC',
+        'dark-error-container': '#451A1A',
+        'dark-on-error-container': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'bengali-body': ['15px', { lineHeight: '22px', fontWeight: '500' }],
+        'bengali-label': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'press': '150ms',
+        'surface-enter': '280ms',
+        'state-change': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="demo.css"></head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto flex flex-col pb-[84px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Top Bar: Back + Tool Icon + Title + One-line Description (NO X button) -->
+    <header class="sticky top-0 z-30 bg-light-background/95 dark:bg-dark-background/95 border-b border-light-outline dark:border-dark-outline px-md py-md flex items-center gap-sm">
+      <a href="#pdf-tools" aria-label="Back to PDF tools" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path>
+        </svg>
+      </a>
+
+      <div class="w-10 h-10 rounded-lg bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8Z"></path>
+        </svg>
+      </div>
+
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center gap-xs">
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface leading-tight truncate">Verify PDF Signature</h1>
+          <span data-design-text-token="label-sm" class="px-sm py-0.5 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">FREE</span>
+        </div>
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-tight truncate">Check Aadhaar &amp; govt e-Sign validity</p>
+      </div>
+    </header>
+
+    <main class="flex-1 px-lg pt-lg flex flex-col gap-lg">
+
+      <!-- State Switcher -->
+      <div role="group" aria-label="Tool state preview" class="grid grid-cols-5 gap-1 p-xs rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+        <button type="button" data-state="empty" class="state-btn min-h-[36px] px-1 rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-[11px] shadow-sm">Empty</button>
+        <button type="button" data-state="selected" class="state-btn min-h-[36px] px-1 rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-[11px]">Selected</button>
+        <button type="button" data-state="processing" class="state-btn min-h-[36px] px-1 rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-[11px]">Checking</button>
+        <button type="button" data-state="success" class="state-btn min-h-[36px] px-1 rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-[11px]">Result</button>
+        <button type="button" data-state="error" class="state-btn min-h-[36px] px-1 rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-[11px]">Error</button>
+      </div>
+
+      <!-- STATE 1: Empty Upload Box -->
+      <section id="state-empty" aria-label="Upload signed PDF">
+        <label for="signed-pdf-input" class="block rounded-2xl border-2 border-dashed border-light-outline-strong dark:border-dark-outline-strong bg-light-surface dark:bg-dark-surface p-xl text-center cursor-pointer shadow-sm">
+          <input id="signed-pdf-input" type="file" accept="application/pdf" class="sr-only">
+          <div class="w-14 h-14 mx-auto rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center mb-md">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96ZM14 13v4h-4v-4H7l5-5 5 5h-3Z"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="label-lg" class="inline-flex items-center justify-center gap-xs min-h-[48px] px-xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6Zm2 16H8v-2h8v2Zm0-4H8v-2h8v2Zm-3-5V3.5L18.5 9H13Z"></path>
+            </svg>
+            Choose PDF file
+          </span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-md">or drag and drop here</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-xs">Supported: PDF (e-Aadhaar, PAN, Income / Caste certificate) · Max 25 MB</p>
+        </label>
+      </section>
+
+      <!-- STATE 2: File Selected + Primary Action -->
+      <section id="state-selected" hidden class="flex flex-col gap-md">
+        <article class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex items-center gap-md">
+          <div class="w-11 h-11 rounded-lg bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6Zm2 16H8v-2h8v2Zm0-4H8v-2h8v2Zm-3-5V3.5L18.5 9H13Z"></path>
+            </svg>
+          </div>
+          <div class="min-w-0 flex-1">
+            <div id="selected-file-label" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">e-Aadhaar_Rajesh.pdf</div>
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">428 KB · Digital signature detected</p>
+          </div>
+          <button type="button" data-reset-state class="min-h-[36px] px-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Change</button>
+        </article>
+
+        <button id="verify-action-btn" type="button" class="w-full min-h-[48px] px-xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm flex items-center justify-center gap-xs">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8Z"></path>
+          </svg>
+          <span data-design-text-token="label-lg">Verify Signature</span>
+        </button>
+      </section>
+
+      <!-- STATE 3: Processing with Progress -->
+      <section id="state-processing" hidden class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-xl shadow-sm flex flex-col items-center text-center gap-md">
+        <div class="w-12 h-12 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center animate-pulse">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4Z"></path>
+          </svg>
+        </div>
+        <div class="w-full flex flex-col gap-xs">
+          <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Checking embedded certificate…</div>
+          <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+            <div class="h-full w-2/3 rounded-full bg-gradient-to-r from-primary to-light-on-primary-container"></div>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">68% · Reading signer &amp; hash</p>
+        </div>
+      </section>
+
+      <!-- STATE 4: Result Card (Signer Name, Date, Valid/Invalid Badge, Download + Do Another) -->
+      <section id="state-success" hidden class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-sm">
+          <div class="flex items-center gap-sm">
+            <div class="w-10 h-10 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17Z"></path>
+              </svg>
+            </div>
+            <div>
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Signature Verified</div>
+              <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Document has not been modified</p>
+            </div>
+          </div>
+          <span id="sig-status-badge" data-design-text-token="label-sm" class="px-md py-1 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">VALID</span>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline p-md flex flex-col gap-xs">
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Signer name</span>
+            <span data-design-text-token="label-md" class="font-title text-label-md text-light-on-surface dark:text-dark-on-surface text-right">DS UNIQUE IDENTIFICATION AUTHORITY</span>
+          </div>
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Signed date</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface tabular-nums">14 Nov 2026 · 11:42 IST</span>
+          </div>
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">File</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">e-Aadhaar_Rajesh.pdf · 428 KB</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-sm">
+          <button type="button" class="min-h-[48px] px-md rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-md shadow-sm flex items-center justify-center gap-xs">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M5 20h14v-2H5v2Zm7-18v10.17l3.59-3.58L17 10l-5 5-5-5 1.41-1.41L11 12.17V2h1Z"></path>
+            </svg>
+            <span data-design-text-token="label-md">Download</span>
+          </button>
+          <button type="button" data-reset-state class="min-h-[48px] px-md rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+            <span data-design-text-token="label-md">Do another</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STATE 5: Error -->
+      <section id="state-error" hidden class="rounded-2xl bg-light-error-container dark:bg-dark-error-container border border-error/30 p-xl text-center flex flex-col items-center gap-md shadow-sm">
+        <div class="w-12 h-12 rounded-full bg-error text-on-error flex items-center justify-center">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm1 15h-2v-2h2v2Zm0-4h-2V7h2v6Z"></path>
+          </svg>
+        </div>
+        <div>
+          <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-error-container dark:text-dark-on-error-container">No digital signature found</div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-error-container dark:text-dark-on-error-container mt-xs">This PDF has no embedded signature or is password-locked. Unlock it first, then try again.</p>
+        </div>
+        <button type="button" data-reset-state class="min-h-[44px] px-xl rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">Try another PDF</span>
+        </button>
+      </section>
+
+      <!-- 6. How This Tool Works (3 short steps) -->
+      <section aria-label="How this tool works" class="rounded-2xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline p-lg shadow-sm flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-sm">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">How this tool works</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">৩টি সহজ ধাপ</span>
+        </div>
+
+        <ol class="flex flex-col gap-md">
+          <li class="flex items-start gap-md">
+            <span class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-title text-title-md flex items-center justify-center shrink-0">1</span>
+            <div class="min-w-0">
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Choose any signed PDF</div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Pick e-Aadhaar, PAN, or certificate PDFs with a digital signature.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-md">
+            <span class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-title text-title-md flex items-center justify-center shrink-0">2</span>
+            <div class="min-w-0">
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Inspect signer &amp; integrity</div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Reads the embedded certificate, date, and checks if the PDF was altered.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-md">
+            <span class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-title text-title-md flex items-center justify-center shrink-0">3</span>
+            <div class="min-w-0">
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Download report or print</div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Save the verification result or print the validated document at the counter.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Disclaimer Line at Bottom -->
+      <section aria-label="Disclaimer" class="rounded-xl bg-light-primary-container/60 dark:bg-dark-primary-container/60 border border-light-outline-strong dark:border-dark-outline-strong p-md flex items-start gap-sm">
+        <svg class="w-5 h-5 text-light-on-primary-container dark:text-dark-on-primary-container shrink-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"></path>
+        </svg>
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">
+          Independent verification tool — not affiliated with UIDAI, CCA, or any government portal.
+        </p>
+      </section>
+
+      <!-- 7. Privacy Line -->
+      <p data-design-text-token="label-sm" class="text-center font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pb-md text-balance">
+        ফাইল আপনার ফোনেই থাকে, সার্ভারে যায় না / Your file stays on your device
+      </p>
+
+    </main>
+
+    <!-- Fixed Bottom Bar -->
+    <nav aria-label="Quick actions" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface/95 dark:bg-dark-surface/95 border-t border-light-outline dark:border-dark-outline px-md py-sm grid grid-cols-3 gap-xs">
+      <a href="#whatsapp" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+        <svg class="w-5 h-5 text-whatsapp" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">WhatsApp</span>
+      </a>
+      <a href="#maps" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">Directions</span>
+      </a>
+      <button type="button" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99ZM17 19H7V5h10v14Zm-4-7h2l-3 3-3-3h2V8h2v4Z"></path>
+        </svg>
+        <span data-design-text-token="label-sm">Install app</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var panels = {
+        empty: document.getElementById('state-empty'),
+        selected: document.getElementById('state-selected'),
+        processing: document.getElementById('state-processing'),
+        success: document.getElementById('state-success'),
+        error: document.getElementById('state-error')
+      };
+      function setState(next) {
+        Object.keys(panels).forEach(function (k) {
+          if (panels[k]) panels[k].hidden = k !== next;
+        });
+        document.querySelectorAll('.state-btn').forEach(function (btn) {
+          var active = btn.getAttribute('data-state') === next;
+          btn.className = active
+            ? 'state-btn min-h-[36px] px-1 rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-[11px] shadow-sm'
+            : 'state-btn min-h-[36px] px-1 rounded-md text-light-on-surface dark:text-dark-on-surface font-label text-[11px]';
+        });
+      }
+      document.querySelectorAll('.state-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () { setState(btn.getAttribute('data-state')); });
+      });
+      document.querySelectorAll('[data-reset-state]').forEach(function (btn) {
+        btn.addEventListener('click', function () { setState('empty'); });
+      });
+      var fileInput = document.getElementById('signed-pdf-input');
+      var fileLabel = document.getElementById('selected-file-label');
+      if (fileInput) {
+        fileInput.addEventListener('change', function () {
+          if (fileInput.files && fileInput.files[0] && fileLabel) {
+            fileLabel.textContent = fileInput.files[0].name;
+          }
+          setState('selected');
+        });
+      }
+      var actionBtn = document.getElementById('verify-action-btn');
+      if (actionBtn) {
+        actionBtn.addEventListener('click', function () {
+          setState('processing');
+          setTimeout(function () { setState('success'); }, 900);
+        });
+      }
+    })();
+  </script>
+
+
+<script src="demo-nav.js"></script><script src="demo-work.js"></script></body></html>

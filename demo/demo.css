@@ -1,0 +1,8 @@
+.demo-banner{position:sticky;top:0;z-index:9999;background:#EA580C;color:#fff;text-align:center;font:700 14px/1.35 Figtree,'Hind Siliguri',sans-serif;padding:8px 12px}
+.demo-banner small{display:block;font-weight:600;opacity:.92;font-size:12px}
+#demo-theme{position:fixed;right:14px;bottom:92px;z-index:9999;width:48px;height:48px;border-radius:9999px;border:2px solid #EA580C;background:#211A15;color:#FFF6EA;font-size:20px;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer}
+#demo-toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%) translateY(20px);z-index:10000;background:#1A120B;color:#FFF6EA;border:1px solid #EA580C;border-radius:14px;padding:12px 16px;font:600 14px/1.4 Figtree,'Hind Siliguri',sans-serif;max-width:88vw;text-align:center;opacity:0;pointer-events:none;transition:.25s}
+#demo-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+[role="tablist"]{overflow-x:auto!important;scrollbar-width:none}
+[role="tablist"]::-webkit-scrollbar{display:none}
+[role="tablist"]>*{flex:0 0 auto!important;white-space:nowrap!important}

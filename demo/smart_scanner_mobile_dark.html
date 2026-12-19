@@ -1,0 +1,728 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Scanner (5 Steps) — rajeshshop.in · Digital Seva Kendra</title>
+  <script src="tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#EA580C',
+        'brand-orange-end': '#F97316',
+        'primary': '#C2410C',
+        'on-primary': '#FFFFFF',
+        'whatsapp': '#22A55B',
+        'whatsapp-bright': '#25D366',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'print-paper': '#FFFFFF',
+        'light-background': '#FFF8F0',
+        'light-background-alt': '#FDF6EC',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#FDF6EC',
+        'light-surface-container-high': '#F7EBDD',
+        'light-on-surface': '#1A120B',
+        'light-on-surface-variant': '#6B5B4C',
+        'light-outline': '#F0E2D0',
+        'light-outline-strong': '#DEC8B0',
+        'light-primary-container': '#FFEDD5',
+        'light-on-primary-container': '#9A3412',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#166534',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'dark-background': '#17110C',
+        'dark-background-alt': '#1C150F',
+        'dark-surface': '#211A15',
+        'dark-surface-container': '#2A211A',
+        'dark-surface-container-high': '#342920',
+        'dark-on-surface': '#FFF6EA',
+        'dark-on-surface-variant': '#CBB79F',
+        'dark-outline': '#3A2C20',
+        'dark-outline-strong': '#523F2F',
+        'dark-primary-container': '#431A07',
+        'dark-on-primary-container': '#FDBA74',
+        'dark-success-container': '#143321',
+        'dark-on-success-container': '#86EFAC',
+        'dark-error-container': '#451A1A',
+        'dark-on-error-container': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'bengali-body': ['15px', { lineHeight: '22px', fontWeight: '500' }],
+        'bengali-label': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'press': '150ms',
+        'surface-enter': '280ms',
+        'state-change': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'surface-enter': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="demo.css"></head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto flex flex-col pb-[84px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-background/95 dark:bg-dark-background/95 border-b border-light-outline dark:border-dark-outline px-lg py-md flex items-center justify-between gap-sm">
+      <a href="#top" class="flex items-center gap-sm min-w-0">
+        <div class="w-10 h-10 rounded-md bg-gradient-to-br from-primary to-light-on-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm relative">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight truncate">rajeshshop.in</div>
+          <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-tight truncate">Digital Seva Kendra</div>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-xs shrink-0">
+        <button type="button" aria-label="Cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2ZM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0 0 20 4H5.21l-.94-2H1Zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2Z"></path>
+          </svg>
+          <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary text-[10px] font-label flex items-center justify-center tabular-nums">1</span>
+        </button>
+        <button type="button" aria-label="Toggle dark mode" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="inline-flex items-center gap-xs h-10 px-md rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">EN ▾ / বাংলা ▾</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 px-lg pt-md flex flex-col gap-lg">
+
+      <!-- Sticky Service Tab Bar -->
+      <div class="sticky top-16 z-20 -mx-lg px-lg py-xs bg-light-background/95 dark:bg-dark-background/95">
+        <div role="tablist" aria-label="Print shop services" class="flex items-center gap-xs p-xs rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline overflow-x-auto no-scrollbar">
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"></path>
+            </svg>
+            <span class="font-label text-label-md">Document Print</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4Zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4Z"></path>
+            </svg>
+            <span class="font-label text-label-md">Passport Photo</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm-9 3.5c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2Zm4 8.5H7v-.75c0-1.33 2.67-2 4-2s4 .67 4 2V16Zm4-2h-3v-1.5h3V14Zm0-3h-3V9.5h3V11Z"></path>
+            </svg>
+            <span class="font-label text-label-md">ID Card-PVC</span>
+          </button>
+          <button role="tab" aria-selected="true" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary shadow-sm">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4 6h16V4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16v-2H4V6Zm16 5h-8v2h8v-2Zm0 4h-8v2h8v-2Z"></path>
+            </svg>
+            <span class="font-label text-label-md">Scanner</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 inline-flex items-center gap-xs min-h-[44px] px-md py-sm rounded-md text-light-on-surface dark:text-dark-on-surface">
+            <svg class="w-4 h-4 shrink-0 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 7V3.5L18.5 9H13Z"></path>
+            </svg>
+            <span class="font-label text-label-md">PDF Tools</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Top Step Bar: "Smart Scanner, Step X / 5" + Progress Bar + Back Button -->
+      <section class="p-md rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline shadow-sm flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-sm">
+          <button id="btn-global-back" type="button" class="inline-flex items-center gap-1 min-h-[36px] px-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2Z"></path>
+            </svg>
+            <span>Back</span>
+          </button>
+          <div id="step-counter-label" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface tabular-nums">Smart Scanner, Step 1 / 5</div>
+          <span class="px-sm py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm tabular-nums">₹10/pg</span>
+        </div>
+        <div class="w-full h-2 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container overflow-hidden">
+          <div id="step-progress-bar" class="h-full w-1/5 rounded-full bg-gradient-to-r from-primary to-light-on-primary-container transition-all duration-300"></div>
+        </div>
+        <div class="grid grid-cols-5 gap-1">
+          <button type="button" data-jump="1" class="jump-btn py-1 rounded text-[11px] font-label bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">1 Type</button>
+          <button type="button" data-jump="2" class="jump-btn py-1 rounded text-[11px] font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">2 Front</button>
+          <button type="button" data-jump="3" class="jump-btn py-1 rounded text-[11px] font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">3 Back</button>
+          <button type="button" data-jump="4" class="jump-btn py-1 rounded text-[11px] font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">4 Clean</button>
+          <button type="button" data-jump="5" class="jump-btn py-1 rounded text-[11px] font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">5 A4 PDF</button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- STEP 1: WHAT ARE YOU SCANNING?                            -->
+      <!-- ========================================================= -->
+      <section id="step-1" class="flex flex-col gap-md">
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">What are you scanning?</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">আপনি কী স্ক্যান করছেন? · Choose document layout</p>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <!-- Option 1: ID Card -->
+          <button type="button" data-doc="id-card" class="doc-card w-full p-lg rounded-xl bg-light-surface dark:bg-dark-surface border-2 border-primary dark:border-dark-on-primary-container text-left flex items-center gap-md shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm-9 3.5c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2Zm4 8.5H7v-.75c0-1.33 2.67-2 4-2s4 .67 4 2V16Zm4-2h-3v-1.5h3V14Zm0-3h-3V9.5h3V11Z"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">ID Card</div>
+              <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Aadhaar · PAN · Voter · DL — front &amp; back side-by-side on one A4 page</p>
+            </div>
+          </button>
+
+          <!-- Option 2: Certificate -->
+          <button type="button" data-doc="certificate" class="doc-card w-full p-lg rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-left flex items-center gap-md shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6Zm2 16H8v-2h8v2Zm0-4H8v-2h8v2Zm-3-5V3.5L18.5 9H13Z"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Certificate</div>
+              <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Full A4 document — marksheet, certificate, letter (1 side only)</p>
+            </div>
+          </button>
+
+          <!-- Option 3: Admit Card / Marksheet -->
+          <button type="button" data-doc="admit-card" class="doc-card w-full p-lg rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-left flex items-center gap-md shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-light-primary-container dark:bg-dark-primary-container text-primary dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2Zm-2 8H7V9h10v2Zm0 4H7v-2h10v2Z"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Admit Card / Marksheet</div>
+              <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Half page — front on top half, back on bottom half of one A4 page</p>
+            </div>
+          </button>
+
+          <!-- Option 4: Auto Detect -->
+          <button type="button" data-doc="auto" class="doc-card w-full p-lg rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-left flex items-center gap-md shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-1 14-4-4 1.41-1.41L11 13.17l4.59-4.59L17 10Z"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Auto Detect</div>
+              <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">System automatically detects document proportions</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- STEP 2: SCAN THE FRONT SIDE                               -->
+      <!-- ========================================================= -->
+      <section id="step-2" hidden class="flex flex-col gap-md">
+        <div class="text-center">
+          <h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">সামনের পেজটা frame-এর ভিতরে রাখুন</h2>
+          <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Place the front side inside the frame</p>
+        </div>
+
+        <!-- Camera Viewfinder with Live Edge Detection -->
+        <div class="relative aspect-[3/4] rounded-2xl bg-dark-background border border-dark-outline p-lg flex items-center justify-center overflow-hidden shadow-md">
+          <div class="absolute top-3 left-3 px-sm py-1 rounded-full bg-dark-surface/90 text-dark-on-surface font-label text-[11px] flex items-center gap-1">
+            <span class="w-2 h-2 rounded-full bg-whatsapp-bright"></span>
+            <span>Auto edge detect ON</span>
+          </div>
+
+          <!-- Highlighted Document Corners -->
+          <div class="relative w-full aspect-[4/3] rounded-md border-2 border-dashed border-primary bg-print-paper/95 p-md flex flex-col justify-between shadow-lg">
+            <span class="absolute -top-1.5 -left-1.5 w-4 h-4 border-t-4 border-l-4 border-primary"></span>
+            <span class="absolute -top-1.5 -right-1.5 w-4 h-4 border-t-4 border-r-4 border-primary"></span>
+            <span class="absolute -bottom-1.5 -left-1.5 w-4 h-4 border-b-4 border-l-4 border-primary"></span>
+            <span class="absolute -bottom-1.5 -right-1.5 w-4 h-4 border-b-4 border-r-4 border-primary"></span>
+            <div class="flex items-center justify-between">
+              <div class="h-2 w-16 rounded bg-primary"></div>
+              <span class="font-label text-[10px] text-primary font-bold">FRONT</span>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="h-2 w-4/5 rounded bg-light-on-surface/80"></div>
+              <div class="h-1.5 w-3/5 rounded bg-light-on-surface-variant/40"></div>
+              <div class="h-1.5 w-2/3 rounded bg-light-on-surface-variant/40"></div>
+            </div>
+            <div class="h-2 w-1/3 rounded bg-light-on-surface/60"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-sm">
+          <button id="s2-take" type="button" class="min-h-[48px] px-md rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-md shadow-sm inline-flex items-center justify-center gap-xs">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9 2 7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9Zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5Z"></path>
+            </svg>
+            <span>Take Photo</span>
+          </button>
+          <button id="s2-gallery" type="button" class="min-h-[48px] px-md rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md inline-flex items-center justify-center gap-xs">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2ZM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5Z"></path>
+            </svg>
+            <span>Gallery</span>
+          </button>
+        </div>
+
+        <button id="btn-show-blur-error" type="button" class="text-label-sm font-label text-error underline underline-offset-2 text-center">
+          Preview &#34;Not clear&#34; error state
+        </button>
+      </section>
+
+      <!-- ERROR STATE: NOT CLEAR -->
+      <section id="step-error" hidden class="flex flex-col gap-md">
+        <article class="p-xl rounded-xl bg-light-error-container dark:bg-dark-error-container border border-error/30 flex flex-col items-center text-center gap-md shadow-sm">
+          <div class="w-14 h-14 rounded-full bg-error text-on-error flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2Zm1 15h-2v-2h2v2Zm0-4h-2V7h2v6Z"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-title text-title-lg text-light-on-error-container dark:text-dark-on-error-container">পরিষ্কার বোঝা যাচ্ছে না</h2>
+            <p class="font-body text-body-md text-light-on-error-container dark:text-dark-on-error-container">Not clear, please scan again in good light</p>
+          </div>
+          <button id="btn-error-rescan" type="button" class="w-full min-h-[48px] px-xl rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-lg shadow-sm">
+            Scan Again / আবার স্ক্যান করুন
+          </button>
+        </article>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- STEP 3: SCAN THE BACK SIDE                                -->
+      <!-- ========================================================= -->
+      <section id="step-3" hidden class="flex flex-col gap-md">
+        <div class="text-center">
+          <h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">এবার পিছনের পেজ</h2>
+          <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Now the back side</p>
+        </div>
+
+        <!-- Camera Viewfinder + Front Thumbnail in Corner -->
+        <div class="relative aspect-[3/4] rounded-2xl bg-dark-background border border-dark-outline p-lg flex items-center justify-center overflow-hidden shadow-md">
+          <!-- Front Scan Thumbnail in Corner -->
+          <div class="absolute top-3 right-3 p-1 rounded-md bg-dark-surface/95 border border-dark-outline-strong flex flex-col items-center gap-0.5 shadow-sm">
+            <div class="w-12 aspect-[4/3] rounded-xs bg-print-paper p-1 flex flex-col justify-between">
+              <div class="h-1 w-6 rounded bg-primary"></div>
+              <div class="h-1 w-full rounded bg-light-on-surface/70"></div>
+            </div>
+            <span class="font-label text-[9px] text-dark-on-surface">Front ✓</span>
+          </div>
+
+          <div class="relative w-full aspect-[4/3] rounded-md border-2 border-dashed border-primary bg-print-paper/95 p-md flex flex-col justify-between shadow-lg">
+            <span class="absolute -top-1.5 -left-1.5 w-4 h-4 border-t-4 border-l-4 border-primary"></span>
+            <span class="absolute -top-1.5 -right-1.5 w-4 h-4 border-t-4 border-r-4 border-primary"></span>
+            <span class="absolute -bottom-1.5 -left-1.5 w-4 h-4 border-b-4 border-l-4 border-primary"></span>
+            <span class="absolute -bottom-1.5 -right-1.5 w-4 h-4 border-b-4 border-r-4 border-primary"></span>
+            <div class="flex items-center justify-between">
+              <div class="h-2 w-20 rounded bg-light-on-surface-variant/40"></div>
+              <span class="font-label text-[10px] text-primary font-bold">BACK</span>
+            </div>
+            <div class="flex items-center justify-between gap-sm">
+              <div class="flex-1 flex flex-col gap-1.5">
+                <div class="h-1.5 w-full rounded bg-light-on-surface/70"></div>
+                <div class="h-1.5 w-4/5 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+              <div class="w-9 h-9 rounded-xs border border-light-on-surface/60 shrink-0"></div>
+            </div>
+            <div class="h-1.5 w-1/2 rounded bg-light-on-surface-variant/40"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-sm">
+          <button id="s3-take" type="button" class="min-h-[48px] px-md rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-md shadow-sm">Take Photo</button>
+          <button id="s3-gallery" type="button" class="min-h-[48px] px-md rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">Gallery</button>
+        </div>
+
+        <button id="s3-skip" type="button" class="w-full min-h-[44px] px-lg rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+          Back side নেই / No back side
+        </button>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- STEP 4: CROP AND CLEAN                                    -->
+      <!-- ========================================================= -->
+      <section id="step-4" hidden class="flex flex-col gap-md">
+        <article class="p-xl rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline shadow-sm flex flex-col gap-md">
+          <div class="flex items-center justify-between gap-sm">
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Crop &amp; clean</h2>
+              <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Background removed · Straightened clean scan</p>
+            </div>
+            <button id="s4-rotate" type="button" class="min-h-[36px] px-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+              Rotate 90°
+            </button>
+          </div>
+
+          <!-- Clean Scan Preview with Corner Crop Handles -->
+          <div class="p-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col items-center gap-sm">
+            <div id="clean-preview-box" class="relative w-full bg-print-paper border-2 border-primary rounded-sm p-md grid grid-cols-2 gap-sm shadow-sm transition-all">
+              <!-- Corner Crop Handles -->
+              <span class="absolute -top-1.5 -left-1.5 w-3.5 h-3.5 rounded-full bg-primary border-2 border-print-paper"></span>
+              <span class="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 rounded-full bg-primary border-2 border-print-paper"></span>
+              <span class="absolute -bottom-1.5 -left-1.5 w-3.5 h-3.5 rounded-full bg-primary border-2 border-print-paper"></span>
+              <span class="absolute -bottom-1.5 -right-1.5 w-3.5 h-3.5 rounded-full bg-primary border-2 border-print-paper"></span>
+
+              <div class="aspect-[86/54] rounded-xs border border-light-outline-strong p-sm flex flex-col justify-between bg-print-paper">
+                <div class="h-1.5 w-10 rounded bg-primary"></div>
+                <div class="h-1.5 w-full rounded bg-light-on-surface"></div>
+                <div class="h-1.5 w-2/3 rounded bg-light-on-surface-variant/50"></div>
+              </div>
+              <div id="clean-back-thumb" class="aspect-[86/54] rounded-xs border border-light-outline-strong p-sm flex flex-col justify-between bg-print-paper">
+                <div class="h-1.5 w-full rounded bg-light-on-surface-variant/40"></div>
+                <div class="h-1.5 w-4/5 rounded bg-light-on-surface/70"></div>
+                <div class="h-1.5 w-1/2 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+            </div>
+            <span class="font-label text-[11px] text-light-on-surface-variant dark:text-dark-on-surface-variant">Drag corner handles to adjust crop</span>
+          </div>
+
+          <!-- Filters: Original / Clean Scan (B&W) / Colour Enhance -->
+          <div class="flex flex-col gap-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wide">Filter</span>
+            <div class="grid grid-cols-3 gap-xs">
+              <button type="button" data-filter="original" class="filter-btn min-h-[40px] px-xs rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Original</button>
+              <button type="button" data-filter="bw" class="filter-btn min-h-[40px] px-xs rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm">Clean Scan</button>
+              <button type="button" data-filter="color" class="filter-btn min-h-[40px] px-xs rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Colour Enhance</button>
+            </div>
+          </div>
+
+          <!-- Brightness Slider -->
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center justify-between">
+              <label for="brightness-range" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Brightness</label>
+              <span id="brightness-val" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">100%</span>
+            </div>
+            <input id="brightness-range" type="range" min="70" max="130" value="100" class="w-full accent-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-sm pt-xs">
+            <button id="s4-rescan" type="button" class="min-h-[48px] px-md rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">Re-scan</button>
+            <button id="s4-next" type="button" class="min-h-[48px] px-md rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-md shadow-sm">Next →</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- STEP 5: A4 PAGE READY + DOWNLOAD / PRINT & TOKEN          -->
+      <!-- ========================================================= -->
+      <section id="step-5" hidden class="flex flex-col gap-md">
+        <article id="s5-main-card" class="p-xl rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline shadow-sm flex flex-col gap-md">
+          <div class="flex items-center justify-between gap-sm">
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">A4 page ready</h2>
+              <p id="s5-layout-label" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">ID Card · Front &amp; back side-by-side</p>
+            </div>
+            <span class="px-sm py-0.5 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">A4 PDF</span>
+          </div>
+
+          <!-- Dynamic A4 Sheet Preview -->
+          <div class="p-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex justify-center">
+            <!-- Layout A: ID Card (Side-by-side) -->
+            <div id="a4-layout-id" class="w-full max-w-[240px] aspect-[210/297] bg-print-paper border border-light-outline-strong rounded-xs p-md grid grid-cols-2 gap-xs content-start shadow-sm">
+              <div class="aspect-[86/54] rounded-xs border border-dashed border-light-outline-strong p-1.5 flex flex-col justify-between">
+                <div class="h-1 w-8 rounded bg-primary"></div>
+                <div class="h-1 w-full rounded bg-light-on-surface"></div>
+                <div class="h-1 w-2/3 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+              <div class="aspect-[86/54] rounded-xs border border-dashed border-light-outline-strong p-1.5 flex flex-col justify-between">
+                <div class="h-1 w-full rounded bg-light-on-surface-variant/40"></div>
+                <div class="h-1 w-3/4 rounded bg-light-on-surface/70"></div>
+                <div class="h-1 w-1/2 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+            </div>
+
+            <!-- Layout B: Certificate (Full A4) -->
+            <div id="a4-layout-cert" hidden class="w-full max-w-[240px] aspect-[210/297] bg-print-paper border border-light-outline-strong rounded-xs p-lg flex flex-col justify-between shadow-sm">
+              <div class="h-3 w-2/3 mx-auto rounded bg-primary"></div>
+              <div class="flex flex-col gap-2">
+                <div class="h-2 w-full rounded bg-light-on-surface/80"></div>
+                <div class="h-2 w-5/6 rounded bg-light-on-surface-variant/50"></div>
+                <div class="h-2 w-full rounded bg-light-on-surface-variant/50"></div>
+                <div class="h-2 w-4/5 rounded bg-light-on-surface-variant/50"></div>
+              </div>
+              <div class="flex justify-between items-center">
+                <div class="w-10 h-10 rounded-full border border-primary/50"></div>
+                <div class="h-2 w-16 rounded bg-light-on-surface/60"></div>
+              </div>
+            </div>
+
+            <!-- Layout C: Admit Card / Marksheet (Top half front, Bottom half back) -->
+            <div id="a4-layout-admit" hidden class="w-full max-w-[240px] aspect-[210/297] bg-print-paper border border-light-outline-strong rounded-xs p-md flex flex-col justify-between gap-sm shadow-sm">
+              <div class="flex-1 rounded-xs border border-dashed border-light-outline-strong p-sm flex flex-col justify-between">
+                <div class="h-2 w-1/2 rounded bg-primary"></div>
+                <div class="h-1.5 w-full rounded bg-light-on-surface/70"></div>
+                <div class="h-1.5 w-3/4 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+              <div class="flex-1 rounded-xs border border-dashed border-light-outline-strong p-sm flex flex-col justify-between">
+                <div class="h-1.5 w-full rounded bg-light-on-surface-variant/40"></div>
+                <div class="h-1.5 w-4/5 rounded bg-light-on-surface/70"></div>
+                <div class="h-1.5 w-1/2 rounded bg-light-on-surface-variant/40"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actions: Download PDF, Print at Shop (UPI / Counter), Scan Another -->
+          <div class="flex flex-col gap-sm">
+            <button id="s5-download" type="button" class="w-full min-h-[48px] px-xl rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-lg">
+              Download PDF
+            </button>
+            <div class="p-md rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Print at Shop</span>
+                <span class="font-label text-label-md text-primary dark:text-dark-on-primary-container tabular-nums">₹10 / page</span>
+              </div>
+              <div class="grid grid-cols-2 gap-xs">
+                <button id="s5-pay-upi" type="button" class="min-h-[44px] px-sm rounded-full bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm">Pay Online (UPI)</button>
+                <button id="s5-pay-counter" type="button" class="min-h-[44px] px-sm rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Pay at Counter</button>
+              </div>
+            </div>
+            <button id="s5-another" type="button" class="w-full min-h-[44px] px-lg rounded-full text-primary dark:text-dark-on-primary-container font-label text-label-md">
+              Scan Another
+            </button>
+          </div>
+        </article>
+
+        <!-- Token Screen -->
+        <article id="s5-token-card" hidden class="p-xl rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline shadow-sm flex flex-col items-center text-center gap-md">
+          <div class="w-14 h-14 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center">
+            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17Z"></path>
+            </svg>
+          </div>
+          <span id="s5-token-badge" class="px-md py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Paid Online · ₹10</span>
+          <div class="w-full py-lg px-md rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong">
+            <div class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wide">Token Number</div>
+            <div class="font-headline text-[44px] leading-tight font-extrabold text-primary dark:text-dark-on-primary-container tabular-nums mt-xs">#108</div>
+          </div>
+          <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">কাউন্টারে এই token দেখান · Show this token at the counter</p>
+          <button id="s5-token-new" type="button" class="w-full min-h-[48px] px-xl rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+            Scan Another
+          </button>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Bar -->
+    <nav aria-label="Quick actions" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface/95 dark:bg-dark-surface/95 border-t border-light-outline dark:border-dark-outline px-md py-sm grid grid-cols-3 gap-xs">
+      <a href="#whatsapp" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+        <svg class="w-5 h-5 text-whatsapp" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"></path>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+      <a href="#maps" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5Z"></path>
+        </svg>
+        <span>Directions</span>
+      </a>
+      <button type="button" class="min-h-[48px] rounded-md flex flex-col items-center justify-center gap-0.5 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+        <svg class="w-5 h-5 text-primary dark:text-dark-on-primary-container" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99ZM17 19H7V5h10v14Zm-4-7h2l-3 3-3-3h2V8h2v4Z"></path>
+        </svg>
+        <span>Install app</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var step = 1;
+      var docType = 'id-card';
+      var hasBack = true;
+      var rotateDeg = 0;
+
+      var panels = {
+        1: document.getElementById('step-1'),
+        2: document.getElementById('step-2'),
+        3: document.getElementById('step-3'),
+        4: document.getElementById('step-4'),
+        5: document.getElementById('step-5'),
+        error: document.getElementById('step-error')
+      };
+
+      function goStep(n) {
+        step = n;
+        Object.keys(panels).forEach(function (k) {
+          if (panels[k]) panels[k].hidden = String(k) !== String(n);
+        });
+        var num = n === 'error' ? 2 : n;
+        document.getElementById('step-counter-label').textContent = 'Smart Scanner, Step ' + num + ' / 5';
+        document.getElementById('step-progress-bar').style.width = (num * 20) + '%';
+        document.querySelectorAll('.jump-btn').forEach(function (b) {
+          var active = parseInt(b.getAttribute('data-jump'), 10) === num;
+          b.className = active
+            ? 'jump-btn py-1 rounded text-[11px] font-label bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container'
+            : 'jump-btn py-1 rounded text-[11px] font-label text-light-on-surface-variant dark:text-dark-on-surface-variant';
+        });
+        updateA4Layout();
+      }
+
+      function updateA4Layout() {
+        document.getElementById('a4-layout-id').hidden = docType === 'certificate' || docType === 'admit-card';
+        document.getElementById('a4-layout-cert').hidden = docType !== 'certificate';
+        document.getElementById('a4-layout-admit').hidden = docType !== 'admit-card';
+        document.getElementById('clean-back-thumb').hidden = !hasBack || docType === 'certificate';
+        var labelMap = {
+          'id-card': 'ID Card · Front & back side-by-side',
+          'certificate': 'Certificate · Full A4 page',
+          'admit-card': 'Admit Card / Marksheet · Top & bottom halves',
+          'auto': 'Auto Detect · Smart A4 layout'
+        };
+        document.getElementById('s5-layout-label').textContent = labelMap[docType] || labelMap['auto'];
+      }
+
+      document.querySelectorAll('.jump-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          goStep(parseInt(btn.getAttribute('data-jump'), 10));
+        });
+      });
+
+      document.getElementById('btn-global-back').addEventListener('click', function () {
+        if (step === 'error') { goStep(2); return; }
+        if (step === 4 && docType === 'certificate') { goStep(2); return; }
+        if (step > 1) goStep(step - 1);
+      });
+
+      document.querySelectorAll('.doc-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          docType = card.getAttribute('data-doc');
+          hasBack = docType !== 'certificate';
+          document.querySelectorAll('.doc-card').forEach(function (c) {
+            c.className = 'doc-card w-full p-lg rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-left flex items-center gap-md shadow-sm';
+          });
+          card.className = 'doc-card w-full p-lg rounded-xl bg-light-surface dark:bg-dark-surface border-2 border-primary dark:border-dark-on-primary-container text-left flex items-center gap-md shadow-sm';
+          goStep(2);
+        });
+      });
+
+      function afterFrontScan() {
+        if (docType === 'certificate') {
+          hasBack = false;
+          goStep(4);
+        } else {
+          hasBack = true;
+          goStep(3);
+        }
+      }
+
+      document.getElementById('s2-take').addEventListener('click', afterFrontScan);
+      document.getElementById('s2-gallery').addEventListener('click', afterFrontScan);
+      document.getElementById('btn-show-blur-error').addEventListener('click', function () { goStep('error'); });
+      document.getElementById('btn-error-rescan').addEventListener('click', function () { goStep(2); });
+
+      document.getElementById('s3-take').addEventListener('click', function () { hasBack = true; goStep(4); });
+      document.getElementById('s3-gallery').addEventListener('click', function () { hasBack = true; goStep(4); });
+      document.getElementById('s3-skip').addEventListener('click', function () { hasBack = false; goStep(4); });
+
+      document.getElementById('s4-rotate').addEventListener('click', function () {
+        rotateDeg = (rotateDeg + 90) % 360;
+        document.getElementById('clean-preview-box').style.transform = 'rotate(' + rotateDeg + 'deg)';
+      });
+
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-filter');
+          document.querySelectorAll('.filter-btn').forEach(function (b) {
+            b.className = 'filter-btn min-h-[40px] px-xs rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-strong dark:border-dark-outline-strong text-light-on-surface dark:text-dark-on-surface font-label text-label-sm';
+          });
+          btn.className = 'filter-btn min-h-[40px] px-xs rounded-md bg-gradient-to-r from-primary to-light-on-primary-container text-on-primary font-label text-label-sm shadow-sm';
+          var box = document.getElementById('clean-preview-box');
+          box.style.filter = f === 'bw' ? 'grayscale(100%) contrast(120%)' : f === 'color' ? 'saturate(135%) contrast(110%)' : 'none';
+        });
+      });
+
+      document.getElementById('brightness-range').addEventListener('input', function (e) {
+        document.getElementById('brightness-val').textContent = e.target.value + '%';
+        document.getElementById('clean-preview-box').style.opacity = String(Math.min(1, e.target.value / 100));
+      });
+
+      document.getElementById('s4-rescan').addEventListener('click', function () { goStep(2); });
+      document.getElementById('s4-next').addEventListener('click', function () {
+        document.getElementById('s5-main-card').hidden = false;
+        document.getElementById('s5-token-card').hidden = true;
+        goStep(5);
+      });
+
+      document.getElementById('s5-download').addEventListener('click', function () {
+        document.getElementById('s5-download').textContent = 'A4 PDF Downloaded ✓';
+      });
+      document.getElementById('s5-pay-upi').addEventListener('click', function () {
+        document.getElementById('s5-main-card').hidden = true;
+        document.getElementById('s5-token-card').hidden = false;
+        document.getElementById('s5-token-badge').textContent = 'Paid Online (UPI) · ₹10';
+      });
+      document.getElementById('s5-pay-counter').addEventListener('click', function () {
+        document.getElementById('s5-main-card').hidden = true;
+        document.getElementById('s5-token-card').hidden = false;
+        document.getElementById('s5-token-badge').textContent = 'Pay at Counter · ₹10';
+      });
+      document.getElementById('s5-another').addEventListener('click', function () { goStep(1); });
+      document.getElementById('s5-token-new').addEventListener('click', function () { goStep(1); });
+    })();
+  </script>
+
+
+<script src="demo-nav.js"></script><script src="demo-work.js"></script></body></html>
